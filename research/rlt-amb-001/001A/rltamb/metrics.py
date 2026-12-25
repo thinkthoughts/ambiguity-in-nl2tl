@@ -58,6 +58,8 @@ def outcome(qid, row, ans, cls):
         return dict(ok=got == row["label"], given=got)
     if "kind" in row:
         c = cls((ans or {}).get("formula", ""))
+        if c is not None and row["kind"] == "clear":  # a clear row accepts its own reading only
+            c = [i for i in c if i == row["reading"]]
         return dict(ok=bool(c), invalid=c is None, hit=min(c) if c else None)
     fs = (ans or {}).get("formulas", [])
     cs = [cls(f) for f in fs]

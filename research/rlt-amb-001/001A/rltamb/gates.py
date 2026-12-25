@@ -191,3 +191,48 @@ def full_gate(b):
         for n, t in enumerate(i["traces"]):
             out += [f"{i['item_id']}@{n}: {x}" for x in trace_gate(i, t)]
     return out
+
+
+def strict_run_gate(pred, key, items, creator=None):
+    """Evidence-completeness gate for a prediction set: {task: list of rows or None}. Stricter than the scoring contract."""
+    v = []
+    if creator is not None and creator not in {i.get("creator") for i in items}:
+        v.append(f"creator filter {creator!r} matches no item")
+    for p, task in PREFIX.items():
+        rows = pred.get(task)
+        if rows is None:
+            v.append(f"{task}: file absent")
+            continue
+        want, seen = {k for k in key if k[0] == p}, {}
+        for r in rows:
+            if r["id"] in seen:
+                v.append(f"{task}: duplicate {r['id']} ({'same' if seen[r['id']] == r else 'conflicting'})")
+            seen[r["id"]] = r
+        v += [f"{task}: unexpected id {k}" for k in sorted(set(seen) - want)]
+        v += [f"{task}: missing {k}" for k in sorted(want - set(seen))]
+    return v
+
+
+def case_gate(manifest_ids, rows):
+    """Exactly one valid status per registered case, and nothing else."""
+    seen = Counter(r["case"] for r in rows)
+    v = [f"case repeated: {k}" for k, n in seen.items() if n > 1]
+    v += [f"case missing: {k}" for k in manifest_ids if k not in seen]
+    known = set(manifest_ids)
+    v += [f"case not registered: {k}" for k in seen if k not in known]
+    ok = {"PASS", "FAIL", "UNSUPPORTED", "TIMEOUT", "BLOCKED", "NOT_RUN"}
+    return v + [f"bad status: {r['case']}" for r in rows if r["status"] not in ok]
+
+
+def seal_gate(root, sums):
+    """SHA256SUMS text against files under root."""
+    import hashlib
+    v = []
+    for line in sums.splitlines():
+        h, name = line.split("  ", 1)
+        p = root / name
+        if not p.is_file():
+            v.append(f"missing {name}")
+        elif hashlib.sha256(p.read_bytes()).hexdigest() != h:
+            v.append(f"altered {name}")
+    return v
