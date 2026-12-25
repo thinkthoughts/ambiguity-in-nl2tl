@@ -3,7 +3,7 @@ independent evaluator confirms."""
 from collections import Counter
 
 from . import lasso, ltlind, traceio
-from .common import HB, OUT, Recorder, dump
+from .common import HB, OUT, WITNESSES, Recorder, dump
 from .spotpath import solve
 from .strictjson import load
 
@@ -100,5 +100,5 @@ def main():
     R.check("A04-doc", not docbad and set(doc) == {x["item_id"] for x in items}, docbad or None)
     R.check("ADD-16-single-spot-api", not second, dict(pairs=len(rels), disagree=second))
     dump(dict(relations=rels, satvalid=diag, shapes=dict(shapes)), OUT / "spot_golds.json")
-    dump(words, OUT / "spot_words.json")
+    dump(words, WITNESSES / "gold_pair_words.json")
     R.save()

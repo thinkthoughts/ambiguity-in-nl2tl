@@ -5,7 +5,7 @@ import subprocess
 from collections import Counter
 
 from . import gates
-from .common import BASELINE, OUT, REG, REPO, Recorder, dump
+from .common import BASELINE, OUT, REG, REPO, SCRATCH, Recorder, dump
 
 
 def registered():
@@ -24,7 +24,7 @@ def main():
     R.add("A08-second-host", "NOT_RUN", "independent VPS replay; see VPS_ACCEPTANCE.md")
     cases = registered()
     ids = [c["case"] for c in cases]
-    rows = [json.loads(l) for p in sorted((OUT / "stages").glob("*.jsonl")) if p.stem != "finish" for l in p.read_text().splitlines()]
+    rows = [json.loads(l) for p in sorted((SCRATCH / "stages").glob("*.jsonl")) if p.stem != "finish" for l in p.read_text().splitlines()]
     trial = rows + list(R.rows.values()) + [dict(case="A08-complete", status="PASS")]
     problems = gates.case_gate(ids, trial)
     R.check("A08-complete", not problems, dict(registered=len(ids), problems=problems[:20]))

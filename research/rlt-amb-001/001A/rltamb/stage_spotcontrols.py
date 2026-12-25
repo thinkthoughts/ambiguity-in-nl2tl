@@ -56,7 +56,7 @@ def main():
     for k, (a, b, want) in pairs.items():
         s, v = res[k]
         ok = s == "ok" and relation(*v) == want and (v[0] is None or confirmed(v[0], a, b, "ab")) and (v[1] is None or confirmed(v[1], b, a, "ab"))
-        R.check(k, ok, dict(relation=relation(*v) if s == "ok" else s, words=v))
+        R.check(k, ok, dict(relation=relation(*v) if s == "ok" else s))
     bad = [forms[i] for i in range(len(forms)) if res["form", i] != ("ok", [None, None])]
     R.check("P06-S", not bad, dict(forms=len(forms), wrong=bad))
     R.check("N04-dup-gold-S", res["dup"] == ("ok", [None, None]))

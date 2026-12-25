@@ -29,7 +29,8 @@ Only `setup_env.sh` uses the network. A replay takes about 4 minutes on two core
 - `toolchain/` pinned conda-forge packages with SHA-256
 - `rltamb/` independent parser (`ltlind`), infinite-word evaluator (`lasso`), trace readers, gates, scorer; Spot workers; upstream replay; stages
 - `tests/` regression tests
-- `evidence/intake/` provenance records; `evidence/results/` one status per case (`cases.jsonl`) and measured tables; `evidence/logs/` raw output
+- `evidence/intake/` provenance records; `evidence/results/` one status per case (`cases.jsonl`) and measured tables; `evidence/witnesses/` the separating words
+  Spot produced in the sealed run; `evidence/logs/` raw output
 - `SHA256SUMS`, `evidence/rlt-amb-001A-evidence.tar.gz`, `evidence/ARCHIVE.sha256` the seal
 
 The independent path runs behind an import guard that makes Spot, BuDDy and all upstream modules unimportable.

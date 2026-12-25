@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_all.sh ENV_DIR OUT_DIR : runs every stage offline; OUT_DIR (empty or new) gets results/, logs/ and scratch/.
+# run_all.sh ENV_DIR OUT_DIR : runs every stage offline; OUT_DIR (empty or new) gets results/, witnesses/, logs/ and scratch/.
 # Exit 0: every registered case has a status. FAIL statuses are findings, listed in results/summary.json.
 # Nonzero: a step did not finish or the case list is incomplete.
 set -uo pipefail

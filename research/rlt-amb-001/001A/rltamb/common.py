@@ -12,6 +12,7 @@ HB = REPO / "hard_benchmark"
 REG = HERE / "registration"
 OUT = Path(os.environ.get("RLTAMB_OUT", HERE / "evidence" / "results"))
 SCRATCH = Path(os.environ.get("RLTAMB_SCRATCH", "/tmp/rltamb-scratch"))
+WITNESSES = OUT.parent / "witnesses"  # solver example words: each is checked, but which word Spot picks depends on scheduling
 BASELINE = "b265bd3a7ee810e60b3abb8e824d1a5ea069dcc3"
 REGISTRATION = "4695c6f55d6e6017e3620cdd818dbc96e4a689a6"
 V2_COMMIT = "47c4f8a7d057118d75413d0c3435f78636ec449a"
@@ -65,7 +66,7 @@ class Recorder:
         return ok
 
     def save(self):
-        d = OUT / "stages"
+        d = SCRATCH / "stages"
         d.mkdir(parents=True, exist_ok=True)
         with open(d / f"{self.stage}.jsonl", "w") as f:
             for row in self.rows.values():
