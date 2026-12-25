@@ -1,0 +1,1 @@
+{"case": "ADD-17-coverage", "check": "ADD", "criterion": "diagnostic: for all 416 gold pairs, whether at least one of the item's supplied traces separates the two readings; pairs with none are listed", "path": "independent"}
