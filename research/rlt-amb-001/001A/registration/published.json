@@ -1,0 +1,5497 @@
+{
+ "finetune": {
+  "cells": [
+   {
+    "case": "A06-FT3-r01-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "2.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "1.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "0.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "0.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "0.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "0.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "1.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "33.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r01-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "reported": "0.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "44.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "67.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "32.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "11.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "13.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "33.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "46.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "83.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r02-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "reported": "90.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "49.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "70.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "39.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "31.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "50.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "87.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r03-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "reported": "92.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "48.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "69.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "33.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "10.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "10.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "31.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "49.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "87.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r04-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "reported": "91.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "51.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "66.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "36.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "8.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "10.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "30.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "43.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "86.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r05-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "reported": "86.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "51.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "67.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "35.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "10.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "11.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "33.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "50.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "89.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r06-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "reported": "86.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-t_amb",
+    "metric": "t_amb",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "51.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-t_clear",
+    "metric": "t_clear",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "69.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-t_item",
+    "metric": "t_item",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "39.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-e_exact",
+    "metric": "e_exact",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "11.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-e_all",
+    "metric": "e_all",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "12.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "35.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "53.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-q_bal",
+    "metric": "q_bal",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "86.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r07-q_depends",
+    "metric": "q_depends",
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "reported": "89.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-t_amb",
+    "metric": "t_amb",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "34.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-t_clear",
+    "metric": "t_clear",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "34.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-t_item",
+    "metric": "t_item",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "17.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-e_exact",
+    "metric": "e_exact",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "4.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-e_all",
+    "metric": "e_all",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "4.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "17.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "29.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-q_bal",
+    "metric": "q_bal",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "61.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r08-q_depends",
+    "metric": "q_depends",
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "reported": "2.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-t_amb",
+    "metric": "t_amb",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "47.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-t_clear",
+    "metric": "t_clear",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "68.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-t_item",
+    "metric": "t_item",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "35.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-e_exact",
+    "metric": "e_exact",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-e_all",
+    "metric": "e_all",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "9.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "31.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "42.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-q_bal",
+    "metric": "q_bal",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "91.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r09-q_depends",
+    "metric": "q_depends",
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "reported": "85.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-t_amb",
+    "metric": "t_amb",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "47.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-t_clear",
+    "metric": "t_clear",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "72.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-t_item",
+    "metric": "t_item",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "34.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-e_exact",
+    "metric": "e_exact",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-e_all",
+    "metric": "e_all",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "11.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "31.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "41.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-q_bal",
+    "metric": "q_bal",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "91.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r10-q_depends",
+    "metric": "q_depends",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "reported": "90.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-t_amb",
+    "metric": "t_amb",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "48.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-t_clear",
+    "metric": "t_clear",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "74.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-t_item",
+    "metric": "t_item",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "37.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-e_exact",
+    "metric": "e_exact",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-e_all",
+    "metric": "e_all",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "11.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "34.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "45.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-q_bal",
+    "metric": "q_bal",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "91.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r11-q_depends",
+    "metric": "q_depends",
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "reported": "89.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-t_amb",
+    "metric": "t_amb",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "59.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-t_clear",
+    "metric": "t_clear",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "46.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-t_item",
+    "metric": "t_item",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "26.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-e_exact",
+    "metric": "e_exact",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "7.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-e_all",
+    "metric": "e_all",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "9.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "24.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "35.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-q_bal",
+    "metric": "q_bal",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "47.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r12-q_depends",
+    "metric": "q_depends",
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "reported": "0.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-t_amb",
+    "metric": "t_amb",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "52.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-t_clear",
+    "metric": "t_clear",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "70.7",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-t_item",
+    "metric": "t_item",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "38.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-e_exact",
+    "metric": "e_exact",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "13.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-e_all",
+    "metric": "e_all",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "17.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "37.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "48.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-q_bal",
+    "metric": "q_bal",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "89.2",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r13-q_depends",
+    "metric": "q_depends",
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "reported": "82.1",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-t_amb",
+    "metric": "t_amb",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "60.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-t_clear",
+    "metric": "t_clear",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "76.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-t_item",
+    "metric": "t_item",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "45.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-e_exact",
+    "metric": "e_exact",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "14.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-e_all",
+    "metric": "e_all",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "18.6",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "41.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "54.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-q_bal",
+    "metric": "q_bal",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "91.0",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r14-q_depends",
+    "metric": "q_depends",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "reported": "88.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-t_amb",
+    "metric": "t_amb",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "59.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-t_clear",
+    "metric": "t_clear",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "75.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-t_item",
+    "metric": "t_item",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "45.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-e_exact",
+    "metric": "e_exact",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "14.4",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-e_all",
+    "metric": "e_all",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "17.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "41.8",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "55.5",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-q_bal",
+    "metric": "q_bal",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "89.9",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT3-r15-q_depends",
+    "metric": "q_depends",
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "reported": "89.3",
+    "source": "finetune/RESULTS.md section 3"
+   },
+   {
+    "case": "A06-FT4-r01-old-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "36.1",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r01-old-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "50.6",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r01-new-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "35.7",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r01-new-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "50.0",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r01-new4-e_recall",
+    "metric": "e_recall",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "33.0",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r01-new4-e_prec",
+    "metric": "e_prec",
+    "name": "Inkling-2-Mini `v2` `GRPO40`",
+    "reported": "63.2",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-old-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "31.8",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-old-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "43.1",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-new-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "38.4",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-new-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "46.4",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-new4-e_recall",
+    "metric": "e_recall",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "28.8",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r02-new4-e_prec",
+    "metric": "e_prec",
+    "name": "Qwen4-35B `v2` `GRPO40`",
+    "reported": "52.6",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-old-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "41.4",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-old-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "54.0",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-new-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "42.7",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-new-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "53.5",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-new4-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "28.9",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r03-new4-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO20`",
+    "reported": "57.2",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-old-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "40.5",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-old-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "52.6",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-new-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "43.8",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-new-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "56.1",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-new4-e_recall",
+    "metric": "e_recall",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "30.2",
+    "source": "finetune/RESULTS.md section 4"
+   },
+   {
+    "case": "A06-FT4-r04-new4-e_prec",
+    "metric": "e_prec",
+    "name": "DeepSeek-V4.1 `v2` `GRPO40`",
+    "reported": "59.2",
+    "source": "finetune/RESULTS.md section 4"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Inkling-2-Mini | Base (non-think)",
+    "row": 1,
+    "values": {
+     "e_all": "0.0",
+     "e_exact": "0.0",
+     "e_prec": "1.0",
+     "e_recall": "0.5",
+     "q_bal": "33.3",
+     "q_depends": "0.0",
+     "t_amb": "2.1",
+     "t_clear": "1.4",
+     "t_item": "0.0"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | SFT v1 (ep3)",
+    "row": 2,
+    "values": {
+     "e_all": "13.4",
+     "e_exact": "11.3",
+     "e_prec": "46.0",
+     "e_recall": "33.0",
+     "q_bal": "83.0",
+     "q_depends": "90.3",
+     "t_amb": "44.3",
+     "t_clear": "67.3",
+     "t_item": "32.0"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | GRPO v1 F1 (s20)",
+    "row": 3,
+    "values": {
+     "e_all": "7.2",
+     "e_exact": "7.2",
+     "e_prec": "50.0",
+     "e_recall": "31.0",
+     "q_bal": "87.0",
+     "q_depends": "92.9",
+     "t_amb": "49.5",
+     "t_clear": "70.4",
+     "t_item": "39.2"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | GRPO v1 F2 (s40)",
+    "row": 4,
+    "values": {
+     "e_all": "10.3",
+     "e_exact": "10.3",
+     "e_prec": "49.3",
+     "e_recall": "31.6",
+     "q_bal": "87.3",
+     "q_depends": "91.3",
+     "t_amb": "48.5",
+     "t_clear": "69.0",
+     "t_item": "33.0"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | SFT v2 (ep2)",
+    "row": 5,
+    "values": {
+     "e_all": "10.3",
+     "e_exact": "8.2",
+     "e_prec": "43.1",
+     "e_recall": "30.7",
+     "q_bal": "86.1",
+     "q_depends": "86.2",
+     "t_amb": "51.5",
+     "t_clear": "66.0",
+     "t_item": "36.1"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s10)",
+    "row": 6,
+    "values": {
+     "e_all": "11.3",
+     "e_exact": "10.3",
+     "e_prec": "50.3",
+     "e_recall": "33.4",
+     "q_bal": "89.7",
+     "q_depends": "86.2",
+     "t_amb": "51.5",
+     "t_clear": "67.7",
+     "t_item": "35.1"
+    }
+   },
+   {
+    "name": "Inkling-2-Mini | GRPO v2 F2 (s40)",
+    "row": 7,
+    "values": {
+     "e_all": "12.4",
+     "e_exact": "11.3",
+     "e_prec": "53.0",
+     "e_recall": "35.9",
+     "q_bal": "86.1",
+     "q_depends": "89.3",
+     "t_amb": "51.5",
+     "t_clear": "69.0",
+     "t_item": "39.2"
+    }
+   },
+   {
+    "name": "Qwen4-35B-A3B | Base (non-think)",
+    "row": 8,
+    "values": {
+     "e_all": "4.1",
+     "e_exact": "4.1",
+     "e_prec": "29.4",
+     "e_recall": "17.2",
+     "q_bal": "61.7",
+     "q_depends": "2.6",
+     "t_amb": "34.0",
+     "t_clear": "34.0",
+     "t_item": "17.5"
+    }
+   },
+   {
+    "name": "Qwen4-35B-A3B | SFT v2 (ep2)",
+    "row": 9,
+    "values": {
+     "e_all": "9.3",
+     "e_exact": "7.2",
+     "e_prec": "42.0",
+     "e_recall": "31.2",
+     "q_bal": "91.5",
+     "q_depends": "85.7",
+     "t_amb": "47.4",
+     "t_clear": "68.7",
+     "t_item": "35.1"
+    }
+   },
+   {
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s20)",
+    "row": 10,
+    "values": {
+     "e_all": "11.3",
+     "e_exact": "7.2",
+     "e_prec": "41.9",
+     "e_recall": "31.5",
+     "q_bal": "91.3",
+     "q_depends": "90.3",
+     "t_amb": "47.4",
+     "t_clear": "72.1",
+     "t_item": "34.0"
+    }
+   },
+   {
+    "name": "Qwen4-35B-A3B | GRPO v2 F2 (s40)",
+    "row": 11,
+    "values": {
+     "e_all": "11.3",
+     "e_exact": "7.2",
+     "e_prec": "45.4",
+     "e_recall": "34.4",
+     "q_bal": "91.6",
+     "q_depends": "89.3",
+     "t_amb": "48.5",
+     "t_clear": "74.8",
+     "t_item": "37.1"
+    }
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214 | Base (non-think)",
+    "row": 12,
+    "values": {
+     "e_all": "9.3",
+     "e_exact": "7.2",
+     "e_prec": "35.3",
+     "e_recall": "24.8",
+     "q_bal": "47.6",
+     "q_depends": "0.5",
+     "t_amb": "59.8",
+     "t_clear": "46.9",
+     "t_item": "26.8"
+    }
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214 | SFT v2 (ep1)",
+    "row": 13,
+    "values": {
+     "e_all": "17.5",
+     "e_exact": "13.4",
+     "e_prec": "48.0",
+     "e_recall": "37.9",
+     "q_bal": "89.2",
+     "q_depends": "82.1",
+     "t_amb": "52.6",
+     "t_clear": "70.7",
+     "t_item": "38.1"
+    }
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s20)",
+    "row": 14,
+    "values": {
+     "e_all": "18.6",
+     "e_exact": "14.4",
+     "e_prec": "54.9",
+     "e_recall": "41.9",
+     "q_bal": "91.0",
+     "q_depends": "88.3",
+     "t_amb": "60.8",
+     "t_clear": "76.5",
+     "t_item": "45.4"
+    }
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214 | GRPO v2 F2 (s40)",
+    "row": 15,
+    "values": {
+     "e_all": "17.5",
+     "e_exact": "14.4",
+     "e_prec": "55.5",
+     "e_recall": "41.8",
+     "q_bal": "89.9",
+     "q_depends": "89.3",
+     "t_amb": "59.8",
+     "t_clear": "75.9",
+     "t_item": "45.4"
+    }
+   }
+  ],
+  "split": [
+   {
+    "counts": "2.84 / 10/19 / 7/19",
+    "name": "Inkling-2-Mini v2 GRPO40",
+    "new": [
+     "35.7",
+     "50.0"
+    ],
+    "new4": [
+     "33.0",
+     "63.2"
+    ],
+    "old": [
+     "36.1",
+     "50.6"
+    ],
+    "row": 1
+   },
+   {
+    "counts": "3.05 / 9/19 / 10/19",
+    "name": "Qwen4-35B v2 GRPO40",
+    "new": [
+     "38.4",
+     "46.4"
+    ],
+    "new4": [
+     "28.8",
+     "52.6"
+    ],
+    "old": [
+     "31.8",
+     "43.1"
+    ],
+    "row": 2
+   },
+   {
+    "counts": "3.00 / 11/19 / 7/19",
+    "name": "DeepSeek-V4.1 v2 GRPO20",
+    "new": [
+     "42.7",
+     "53.5"
+    ],
+    "new4": [
+     "28.9",
+     "57.2"
+    ],
+    "old": [
+     "41.4",
+     "54.0"
+    ],
+    "row": 3
+   },
+   {
+    "counts": "2.95 / 10/19 / 9/19",
+    "name": "DeepSeek-V4.1 v2 GRPO40",
+    "new": [
+     "43.8",
+     "56.1"
+    ],
+    "new4": [
+     "30.2",
+     "59.2"
+    ],
+    "old": [
+     "40.5",
+     "52.6"
+    ],
+    "row": 4
+   }
+  ]
+ },
+ "published": [
+  {
+   "case": "A06-T1-r01c1",
+   "expect": [
+    {
+     "den": 72,
+     "num": 60,
+     "pct": "83.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r01c2",
+   "expect": [
+    {
+     "den": 53,
+     "num": 46,
+     "pct": "86.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r01c3",
+   "expect": [
+    {
+     "den": 19,
+     "num": 14,
+     "pct": "73.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r01c4",
+   "expect": [
+    {
+     "den": 65,
+     "num": 52,
+     "pct": "80.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r01c5",
+   "expect": [
+    {
+     "den": 45,
+     "num": 39,
+     "pct": "86.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r01c6",
+   "expect": [
+    {
+     "den": 20,
+     "num": 13,
+     "pct": "65.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r02c1",
+   "expect": [
+    {
+     "den": 207,
+     "num": 204,
+     "pct": "98.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r02c2",
+   "expect": [
+    {
+     "den": 132,
+     "num": 130,
+     "pct": "98.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r02c3",
+   "expect": [
+    {
+     "den": 75,
+     "num": 74,
+     "pct": "98.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r02c4",
+   "expect": [
+    {
+     "den": 185,
+     "num": 180,
+     "pct": "97.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r02c5",
+   "expect": [
+    {
+     "den": 110,
+     "num": 109,
+     "pct": "99.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r02c6",
+   "expect": [
+    {
+     "den": 75,
+     "num": 71,
+     "pct": "94.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r03c1",
+   "expect": [
+    {
+     "den": 72,
+     "num": 58,
+     "pct": "80.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r03c2",
+   "expect": [
+    {
+     "den": 53,
+     "num": 44,
+     "pct": "83.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r03c3",
+   "expect": [
+    {
+     "den": 19,
+     "num": 14,
+     "pct": "73.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r03c4",
+   "expect": [
+    {
+     "den": 65,
+     "num": 51,
+     "pct": "78.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r03c5",
+   "expect": [
+    {
+     "den": 45,
+     "num": 39,
+     "pct": "86.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r03c6",
+   "expect": [
+    {
+     "den": 20,
+     "num": 12,
+     "pct": "60.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r04c1",
+   "expect": [
+    {
+     "den": 72,
+     "num": 17,
+     "pct": "23.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r04c2",
+   "expect": [
+    {
+     "den": 53,
+     "num": 17,
+     "pct": "32.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r04c3",
+   "expect": [
+    {
+     "den": 19,
+     "num": 0,
+     "pct": "0.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r04c4",
+   "expect": [
+    {
+     "den": 65,
+     "num": 20,
+     "pct": "30.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r04c5",
+   "expect": [
+    {
+     "den": 45,
+     "num": 17,
+     "pct": "37.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r04c6",
+   "expect": [
+    {
+     "den": 20,
+     "num": 3,
+     "pct": "15.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r05c1",
+   "expect": [
+    {
+     "den": 72,
+     "num": 41,
+     "pct": "56.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r05c2",
+   "expect": [
+    {
+     "den": 53,
+     "num": 34,
+     "pct": "64.2"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r05c3",
+   "expect": [
+    {
+     "den": 19,
+     "num": 7,
+     "pct": "36.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r05c4",
+   "expect": [
+    {
+     "den": 65,
+     "num": 27,
+     "pct": "41.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r05c5",
+   "expect": [
+    {
+     "den": 45,
+     "num": 23,
+     "pct": "51.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r05c6",
+   "expect": [
+    {
+     "den": 20,
+     "num": 4,
+     "pct": "20.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r06c1",
+   "expect": [
+    {
+     "pct": "76.3"
+    },
+    {
+     "pct": "69.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r06c2",
+   "expect": [
+    {
+     "pct": "79.9"
+    },
+    {
+     "pct": "74.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r06c3",
+   "expect": [
+    {
+     "pct": "66.2"
+    },
+    {
+     "pct": "53.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r06c4",
+   "expect": [
+    {
+     "pct": "64.4"
+    },
+    {
+     "pct": "76.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r06c5",
+   "expect": [
+    {
+     "pct": "70.9"
+    },
+    {
+     "pct": "80.2"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r06c6",
+   "expect": [
+    {
+     "pct": "49.9"
+    },
+    {
+     "pct": "67.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r07c1",
+   "expect": [
+    {
+     "pct": "94.4"
+    },
+    {
+     "pct": "98.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r07c2",
+   "expect": [
+    {
+     "pct": "96.2"
+    },
+    {
+     "pct": "98.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r07c3",
+   "expect": [
+    {
+     "pct": "89.5"
+    },
+    {
+     "pct": "100.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r07c4",
+   "expect": [
+    {
+     "pct": "100.0"
+    },
+    {
+     "pct": "95.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r07c5",
+   "expect": [
+    {
+     "pct": "100.0"
+    },
+    {
+     "pct": "93.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r07c6",
+   "expect": [
+    {
+     "pct": "100.0"
+    },
+    {
+     "pct": "100.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r08c1",
+   "expect": [
+    {
+     "pct": "87.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r08c2",
+   "expect": [
+    {
+     "pct": "82.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r08c3",
+   "expect": [
+    {
+     "pct": "93.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r08c4",
+   "expect": [
+    {
+     "pct": "51.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r08c5",
+   "expect": [
+    {
+     "pct": "47.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r08c6",
+   "expect": [
+    {
+     "pct": "56.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r09c1",
+   "expect": [
+    {
+     "pct": "93.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r09c2",
+   "expect": [
+    {
+     "pct": "92.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r09c3",
+   "expect": [
+    {
+     "pct": "94.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r09c4",
+   "expect": [
+    {
+     "pct": "82.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r09c5",
+   "expect": [
+    {
+     "pct": "80.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r09c6",
+   "expect": [
+    {
+     "pct": "85.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r10c1",
+   "expect": [
+    {
+     "pct": "92.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r10c2",
+   "expect": [
+    {
+     "pct": "91.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r10c3",
+   "expect": [
+    {
+     "pct": "94.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T1-r10c4",
+   "expect": [
+    {
+     "pct": "75.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T1-r10c5",
+   "expect": [
+    {
+     "pct": "76.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "old"
+  },
+  {
+   "case": "A06-T1-r10c6",
+   "expect": [
+    {
+     "pct": "74.2"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-T2-r01c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 8,
+     "pct": "66.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r01c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 0
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r01c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 5,
+     "pct": "41.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r01c5",
+   "expect": [
+    {
+     "pct": "90.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r02c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 7,
+     "pct": "58.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r02c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 0
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r02c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 1,
+     "pct": "8.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r02c5",
+   "expect": [
+    {
+     "pct": "56.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:until_end"
+  },
+  {
+   "case": "A06-T2-r03c2",
+   "expect": [
+    {
+     "den": 11,
+     "num": 8,
+     "pct": "72.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r03c3",
+   "expect": [
+    {
+     "den": 11,
+     "num": 0
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r03c4",
+   "expect": [
+    {
+     "den": 11,
+     "num": 1,
+     "pct": "9.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r03c5",
+   "expect": [
+    {
+     "pct": "96.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r04c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 7,
+     "pct": "58.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r04c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 2,
+     "pct": "16.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r04c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 3,
+     "pct": "25.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r04c5",
+   "expect": [
+    {
+     "pct": "67.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:followed_by"
+  },
+  {
+   "case": "A06-T2-r05c2",
+   "expect": [
+    {
+     "den": 11,
+     "num": 8,
+     "pct": "72.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r05c3",
+   "expect": [
+    {
+     "den": 11,
+     "num": 0
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r05c4",
+   "expect": [
+    {
+     "den": 11,
+     "num": 6,
+     "pct": "54.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r05c5",
+   "expect": [
+    {
+     "pct": "96.6"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r06c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 9,
+     "pct": "75.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r06c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 2,
+     "pct": "16.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r06c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 2,
+     "pct": "16.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r06c5",
+   "expect": [
+    {
+     "pct": "50.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:scope"
+  },
+  {
+   "case": "A06-T2-r07c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 10,
+     "pct": "83.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r07c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 0
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r07c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 4,
+     "pct": "33.3"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r07c5",
+   "expect": [
+    {
+     "pct": "91.2"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r08c2",
+   "expect": [
+    {
+     "den": 12,
+     "num": 8,
+     "pct": "66.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r08c3",
+   "expect": [
+    {
+     "den": 12,
+     "num": 2,
+     "pct": "16.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r08c4",
+   "expect": [
+    {
+     "den": 12,
+     "num": 3,
+     "pct": "25.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T2-r08c5",
+   "expect": [
+    {
+     "pct": "58.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "hard_benchmark/results.md T2",
+   "subset": "type:first_occurrence"
+  },
+  {
+   "case": "A06-T3-r01c1",
+   "expect": [
+    {
+     "max": "86.1",
+     "mean": "84.7",
+     "min": "83.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r01c2",
+   "expect": [
+    {
+     "max": "81.5",
+     "mean": "80.5",
+     "min": "80.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r02c1",
+   "expect": [
+    {
+     "max": "98.6",
+     "mean": "98.6",
+     "min": "98.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r02c2",
+   "expect": [
+    {
+     "max": "97.3",
+     "mean": "97.3",
+     "min": "97.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r03c1",
+   "expect": [
+    {
+     "max": "83.3",
+     "mean": "81.9",
+     "min": "80.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r03c2",
+   "expect": [
+    {
+     "max": "78.5",
+     "mean": "78.0",
+     "min": "76.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r04c1",
+   "expect": [
+    {
+     "max": "29.2",
+     "mean": "25.9",
+     "min": "23.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r04c2",
+   "expect": [
+    {
+     "max": "32.3",
+     "mean": "30.3",
+     "min": "27.7"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r05c1",
+   "expect": [
+    {
+     "max": "56.9",
+     "mean": "52.8",
+     "min": "48.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r05c2",
+   "expect": [
+    {
+     "max": "41.5",
+     "mean": "39.5",
+     "min": "35.4"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r06c1",
+   "expect": [
+    {
+     "mean": "74.0"
+    },
+    {
+     "mean": "71.4"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r06c2",
+   "expect": [
+    {
+     "mean": "64.1"
+    },
+    {
+     "mean": "75.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r07c1",
+   "expect": [
+    {
+     "max": "87.0",
+     "mean": "85.5",
+     "min": "84.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r07c2",
+   "expect": [
+    {
+     "max": "55.7",
+     "mean": "53.3",
+     "min": "51.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r08c1",
+   "expect": [
+    {
+     "max": "93.8",
+     "mean": "93.5",
+     "min": "93.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r08c2",
+   "expect": [
+    {
+     "max": "84.2",
+     "mean": "83.0",
+     "min": "82.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T3-r09c1",
+   "expect": {
+    "den": 279,
+    "num": 262,
+    "pct": "93.9"
+   },
+   "kind": "same",
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T3-r09c2",
+   "expect": {
+    "den": 250,
+    "num": 224,
+    "pct": "89.6"
+   },
+   "kind": "same",
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T3-r10c1",
+   "expect": {
+    "den": 72,
+    "num": 44,
+    "pct": "61.1"
+   },
+   "kind": "same",
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T3-r10c2",
+   "expect": {
+    "den": 65,
+    "num": 31,
+    "pct": "47.7"
+   },
+   "kind": "same",
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T3-r11c1",
+   "expect": {
+    "den": 275,
+    "num": 266,
+    "pct": "96.7"
+   },
+   "kind": "same",
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T3-r11c2",
+   "expect": {
+    "den": 252,
+    "num": 228,
+    "pct": "90.5"
+   },
+   "kind": "same",
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T3-r12c1",
+   "expect": {
+    "new": 20,
+    "old": 40,
+    "total": 60
+   },
+   "kind": "stuck",
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T3"
+  },
+  {
+   "case": "A06-T3-r12c2",
+   "expect": {
+    "new": 34,
+    "old": 38,
+    "total": 72
+   },
+   "kind": "stuck",
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T3"
+  },
+  {
+   "case": "A06-T4-r01c1",
+   "expect": [
+    {
+     "max": "84.5",
+     "mean": "80.5",
+     "min": "75.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r01c2",
+   "expect": [
+    {
+     "max": "85.6",
+     "mean": "79.2",
+     "min": "74.2"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r01c3",
+   "expect": [
+    {
+     "max": "74.2",
+     "mean": "67.8",
+     "min": "61.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r01c4",
+   "expect": [
+    {
+     "max": "74.2",
+     "mean": "69.7",
+     "min": "63.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r02c1",
+   "expect": [
+    {
+     "max": "92.2",
+     "mean": "91.0",
+     "min": "89.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r02c2",
+   "expect": [
+    {
+     "max": "94.6",
+     "mean": "92.5",
+     "min": "90.1"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r02c3",
+   "expect": [
+    {
+     "max": "89.5",
+     "mean": "85.8",
+     "min": "82.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r02c4",
+   "expect": [
+    {
+     "max": "90.8",
+     "mean": "89.5",
+     "min": "87.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r03c1",
+   "expect": [
+    {
+     "max": "73.2",
+     "mean": "69.9",
+     "min": "67.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r03c2",
+   "expect": [
+    {
+     "max": "75.3",
+     "mean": "69.9",
+     "min": "64.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r03c3",
+   "expect": [
+    {
+     "max": "60.8",
+     "mean": "53.0",
+     "min": "46.4"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r03c4",
+   "expect": [
+    {
+     "max": "64.9",
+     "mean": "58.7",
+     "min": "52.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r04c1",
+   "expect": [
+    {
+     "max": "16.5",
+     "mean": "12.5",
+     "min": "9.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r04c2",
+   "expect": [
+    {
+     "max": "17.5",
+     "mean": "11.9",
+     "min": "7.2"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r04c3",
+   "expect": [
+    {
+     "max": "10.3",
+     "mean": "6.5",
+     "min": "2.1"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r04c4",
+   "expect": [
+    {
+     "max": "22.7",
+     "mean": "18.1",
+     "min": "13.4"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r05c1",
+   "expect": [
+    {
+     "max": "17.5",
+     "mean": "12.8",
+     "min": "9.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r05c2",
+   "expect": [
+    {
+     "max": "20.6",
+     "mean": "13.8",
+     "min": "7.2"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r05c3",
+   "expect": [
+    {
+     "max": "11.3",
+     "mean": "7.0",
+     "min": "2.1"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r05c4",
+   "expect": [
+    {
+     "max": "32.0",
+     "mean": "23.6",
+     "min": "17.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r06c1",
+   "expect": [
+    {
+     "mean": "41.8"
+    },
+    {
+     "mean": "71.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r06c2",
+   "expect": [
+    {
+     "mean": "39.7"
+    },
+    {
+     "mean": "69.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r06c3",
+   "expect": [
+    {
+     "mean": "29.1"
+    },
+    {
+     "mean": "55.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r06c4",
+   "expect": [
+    {
+     "mean": "48.5"
+    },
+    {
+     "mean": "59.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r07c1",
+   "expect": [
+    {
+     "mean": "99.8"
+    },
+    {
+     "mean": "98.2"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r07c2",
+   "expect": [
+    {
+     "mean": "100.0"
+    },
+    {
+     "mean": "99.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r07c3",
+   "expect": [
+    {
+     "mean": "98.0"
+    },
+    {
+     "mean": "93.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r07c4",
+   "expect": [
+    {
+     "mean": "98.8"
+    },
+    {
+     "mean": "98.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r08c1",
+   "expect": [
+    {
+     "max": "31.6",
+     "mean": "23.6",
+     "min": "15.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r08c2",
+   "expect": [
+    {
+     "max": "21.9",
+     "mean": "7.6",
+     "min": "1.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r08c3",
+   "expect": [
+    {
+     "max": "6.6",
+     "mean": "2.3",
+     "min": "0.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r08c4",
+   "expect": [
+    {
+     "max": "47.4",
+     "mean": "33.0",
+     "min": "23.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r09c1",
+   "expect": [
+    {
+     "max": "77.2",
+     "mean": "73.9",
+     "min": "71.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r09c2",
+   "expect": [
+    {
+     "max": "74.0",
+     "mean": "69.0",
+     "min": "67.2"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r09c3",
+   "expect": [
+    {
+     "max": "66.3",
+     "mean": "64.7",
+     "min": "62.7"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r09c4",
+   "expect": [
+    {
+     "max": "80.8",
+     "mean": "76.7",
+     "min": "72.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T4-r10c1",
+   "expect": {
+    "den": 391,
+    "num": 281,
+    "pct": "71.9"
+   },
+   "kind": "same",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T4-r10c2",
+   "expect": {
+    "den": 391,
+    "num": 272,
+    "pct": "69.6"
+   },
+   "kind": "same",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T4-r10c3",
+   "expect": {
+    "den": 391,
+    "num": 199,
+    "pct": "50.9"
+   },
+   "kind": "same",
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T4-r10c4",
+   "expect": {
+    "den": 391,
+    "num": 231,
+    "pct": "59.1"
+   },
+   "kind": "same",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "translate"
+  },
+  {
+   "case": "A06-T4-r11c1",
+   "expect": {
+    "den": 97,
+    "num": 19,
+    "pct": "19.6"
+   },
+   "kind": "same",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T4-r11c2",
+   "expect": {
+    "den": 97,
+    "num": 6,
+    "pct": "6.2"
+   },
+   "kind": "same",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T4-r11c3",
+   "expect": {
+    "den": 97,
+    "num": 11,
+    "pct": "11.3"
+   },
+   "kind": "same",
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T4-r11c4",
+   "expect": {
+    "den": 97,
+    "num": 3,
+    "pct": "3.1"
+   },
+   "kind": "same",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "enumerate"
+  },
+  {
+   "case": "A06-T4-r12c1",
+   "expect": {
+    "den": 390,
+    "num": 268,
+    "pct": "68.7"
+   },
+   "kind": "same",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T4-r12c2",
+   "expect": {
+    "den": 390,
+    "num": 271,
+    "pct": "69.5"
+   },
+   "kind": "same",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T4-r12c3",
+   "expect": {
+    "den": 390,
+    "num": 267,
+    "pct": "68.5"
+   },
+   "kind": "same",
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T4-r12c4",
+   "expect": {
+    "den": 390,
+    "num": 215,
+    "pct": "55.1"
+   },
+   "kind": "same",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "task": "traces"
+  },
+  {
+   "case": "A06-T4-r13c1",
+   "expect": {
+    "total": 106
+   },
+   "kind": "stuck",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r13c2",
+   "expect": {
+    "total": 89
+   },
+   "kind": "stuck",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r13c3",
+   "expect": {
+    "total": 107
+   },
+   "kind": "stuck",
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r13c4",
+   "expect": {
+    "total": 42
+   },
+   "kind": "stuck",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r14c1",
+   "expect": {
+    "total": 0
+   },
+   "kind": "missing",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4",
+   "text": "0"
+  },
+  {
+   "case": "A06-T4-r14c2",
+   "expect": {
+    "run": 4,
+    "run_count": 14,
+    "runs": 1,
+    "total": 14
+   },
+   "kind": "missing",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "text": "14, all in run 4"
+  },
+  {
+   "case": "A06-T4-r14c3",
+   "expect": {
+    "run": 1,
+    "run_count": 16,
+    "runs": 6,
+    "total": 21
+   },
+   "kind": "missing",
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T4",
+   "text": "21 in 6 runs (16 in run 1)"
+  },
+  {
+   "case": "A06-T4-r14c4",
+   "expect": {
+    "run": 10,
+    "run_count": 8,
+    "runs": 7,
+    "total": 16
+   },
+   "kind": "missing",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4",
+   "text": "16 in 7 runs (8 in run 10)"
+  },
+  {
+   "case": "A06-T4-r15c1",
+   "expect": "2.93",
+   "joint": false,
+   "kind": "cost",
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r15c2",
+   "expect": "2.85",
+   "joint": true,
+   "kind": "cost",
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T4-r15c4",
+   "expect": "10.27",
+   "joint": false,
+   "kind": "cost",
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T4"
+  },
+  {
+   "case": "A06-T5-r01c1",
+   "expect": [
+    "84.3",
+    "74.9"
+   ],
+   "kind": "split",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r01c2",
+   "expect": [
+    "83.3",
+    "73.1"
+   ],
+   "kind": "split",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r01c3",
+   "expect": [
+    "65.9",
+    "70.8"
+   ],
+   "kind": "split",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r01c4",
+   "expect": [
+    "72.9",
+    "64.9"
+   ],
+   "kind": "split",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r02c1",
+   "expect": [
+    "19.0",
+    "3.6"
+   ],
+   "kind": "split",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r02c2",
+   "expect": [
+    "19.1",
+    "5.9"
+   ],
+   "kind": "split",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r02c3",
+   "expect": [
+    "9.8",
+    "2.8"
+   ],
+   "kind": "split",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r02c4",
+   "expect": [
+    "31.0",
+    "12.6"
+   ],
+   "kind": "split",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r03c1",
+   "expect": [
+    "19.4",
+    "27.2"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r03c2",
+   "expect": [
+    "3.3",
+    "11.3"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r03c3",
+   "expect": [
+    "1.0",
+    "3.4"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r03c4",
+   "expect": [
+    "18.7",
+    "45.1"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r04c1",
+   "expect": [
+    "72.6",
+    "74.9"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Haiku 5.5",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r04c2",
+   "expect": [
+    "67.5",
+    "70.5"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r04c3",
+   "expect": [
+    "62.6",
+    "67.6"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T5-r04c4",
+   "expect": [
+    "71.5",
+    "81.4"
+   ],
+   "kind": "split",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "hard_benchmark/results.md T5"
+  },
+  {
+   "case": "A06-T6-r01c1",
+   "expect": [
+    {
+     "den": 58,
+     "num": 49,
+     "pct": "84.5"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r01c2",
+   "expect": [
+    {
+     "den": 58,
+     "num": 49,
+     "pct": "84.5"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r01c3",
+   "expect": [
+    {
+     "den": 58,
+     "num": 53,
+     "pct": "91.4"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r02c1",
+   "expect": [
+    {
+     "den": 144,
+     "num": 142,
+     "pct": "98.6"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r02c2",
+   "expect": [
+    {
+     "den": 144,
+     "num": 140,
+     "pct": "97.2"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r02c3",
+   "expect": [
+    {
+     "den": 144,
+     "num": 141,
+     "pct": "97.9"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_clear"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r03c1",
+   "expect": [
+    {
+     "den": 58,
+     "num": 47,
+     "pct": "81.0"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r03c2",
+   "expect": [
+    {
+     "den": 58,
+     "num": 46,
+     "pct": "79.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r03c3",
+   "expect": [
+    {
+     "den": 58,
+     "num": 50,
+     "pct": "86.2"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "t_item"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r04c1",
+   "expect": [
+    {
+     "den": 58,
+     "num": 16,
+     "pct": "27.6"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r04c2",
+   "expect": [
+    {
+     "den": 58,
+     "num": 23,
+     "pct": "39.7"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r04c3",
+   "expect": [
+    {
+     "den": 58,
+     "num": 22,
+     "pct": "37.9"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r05c1",
+   "expect": [
+    {
+     "den": 58,
+     "num": 35,
+     "pct": "60.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r05c2",
+   "expect": [
+    {
+     "den": 58,
+     "num": 29,
+     "pct": "50.0"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r05c3",
+   "expect": [
+    {
+     "den": 58,
+     "num": 35,
+     "pct": "60.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r06c1",
+   "expect": [
+    {
+     "pct": "77.6"
+    },
+    {
+     "pct": "71.4"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r06c2",
+   "expect": [
+    {
+     "pct": "70.5"
+    },
+    {
+     "pct": "77.7"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r06c3",
+   "expect": [
+    {
+     "pct": "78.7"
+    },
+    {
+     "pct": "78.1"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "e_recall",
+    "e_prec"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r07c1",
+   "expect": [
+    {
+     "pct": "96.6"
+    },
+    {
+     "pct": "98.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r07c2",
+   "expect": [
+    {
+     "pct": "100.0"
+    },
+    {
+     "pct": "94.8"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r07c3",
+   "expect": [
+    {
+     "pct": "98.3"
+    },
+    {
+     "pct": "98.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_yes",
+    "q_no"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r08c1",
+   "expect": [
+    {
+     "pct": "81.1"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r08c2",
+   "expect": [
+    {
+     "pct": "48.9"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r08c3",
+   "expect": [
+    {
+     "pct": "83.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r09c1",
+   "expect": [
+    {
+     "pct": "92.0"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r09c2",
+   "expect": [
+    {
+     "pct": "81.2"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r09c3",
+   "expect": [
+    {
+     "pct": "93.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r10c1",
+   "expect": [
+    {
+     "pct": "90.3"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Astra",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r10c2",
+   "expect": [
+    {
+     "pct": "76.2"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Fable",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-T6-r10c3",
+   "expect": [
+    {
+     "pct": "91.7"
+    }
+   ],
+   "kind": "ff",
+   "metrics": [
+    "q_acc"
+   ],
+   "model": "Neon",
+   "source": "hard_benchmark/results.md T6",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H01",
+   "expect": [
+    {
+     "mean": "84.7"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H02",
+   "expect": [
+    {
+     "mean": "52.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H03",
+   "expect": [
+    {
+     "mean": "85.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H04",
+   "expect": [
+    {
+     "mean": "93.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H05",
+   "expect": [
+    {
+     "mean": "80.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H06",
+   "expect": [
+    {
+     "mean": "39.5"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H07",
+   "expect": [
+    {
+     "mean": "53.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H08",
+   "expect": [
+    {
+     "mean": "83.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "source": "README.md headline (mean of 3 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H09",
+   "expect": [
+    {
+     "mean": "23.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Haiku 5.5",
+   "source": "README.md headline (mean of 10 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H10",
+   "expect": [
+    {
+     "mean": "7.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "README.md headline (mean of 10 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H11",
+   "expect": [
+    {
+     "mean": "2.3"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "README.md headline (mean of 10 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H12",
+   "expect": [
+    {
+     "mean": "33.0"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "README.md headline (mean of 10 runs)",
+   "subset": "all"
+  },
+  {
+   "case": "A06-H13",
+   "expect": [
+    {
+     "pct": "73.7"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H14",
+   "expect": [
+    {
+     "pct": "36.8"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H15",
+   "expect": [
+    {
+     "pct": "0.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H16",
+   "expect": [
+    {
+     "pct": "93.9"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H17",
+   "expect": [
+    {
+     "pct": "94.5"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Astra",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H18",
+   "expect": [
+    {
+     "pct": "65.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "t_amb"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H19",
+   "expect": [
+    {
+     "pct": "20.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H20",
+   "expect": [
+    {
+     "pct": "15.0"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "e_exact"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H21",
+   "expect": [
+    {
+     "pct": "56.1"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H22",
+   "expect": [
+    {
+     "pct": "85.4"
+    }
+   ],
+   "kind": "single",
+   "metrics": [
+    "q_bal"
+   ],
+   "model": "Fable",
+   "run": 0,
+   "source": "README.md headline, 39 new items, checked as run 1",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H23",
+   "expect": [
+    {
+     "mean": "3.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Haiku 5.5",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H24",
+   "expect": [
+    {
+     "mean": "5.9"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "DeepSeek V4.1 Flash",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H25",
+   "expect": [
+    {
+     "mean": "2.8"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H26",
+   "expect": [
+    {
+     "mean": "12.6"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "e_all"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H27",
+   "expect": [
+    {
+     "mean": "3.4"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "GPT-5.6 Luna",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H28",
+   "expect": [
+    {
+     "mean": "45.1"
+    }
+   ],
+   "kind": "mean",
+   "metrics": [
+    "q_depends"
+   ],
+   "model": "Qwen 3.8 Flash",
+   "source": "README.md headline, 39 new items",
+   "subset": "new"
+  },
+  {
+   "case": "A06-H29",
+   "expect": {
+    "depends": 8,
+    "items": {
+     "joint_separate_011": 1,
+     "negation_scope_003": 2,
+     "negation_scope_012": 2,
+     "or_scope_003": 1,
+     "same_later_005": 1,
+     "same_later_011": 1,
+     "until_termination_001": 1,
+     "until_termination_002": 1,
+     "until_termination_003": 1,
+     "until_termination_006": 2
+    },
+    "old": 13,
+    "total": 13
+   },
+   "kind": "stuck_both",
+   "source": "results.md prose: 13 questions wrong the same way in all 6 frontier runs, all old, 8 of them depends traces"
+  },
+  {
+   "case": "A06-H30",
+   "expect": 878,
+   "kind": "complete",
+   "models": [
+    "Astra",
+    "Fable"
+   ],
+   "source": "results.md prose: every Astra and Fable run answered all 878 questions"
+  },
+  {
+   "case": "A06-H31",
+   "expect": 466,
+   "kind": "complete_ff",
+   "source": "results.md prose: every formula-first run answered its 466 questions"
+  },
+  {
+   "case": "A06-H32",
+   "expect": [
+    "85.8",
+    "98.6"
+   ],
+   "kind": "range",
+   "metric": "t_clear",
+   "source": "arXiv 2612.36541v1 abstract: clear translation spans 85.8 to 98.6 over six models"
+  },
+  {
+   "case": "A06-H33",
+   "expect": "30.3",
+   "kind": "max",
+   "metric": "e_exact",
+   "source": "arXiv 2612.36541v1 abstract: best exact enumeration is 30.3"
+  },
+  {
+   "case": "A06-H34",
+   "expect": 4,
+   "kind": "below",
+   "limit": 35,
+   "metric": "q_depends",
+   "source": "arXiv 2612.36541v1 abstract: four of six models recognise disagreement under 35 percent of the time"
+  }
+ ]
+}

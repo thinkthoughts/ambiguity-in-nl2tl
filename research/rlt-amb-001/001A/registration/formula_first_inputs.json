@@ -1,0 +1,12 @@
+[
+ {
+  "blob": "7247f7c6ca7281eba9df943818ffed2aa7be7ae9",
+  "commit": "be0d87f8bcb8c03feb7d391106fae83b8bcdda83",
+  "path": "hard_benchmark/items.json"
+ },
+ {
+  "blob": "751e8bdff8aa20b8958fc95727adee6a191d2a13",
+  "commit": "be0d87f8bcb8c03feb7d391106fae83b8bcdda83",
+  "path": "hard_benchmark/answer_key.json"
+ }
+]

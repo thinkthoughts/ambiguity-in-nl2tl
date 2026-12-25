@@ -1,0 +1,434 @@
+[
+ {
+  "id": "P01-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "a -> b and !a | b agree on every battery word"
+ },
+ {
+  "id": "P01-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "Spot decides a -> b and !a | b equivalent"
+ },
+ {
+  "id": "P02-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "b only at step 0 satisfies F b and violates X F b"
+ },
+ {
+  "id": "P02-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "X F b strictly implies F b"
+ },
+ {
+  "id": "P03-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "a always, b never satisfies a W b and violates a U b"
+ },
+ {
+  "id": "P03-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "a U b strictly implies a W b"
+ },
+ {
+  "id": "P04-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "b always, a never satisfies a R b and violates a M b"
+ },
+ {
+  "id": "P04-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "a M b strictly implies a R b"
+ },
+ {
+  "id": "P05-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "alternating a / !a satisfies GF a and violates FG a; one-step cycles and nonempty prefixes give the hand-derived values"
+ },
+ {
+  "id": "P05-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "FG a strictly implies GF a"
+ },
+ {
+  "id": "P06-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "X^2 a, XX a and X X a read to one tree; every hand-derived precedence tree matches"
+ },
+ {
+  "id": "P06-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "X^2 a and X X a equivalent; U right-associativity and unary binding agree with Spot on the hand-written explicit forms"
+ },
+ {
+  "id": "P07-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "all/some/none map to yes/depends/no; a word satisfying only the weaker reading gives depends, never yes"
+ },
+ {
+  "id": "N01-bits",
+  "check": "A07",
+  "path": "independent",
+  "expect": "flipping any one stored acceptance bit is rejected, for every bit in the benchmark"
+ },
+ {
+  "id": "N01-labels",
+  "check": "A07",
+  "path": "independent",
+  "expect": "replacing any one stored label by either other label is rejected, for every trace"
+ },
+ {
+  "id": "N01-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream scorer has no key check: a key label flipped on both key and item changes the score with exit 0 and no warning"
+ },
+ {
+  "id": "N02-visible",
+  "check": "A07",
+  "path": "independent",
+  "expect": "toggling one proposition at step 0 of the visible trace while keeping the machine word is rejected, for every trace"
+ },
+ {
+  "id": "N02-word",
+  "check": "A07",
+  "path": "independent",
+  "expect": "toggling one proposition at letter 0 of the machine word while keeping the visible trace is rejected, for every trace"
+ },
+ {
+  "id": "N03-prop-one-side",
+  "check": "A07",
+  "path": "independent",
+  "expect": "changing a proposition's meaning in the blind file only, or the item only, is rejected"
+ },
+ {
+  "id": "N03-nl-one-side",
+  "check": "A07",
+  "path": "independent",
+  "expect": "changing the sentence in the blind file only, or the key only, is rejected"
+ },
+ {
+  "id": "N03-both-sides",
+  "check": "A07",
+  "path": "independent",
+  "expect": "changing a proposition's meaning in item, rekeyed and blind files together passes the equality gates (known boundary) and is caught by the input digests"
+ },
+ {
+  "id": "N03-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream question() gives the same identity string after a proposition meaning changes, so build would keep the old ID while the prompt text changes"
+ },
+ {
+  "id": "N03-replay-binding",
+  "check": "A07",
+  "path": "independent",
+  "expect": "no committed run record (reply, usage log, batch id or consistency file) carries a digest or copy of the prompt it answered"
+ },
+ {
+  "id": "N04-dup-blind",
+  "check": "A07",
+  "path": "independent",
+  "expect": "duplicate blind id rejected"
+ },
+ {
+  "id": "N04-dup-json-key",
+  "check": "A07",
+  "path": "independent",
+  "expect": "duplicate answer-key id inside the JSON text rejected by the strict reader; the standard reader silently keeps the last"
+ },
+ {
+  "id": "N04-missing",
+  "check": "A07",
+  "path": "independent",
+  "expect": "missing question rejected (blind side and key side)"
+ },
+ {
+  "id": "N04-unknown",
+  "check": "A07",
+  "path": "independent",
+  "expect": "unknown question id and unknown item id rejected"
+ },
+ {
+  "id": "N04-reading",
+  "check": "A07",
+  "path": "independent",
+  "expect": "wrong or out-of-range reading index rejected"
+ },
+ {
+  "id": "N04-dup-gold-I",
+  "check": "A07",
+  "path": "independent",
+  "expect": "an equivalent duplicate gold is flagged: no separating word among supplied traces and battery"
+ },
+ {
+  "id": "N04-dup-gold-S",
+  "check": "A07",
+  "path": "spot",
+  "expect": "Spot proves the duplicated gold equivalent, so the distinct-pair gate rejects it"
+ },
+ {
+  "id": "N05-syntax",
+  "check": "A07",
+  "path": "independent",
+  "expect": "every listed malformed formula is rejected by the independent parser"
+ },
+ {
+  "id": "N05-syntax-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream parser rejects the same malformed formulas"
+ },
+ {
+  "id": "N05-atoms",
+  "check": "A07",
+  "path": "independent",
+  "expect": "undeclared atoms rejected, including true and false, which this syntax reads as identifiers"
+ },
+ {
+  "id": "N05-atoms-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream classify returns invalid for the same undeclared atoms"
+ },
+ {
+  "id": "N05-lasso",
+  "check": "A07",
+  "path": "independent",
+  "expect": "empty cycle, skipped, repeated or reordered step index, repeated proposition, open letter and malformed word are all rejected"
+ },
+ {
+  "id": "N06-missing-file",
+  "check": "A07",
+  "path": "independent",
+  "expect": "strict completeness gate rejects a run with a task file absent"
+ },
+ {
+  "id": "N06-missing-file-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream score omits the absent task and exits 0"
+ },
+ {
+  "id": "N06-duplicate",
+  "check": "A07",
+  "path": "independent",
+  "expect": "strict gate reports conflicting duplicate prediction ids"
+ },
+ {
+  "id": "N06-duplicate-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream score keeps the last duplicate and exits 0 without a warning"
+ },
+ {
+  "id": "N06-unexpected",
+  "check": "A07",
+  "path": "independent",
+  "expect": "strict gate reports an unexpected prediction id"
+ },
+ {
+  "id": "N06-unexpected-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream score ignores an unexpected id and exits 0 without a warning"
+ },
+ {
+  "id": "N06-creator",
+  "check": "A07",
+  "path": "independent",
+  "expect": "strict gate rejects a creator filter that matches no item"
+ },
+ {
+  "id": "N06-creator-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream score accepts an unknown creator (including the wrong letter case) and scores all 97 items without a warning"
+ },
+ {
+  "id": "N07-always-depends",
+  "check": "A07",
+  "path": "independent",
+  "expect": "yes 0.0, no 0.0, depends 100.0, balanced 33.3, overall 196/390 = 50.3"
+ },
+ {
+  "id": "N07-always-depends-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream scorer gives the same figures"
+ },
+ {
+  "id": "N07-weakest",
+  "check": "A07",
+  "path": "spot",
+  "expect": "answering with a weakest reading scores 97/97 ambiguous translation; as a one-formula enumeration it scores 0/97 exact and 0/97 all-golds"
+ },
+ {
+  "id": "N07-one-reading-traces",
+  "check": "A07",
+  "path": "spot",
+  "expect": "answering every trace from one gold reading scores yes 100, no 100, depends 0: balanced 66.7 with no ambiguity recognition"
+ },
+ {
+  "id": "N07-weakest-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream scorer gives the same figures for the weakest-reading strategy"
+ },
+ {
+  "id": "N08-extra",
+  "check": "A07",
+  "path": "spot",
+  "expect": "all golds plus one inequivalent valid formula: all-golds-found succeeds, exact set fails, for all 97 items"
+ },
+ {
+  "id": "N08-duplicate",
+  "check": "A07",
+  "path": "spot",
+  "expect": "all golds with the first repeated in equivalent syntax: exact set still succeeds, so the once-only instruction is not enforced; the strict gate reports the repeat"
+ },
+ {
+  "id": "N08-extra-U",
+  "check": "A07",
+  "path": "upstream",
+  "expect": "upstream scorer agrees on both N08 cases"
+ },
+ {
+  "id": "N08-observed",
+  "check": "A07",
+  "path": "independent",
+  "expect": "count of committed enumerate answers that repeat a reading, and of those, how many still earn exact-set credit, recorded per model"
+ },
+ {
+  "id": "N09-input",
+  "check": "A07",
+  "path": "independent",
+  "expect": "changing one byte of a registered input fails the digest gate"
+ },
+ {
+  "id": "N09-output",
+  "check": "A07",
+  "path": "independent",
+  "expect": "changing one byte of a sealed output fails the seal gate"
+ },
+ {
+  "id": "N09-stale",
+  "check": "A07",
+  "path": "independent",
+  "expect": "replacing a run's stored scores by another run's fails the recomputation gate"
+ },
+ {
+  "id": "N09-cases",
+  "check": "A07",
+  "path": "independent",
+  "expect": "dropping, adding or repeating a case fails the completeness gate"
+ },
+ {
+  "id": "ADD-01-random",
+  "check": "ADD",
+  "path": "spot",
+  "expect": "3000 seeded random formula/word pairs over all operators: independent evaluator and Spot agree on all"
+ },
+ {
+  "id": "ADD-02-ast",
+  "check": "ADD",
+  "path": "upstream",
+  "expect": "upstream parser and independent parser give the same tree for every gold and every valid prediction, and reject the same strings"
+ },
+ {
+  "id": "ADD-03-same",
+  "check": "ADD",
+  "path": "spot",
+  "expect": "upstream 'same answer' for enumerate compares gold hits and the number of extras, not their meaning; the stricter count (equal sets up to equivalence) is recorded beside each published count and is not larger"
+ },
+ {
+  "id": "ADD-04-build",
+  "check": "ADD",
+  "path": "upstream",
+  "expect": "diagnostic: upstream build replayed in scratch from the same rekeyed.json under Spot 2.16.3; byte comparison of its six outputs recorded"
+ },
+ {
+  "id": "ADD-05-ft-grain",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "every reported fine-tune percentage over a known denominator is attainable as k/n at one decimal"
+ },
+ {
+  "id": "ADD-06-ft-recall",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "section 3 recall equals the item-weighted mean of the section 4 old/new split, within rounding, for all four rows"
+ },
+ {
+  "id": "ADD-07-ft-precision",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "section 3 precision equals the item-weighted mean of the section 4 old/new split, within rounding, for all four rows"
+ },
+ {
+  "id": "ADD-08-ft-checkpoint",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "for each of the three families one single reported checkpoint has both depends in 88-90 and balanced in 89.7-91.6, as the headline pairs them"
+ },
+ {
+  "id": "ADD-09-human",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "filled created-item sheet against its key: 60 rated, 8 blank, 48 agree, kappa 0.56, 35 both keep, 13 both drop, 12 human-yes/judge-drop each with one vote, 0 human-no/judge-keep"
+ },
+ {
+  "id": "ADD-10-votes",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "in the judge records, kept is exactly at least 2 of 3 'reasonable' votes, and each item's golds are its kept readings"
+ },
+ {
+  "id": "ADD-11-batches",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "the 31 batch prompts carry exactly the blind questions: same ids, sentences, propositions and traces"
+ },
+ {
+  "id": "ADD-12-vacuity",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "diagnostic: counts of accepted (gold, trace) pairs where every implication antecedent stays false, and of yes-traces satisfied by all readings only that way"
+ },
+ {
+  "id": "ADD-13-models",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "creators, judges and evaluated models are disjoint model sets, as recorded in items, judge records and run folders"
+ },
+ {
+  "id": "ADD-14-usage",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "diagnostic: committed usage logs carry a cost for every request counted in the published cost row"
+ },
+ {
+  "id": "ADD-15-exact-rounding",
+  "check": "ADD",
+  "path": "independent",
+  "expect": "diagnostic: published balanced accuracies recomputed from exact fractions; cells that change at one decimal are listed"
+ },
+ {
+  "id": "ADD-16-single-spot-api",
+  "check": "ADD",
+  "path": "spot",
+  "expect": "every gold pair relation is the same through two Spot routes: product with the negation, and translation of the conjunction"
+ }
+]

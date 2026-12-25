@@ -1,0 +1,8 @@
+# observed 2026-12-24 (America/Denver) via git ls-remote; refs/heads and refs/tags only
+57279d482d55004394c9fc5650e1eb20ecc05471	refs/heads/add-license-and-canary
+d3a506c31f231d3849c97dd5336eb028d55760cb	refs/heads/cleanup/readme
+75c9346d8ebb3c658b414a45561a0f46e4bbca8b	refs/heads/docs/arxiv-link
+b265bd3a7ee810e60b3abb8e824d1a5ea069dcc3	refs/heads/main
+89e199ca87ed056445319a4dd7ca15d74443fe1f	refs/heads/work
+471a45087caf70a559b9b0ad47a69956a0eef8fb	refs/tags/v2
+47c4f8a7d057118d75413d0c3435f78636ec449a	refs/tags/v2^{}
