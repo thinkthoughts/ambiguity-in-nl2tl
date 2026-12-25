@@ -1,0 +1,2192 @@
+{
+ "acceptance": {
+  "created:c01_until_end+followed_by@0": [
+   false,
+   true,
+   true,
+   false,
+   true,
+   true
+  ],
+  "created:c01_until_end+followed_by@1": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c01_until_end+followed_by@2": [
+   true,
+   false,
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c01_until_end+followed_by@3": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "created:c01_until_end+followed_by@4": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c01_until_end+followed_by@5": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c02_until_end+followed_by@0": [
+   true,
+   false,
+   false
+  ],
+  "created:c02_until_end+followed_by@1": [
+   false,
+   true,
+   true
+  ],
+  "created:c02_until_end+followed_by@2": [
+   false,
+   true,
+   false
+  ],
+  "created:c02_until_end+followed_by@3": [
+   true,
+   true,
+   true
+  ],
+  "created:c02_until_end+followed_by@4": [
+   false,
+   false,
+   false
+  ],
+  "created:c03_until_end+followed_by@0": [
+   false,
+   true
+  ],
+  "created:c03_until_end+followed_by@1": [
+   true,
+   true
+  ],
+  "created:c03_until_end+followed_by@2": [
+   false,
+   false
+  ],
+  "created:c04_until_end+followed_by@0": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "created:c04_until_end+followed_by@1": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "created:c04_until_end+followed_by@2": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c04_until_end+followed_by@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c04_until_end+followed_by@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c05_until_end+scope@0": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "created:c05_until_end+scope@1": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "created:c05_until_end+scope@2": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c05_until_end+scope@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c05_until_end+scope@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c06_until_end+scope@0": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c06_until_end+scope@1": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c06_until_end+scope@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c06_until_end+scope@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c07_until_end+scope@0": [
+   false,
+   true
+  ],
+  "created:c07_until_end+scope@1": [
+   true,
+   true
+  ],
+  "created:c07_until_end+scope@2": [
+   false,
+   false
+  ],
+  "created:c08_until_end+scope@0": [
+   false,
+   false,
+   true
+  ],
+  "created:c08_until_end+scope@1": [
+   true,
+   false,
+   false
+  ],
+  "created:c08_until_end+scope@2": [
+   true,
+   true,
+   false
+  ],
+  "created:c08_until_end+scope@3": [
+   true,
+   true,
+   true
+  ],
+  "created:c08_until_end+scope@4": [
+   false,
+   false,
+   false
+  ],
+  "created:c09_until_end+first_occurrence@0": [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c09_until_end+first_occurrence@1": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c09_until_end+first_occurrence@2": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c09_until_end+first_occurrence@3": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c09_until_end+first_occurrence@4": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c09_until_end+first_occurrence@5": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c10_until_end+first_occurrence@0": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "created:c10_until_end+first_occurrence@1": [
+   true,
+   true,
+   true,
+   false,
+   true,
+   false,
+   false
+  ],
+  "created:c10_until_end+first_occurrence@2": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c10_until_end+first_occurrence@3": [
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c10_until_end+first_occurrence@4": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c10_until_end+first_occurrence@5": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c10_until_end+first_occurrence@6": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c11_until_end+first_occurrence@0": [
+   false,
+   true
+  ],
+  "created:c11_until_end+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c11_until_end+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c12_until_end+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c12_until_end+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c12_until_end+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c14_followed_by+scope@0": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c14_followed_by+scope@1": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c14_followed_by+scope@2": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c14_followed_by+scope@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c14_followed_by+scope@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c15_followed_by+scope@0": [
+   false,
+   true,
+   true
+  ],
+  "created:c15_followed_by+scope@1": [
+   true,
+   true,
+   false
+  ],
+  "created:c15_followed_by+scope@2": [
+   true,
+   true,
+   true
+  ],
+  "created:c15_followed_by+scope@3": [
+   false,
+   false,
+   false
+  ],
+  "created:c16_followed_by+scope@0": [
+   true,
+   false
+  ],
+  "created:c16_followed_by+scope@1": [
+   true,
+   true
+  ],
+  "created:c16_followed_by+scope@2": [
+   false,
+   false
+  ],
+  "created:c17_followed_by+first_occurrence@0": [
+   true,
+   false,
+   true
+  ],
+  "created:c17_followed_by+first_occurrence@1": [
+   false,
+   false,
+   true
+  ],
+  "created:c17_followed_by+first_occurrence@2": [
+   true,
+   true,
+   true
+  ],
+  "created:c17_followed_by+first_occurrence@3": [
+   false,
+   false,
+   false
+  ],
+  "created:c18_followed_by+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c18_followed_by+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c18_followed_by+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c19_followed_by+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c19_followed_by+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c19_followed_by+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c20_followed_by+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c20_followed_by+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c20_followed_by+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c21_scope+first_occurrence@0": [
+   false,
+   true
+  ],
+  "created:c21_scope+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c21_scope+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c22_scope+first_occurrence@0": [
+   false,
+   true
+  ],
+  "created:c22_scope+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c22_scope+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c23_scope+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c23_scope+first_occurrence@1": [
+   false,
+   true
+  ],
+  "created:c23_scope+first_occurrence@2": [
+   true,
+   true
+  ],
+  "created:c23_scope+first_occurrence@3": [
+   false,
+   false
+  ],
+  "created:c24_scope+first_occurrence@0": [
+   false,
+   true
+  ],
+  "created:c24_scope+first_occurrence@1": [
+   true,
+   false
+  ],
+  "created:c24_scope+first_occurrence@2": [
+   true,
+   true
+  ],
+  "created:c24_scope+first_occurrence@3": [
+   false,
+   false
+  ],
+  "created:c25_until_end+followed_by+scope@0": [
+   true,
+   false
+  ],
+  "created:c25_until_end+followed_by+scope@1": [
+   true,
+   true
+  ],
+  "created:c25_until_end+followed_by+scope@2": [
+   false,
+   false
+  ],
+  "created:c26_until_end+followed_by+scope@0": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   false
+  ],
+  "created:c26_until_end+followed_by+scope@1": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "created:c26_until_end+followed_by+scope@2": [
+   true,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c26_until_end+followed_by+scope@3": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "created:c26_until_end+followed_by+scope@4": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c26_until_end+followed_by+scope@5": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c27_until_end+followed_by+scope@0": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   false
+  ],
+  "created:c27_until_end+followed_by+scope@1": [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c27_until_end+followed_by+scope@2": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c27_until_end+followed_by+scope@3": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c27_until_end+followed_by+scope@4": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c28_until_end+followed_by+scope@0": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c28_until_end+followed_by+scope@1": [
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   false
+  ],
+  "created:c28_until_end+followed_by+scope@2": [
+   true,
+   false,
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "created:c28_until_end+followed_by+scope@3": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c28_until_end+followed_by+scope@4": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c28_until_end+followed_by+scope@5": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c29_until_end+followed_by+first_occurrence@0": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c29_until_end+followed_by+first_occurrence@1": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "created:c29_until_end+followed_by+first_occurrence@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c29_until_end+followed_by+first_occurrence@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c30_until_end+followed_by+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c30_until_end+followed_by+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c30_until_end+followed_by+first_occurrence@2": [
+   false,
+   false
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@0": [
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@1": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@2": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@3": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@4": [
+   true,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@5": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c31_until_end+followed_by+first_occurrence@6": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@0": [
+   true,
+   true,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@1": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@2": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@3": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   true,
+   false
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@4": [
+   true,
+   false,
+   true,
+   false,
+   false,
+   false,
+   true
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@5": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@6": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c32_until_end+followed_by+first_occurrence@7": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c33_until_end+scope+first_occurrence@0": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "created:c33_until_end+scope+first_occurrence@1": [
+   true,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c33_until_end+scope+first_occurrence@2": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "created:c33_until_end+scope+first_occurrence@3": [
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "created:c33_until_end+scope+first_occurrence@4": [
+   true,
+   false,
+   true,
+   false,
+   false
+  ],
+  "created:c33_until_end+scope+first_occurrence@5": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c33_until_end+scope+first_occurrence@6": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c34_until_end+scope+first_occurrence@0": [
+   true,
+   true,
+   false
+  ],
+  "created:c34_until_end+scope+first_occurrence@1": [
+   false,
+   false,
+   true
+  ],
+  "created:c34_until_end+scope+first_occurrence@2": [
+   true,
+   false,
+   false
+  ],
+  "created:c34_until_end+scope+first_occurrence@3": [
+   true,
+   true,
+   true
+  ],
+  "created:c34_until_end+scope+first_occurrence@4": [
+   false,
+   false,
+   false
+  ],
+  "created:c35_until_end+scope+first_occurrence@0": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "created:c35_until_end+scope+first_occurrence@1": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "created:c35_until_end+scope+first_occurrence@2": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c35_until_end+scope+first_occurrence@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c35_until_end+scope+first_occurrence@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c36_until_end+scope+first_occurrence@0": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c36_until_end+scope+first_occurrence@1": [
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c36_until_end+scope+first_occurrence@2": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "created:c36_until_end+scope+first_occurrence@3": [
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c36_until_end+scope+first_occurrence@4": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c36_until_end+scope+first_occurrence@5": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c36_until_end+scope+first_occurrence@6": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c36_until_end+scope+first_occurrence@7": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c37_followed_by+scope+first_occurrence@0": [
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c37_followed_by+scope+first_occurrence@1": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c37_followed_by+scope+first_occurrence@2": [
+   true,
+   false,
+   true,
+   false,
+   false
+  ],
+  "created:c37_followed_by+scope+first_occurrence@3": [
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "created:c37_followed_by+scope+first_occurrence@4": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c37_followed_by+scope+first_occurrence@5": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c38_followed_by+scope+first_occurrence@0": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "created:c38_followed_by+scope+first_occurrence@1": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "created:c38_followed_by+scope+first_occurrence@2": [
+   true,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c38_followed_by+scope+first_occurrence@3": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c38_followed_by+scope+first_occurrence@4": [
+   false,
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c38_followed_by+scope+first_occurrence@5": [
+   true,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "created:c38_followed_by+scope+first_occurrence@6": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c38_followed_by+scope+first_occurrence@7": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c39_followed_by+scope+first_occurrence@0": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "created:c39_followed_by+scope+first_occurrence@1": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "created:c39_followed_by+scope+first_occurrence@2": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "created:c39_followed_by+scope+first_occurrence@3": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "created:c39_followed_by+scope+first_occurrence@4": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "created:c39_followed_by+scope+first_occurrence@5": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "created:c40_followed_by+scope+first_occurrence@0": [
+   true,
+   false
+  ],
+  "created:c40_followed_by+scope+first_occurrence@1": [
+   true,
+   true
+  ],
+  "created:c40_followed_by+scope+first_occurrence@2": [
+   false,
+   false
+  ],
+  "retained:joint_separate_003@0": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "retained:joint_separate_003@1": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "retained:joint_separate_003@2": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "retained:joint_separate_003@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:joint_separate_003@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:joint_separate_004@0": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "retained:joint_separate_004@1": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "retained:joint_separate_004@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:joint_separate_004@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:joint_separate_005@0": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "retained:joint_separate_005@1": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "retained:joint_separate_005@2": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "retained:joint_separate_005@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:joint_separate_005@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:joint_separate_006@0": [
+   true,
+   false
+  ],
+  "retained:joint_separate_006@1": [
+   true,
+   true
+  ],
+  "retained:joint_separate_006@2": [
+   false,
+   false
+  ],
+  "retained:joint_separate_007@0": [
+   false,
+   true
+  ],
+  "retained:joint_separate_007@1": [
+   true,
+   true
+  ],
+  "retained:joint_separate_007@2": [
+   false,
+   false
+  ],
+  "retained:joint_separate_008@0": [
+   true,
+   false
+  ],
+  "retained:joint_separate_008@1": [
+   true,
+   true
+  ],
+  "retained:joint_separate_008@2": [
+   false,
+   false
+  ],
+  "retained:joint_separate_010@0": [
+   true,
+   false
+  ],
+  "retained:joint_separate_010@1": [
+   false,
+   true
+  ],
+  "retained:joint_separate_010@2": [
+   true,
+   true
+  ],
+  "retained:joint_separate_010@3": [
+   false,
+   false
+  ],
+  "retained:joint_separate_011@0": [
+   false,
+   true
+  ],
+  "retained:joint_separate_011@1": [
+   true,
+   true
+  ],
+  "retained:joint_separate_011@2": [
+   false,
+   false
+  ],
+  "retained:joint_separate_012@0": [
+   false,
+   true
+  ],
+  "retained:joint_separate_012@1": [
+   true,
+   true
+  ],
+  "retained:joint_separate_012@2": [
+   false,
+   false
+  ],
+  "retained:negation_scope_001@0": [
+   false,
+   true
+  ],
+  "retained:negation_scope_001@1": [
+   true,
+   true
+  ],
+  "retained:negation_scope_001@2": [
+   false,
+   false
+  ],
+  "retained:negation_scope_003@0": [
+   false,
+   true
+  ],
+  "retained:negation_scope_003@1": [
+   true,
+   true
+  ],
+  "retained:negation_scope_003@2": [
+   false,
+   false
+  ],
+  "retained:negation_scope_004@0": [
+   true,
+   false
+  ],
+  "retained:negation_scope_004@1": [
+   true,
+   true
+  ],
+  "retained:negation_scope_004@2": [
+   false,
+   false
+  ],
+  "retained:negation_scope_012@0": [
+   true,
+   false
+  ],
+  "retained:negation_scope_012@1": [
+   false,
+   true
+  ],
+  "retained:negation_scope_012@2": [
+   true,
+   true
+  ],
+  "retained:negation_scope_012@3": [
+   false,
+   false
+  ],
+  "retained:next_later_001@0": [
+   false,
+   true
+  ],
+  "retained:next_later_001@1": [
+   true,
+   true
+  ],
+  "retained:next_later_001@2": [
+   false,
+   false
+  ],
+  "retained:next_later_002@0": [
+   false,
+   true,
+   false
+  ],
+  "retained:next_later_002@1": [
+   true,
+   true,
+   false
+  ],
+  "retained:next_later_002@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:next_later_002@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:next_later_003@0": [
+   true,
+   false
+  ],
+  "retained:next_later_003@1": [
+   true,
+   true
+  ],
+  "retained:next_later_003@2": [
+   false,
+   false
+  ],
+  "retained:next_later_004@0": [
+   true,
+   false
+  ],
+  "retained:next_later_004@1": [
+   true,
+   true
+  ],
+  "retained:next_later_004@2": [
+   false,
+   false
+  ],
+  "retained:next_later_006@0": [
+   false,
+   true
+  ],
+  "retained:next_later_006@1": [
+   true,
+   true
+  ],
+  "retained:next_later_006@2": [
+   false,
+   false
+  ],
+  "retained:next_later_007@0": [
+   true,
+   false
+  ],
+  "retained:next_later_007@1": [
+   true,
+   true
+  ],
+  "retained:next_later_007@2": [
+   false,
+   false
+  ],
+  "retained:next_later_009@0": [
+   false,
+   true,
+   true
+  ],
+  "retained:next_later_009@1": [
+   false,
+   false,
+   true
+  ],
+  "retained:next_later_009@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:next_later_009@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:next_later_010@0": [
+   false,
+   true
+  ],
+  "retained:next_later_010@1": [
+   true,
+   true
+  ],
+  "retained:next_later_010@2": [
+   false,
+   false
+  ],
+  "retained:next_later_011@0": [
+   true,
+   false
+  ],
+  "retained:next_later_011@1": [
+   true,
+   true
+  ],
+  "retained:next_later_011@2": [
+   false,
+   false
+  ],
+  "retained:or_scope_003@0": [
+   false,
+   true
+  ],
+  "retained:or_scope_003@1": [
+   true,
+   false
+  ],
+  "retained:or_scope_003@2": [
+   true,
+   true
+  ],
+  "retained:or_scope_003@3": [
+   false,
+   false
+  ],
+  "retained:or_scope_005@0": [
+   false,
+   true
+  ],
+  "retained:or_scope_005@1": [
+   true,
+   true
+  ],
+  "retained:or_scope_005@2": [
+   false,
+   false
+  ],
+  "retained:or_scope_006@0": [
+   true,
+   false
+  ],
+  "retained:or_scope_006@1": [
+   true,
+   true
+  ],
+  "retained:or_scope_006@2": [
+   false,
+   false
+  ],
+  "retained:same_later_001@0": [
+   false,
+   true
+  ],
+  "retained:same_later_001@1": [
+   true,
+   true
+  ],
+  "retained:same_later_001@2": [
+   false,
+   false
+  ],
+  "retained:same_later_002@0": [
+   true,
+   false
+  ],
+  "retained:same_later_002@1": [
+   true,
+   true
+  ],
+  "retained:same_later_002@2": [
+   false,
+   false
+  ],
+  "retained:same_later_005@0": [
+   true,
+   false
+  ],
+  "retained:same_later_005@1": [
+   true,
+   true
+  ],
+  "retained:same_later_005@2": [
+   false,
+   false
+  ],
+  "retained:same_later_009@0": [
+   false,
+   true,
+   true
+  ],
+  "retained:same_later_009@1": [
+   false,
+   false,
+   true
+  ],
+  "retained:same_later_009@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:same_later_009@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:same_later_011@0": [
+   true,
+   false,
+   false
+  ],
+  "retained:same_later_011@1": [
+   false,
+   false,
+   true
+  ],
+  "retained:same_later_011@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:same_later_011@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:same_later_012@0": [
+   false,
+   true,
+   true
+  ],
+  "retained:same_later_012@1": [
+   true,
+   true,
+   false
+  ],
+  "retained:same_later_012@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:same_later_012@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:until_termination_001@0": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "retained:until_termination_001@1": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "retained:until_termination_001@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:until_termination_001@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:until_termination_002@0": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "retained:until_termination_002@1": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "retained:until_termination_002@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:until_termination_002@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:until_termination_003@0": [
+   false,
+   true
+  ],
+  "retained:until_termination_003@1": [
+   true,
+   true
+  ],
+  "retained:until_termination_003@2": [
+   false,
+   false
+  ],
+  "retained:until_termination_004@0": [
+   true,
+   false
+  ],
+  "retained:until_termination_004@1": [
+   true,
+   true
+  ],
+  "retained:until_termination_004@2": [
+   false,
+   false
+  ],
+  "retained:until_termination_005@0": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "retained:until_termination_005@1": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "retained:until_termination_005@2": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "retained:until_termination_005@3": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "retained:until_termination_006@0": [
+   true,
+   false,
+   true
+  ],
+  "retained:until_termination_006@1": [
+   true,
+   true,
+   false
+  ],
+  "retained:until_termination_006@2": [
+   true,
+   true,
+   true
+  ],
+  "retained:until_termination_006@3": [
+   false,
+   false,
+   false
+  ],
+  "retained:until_termination_007@0": [
+   true,
+   false
+  ],
+  "retained:until_termination_007@1": [
+   true,
+   true
+  ],
+  "retained:until_termination_007@2": [
+   false,
+   false
+  ],
+  "retained:until_termination_008@0": [
+   false,
+   true
+  ],
+  "retained:until_termination_008@1": [
+   true,
+   true
+  ],
+  "retained:until_termination_008@2": [
+   false,
+   false
+  ],
+  "retained:until_termination_009@0": [
+   true,
+   false
+  ],
+  "retained:until_termination_009@1": [
+   true,
+   true
+  ],
+  "retained:until_termination_009@2": [
+   false,
+   false
+  ],
+  "unified:business_hours_checkins_reservations@0": [
+   false,
+   true
+  ],
+  "unified:business_hours_checkins_reservations@1": [
+   true,
+   false
+  ],
+  "unified:business_hours_checkins_reservations@2": [
+   true,
+   true
+  ],
+  "unified:business_hours_checkins_reservations@3": [
+   false,
+   false
+  ],
+  "unified:continuing_channel_service@0": [
+   false,
+   true
+  ],
+  "unified:continuing_channel_service@1": [
+   true,
+   true
+  ],
+  "unified:continuing_channel_service@2": [
+   false,
+   false
+  ],
+  "unified:fan_after_two_high_readings@0": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "unified:fan_after_two_high_readings@1": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "unified:fan_after_two_high_readings@2": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "unified:fan_after_two_high_readings@3": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "unified:fan_after_two_high_readings@4": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "unified:fan_after_two_high_readings@5": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "unified:fan_after_two_high_readings@6": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "unified:first_grant_check_until_done@0": [
+   false,
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "unified:first_grant_check_until_done@1": [
+   false,
+   false,
+   true,
+   true,
+   false,
+   false
+  ],
+  "unified:first_grant_check_until_done@2": [
+   true,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "unified:first_grant_check_until_done@3": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "unified:first_grant_check_until_done@4": [
+   true,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "unified:first_grant_check_until_done@5": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "unified:first_grant_check_until_done@6": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "unified:first_job_marker_scope@0": [
+   false,
+   true
+  ],
+  "unified:first_job_marker_scope@1": [
+   true,
+   true
+  ],
+  "unified:first_job_marker_scope@2": [
+   false,
+   false
+  ],
+  "unified:heater_fan_two_steps_recurring@0": [
+   true,
+   false
+  ],
+  "unified:heater_fan_two_steps_recurring@1": [
+   true,
+   true
+  ],
+  "unified:heater_fan_two_steps_recurring@2": [
+   false,
+   false
+  ],
+  "unified:high_before_low@0": [
+   false,
+   true
+  ],
+  "unified:high_before_low@1": [
+   true,
+   true
+  ],
+  "unified:high_before_low@2": [
+   false,
+   false
+  ],
+  "unified:hold_paused_deadline@0": [
+   true,
+   false
+  ],
+  "unified:hold_paused_deadline@1": [
+   false,
+   true
+  ],
+  "unified:hold_paused_deadline@2": [
+   true,
+   true
+  ],
+  "unified:hold_paused_deadline@3": [
+   false,
+   false
+  ],
+  "unified:job_workers_overload@0": [
+   false,
+   true
+  ],
+  "unified:job_workers_overload@1": [
+   true,
+   true
+  ],
+  "unified:job_workers_overload@2": [
+   false,
+   false
+  ],
+  "unified:meeting_interruptions_bounded_existence@0": [
+   false,
+   true
+  ],
+  "unified:meeting_interruptions_bounded_existence@1": [
+   true,
+   true
+  ],
+  "unified:meeting_interruptions_bounded_existence@2": [
+   false,
+   false
+  ],
+  "unified:nested_endpoint_waiver@0": [
+   true,
+   false
+  ],
+  "unified:nested_endpoint_waiver@1": [
+   false,
+   true
+  ],
+  "unified:nested_endpoint_waiver@2": [
+   true,
+   true
+  ],
+  "unified:nested_endpoint_waiver@3": [
+   false,
+   false
+  ],
+  "unified:overlap_escalation@0": [
+   true,
+   false
+  ],
+  "unified:overlap_escalation@1": [
+   true,
+   true
+  ],
+  "unified:overlap_escalation@2": [
+   false,
+   false
+  ],
+  "unified:reset_lockout_modes@0": [
+   true,
+   false
+  ],
+  "unified:reset_lockout_modes@1": [
+   true,
+   true
+  ],
+  "unified:reset_lockout_modes@2": [
+   false,
+   false
+  ],
+  "unified:single_extension_deadline@0": [
+   true,
+   false
+  ],
+  "unified:single_extension_deadline@1": [
+   true,
+   true
+  ],
+  "unified:single_extension_deadline@2": [
+   false,
+   false
+  ],
+  "unified:spike_alarm_ack@0": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "unified:spike_alarm_ack@1": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "unified:spike_alarm_ack@2": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "unified:spike_alarm_ack@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "unified:spike_alarm_ack@4": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "unified:third_pulse_overflow_in_window@0": [
+   true,
+   false
+  ],
+  "unified:third_pulse_overflow_in_window@1": [
+   true,
+   true
+  ],
+  "unified:third_pulse_overflow_in_window@2": [
+   false,
+   false
+  ],
+  "unified:valve_request_answer@0": [
+   true,
+   false
+  ],
+  "unified:valve_request_answer@1": [
+   true,
+   true
+  ],
+  "unified:valve_request_answer@2": [
+   false,
+   false
+  ],
+  "unified:waiver_and_response_scope@0": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "unified:waiver_and_response_scope@1": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "unified:waiver_and_response_scope@2": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "unified:waiver_and_response_scope@3": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "unified:waiver_and_response_scope@4": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "unused_propositions": {
+  "unified:fan_after_two_high_readings#0": [
+   "d",
+   "n",
+   "t"
+  ],
+  "unified:fan_after_two_high_readings#1": [
+   "d",
+   "n",
+   "t"
+  ],
+  "unified:fan_after_two_high_readings#2": [
+   "d",
+   "n",
+   "t"
+  ],
+  "unified:fan_after_two_high_readings#3": [
+   "d",
+   "n",
+   "t"
+  ],
+  "unified:first_grant_check_until_done#0": [
+   "e"
+  ],
+  "unified:first_grant_check_until_done#1": [
+   "e"
+  ],
+  "unified:first_grant_check_until_done#2": [
+   "e"
+  ],
+  "unified:first_grant_check_until_done#3": [
+   "e"
+  ],
+  "unified:first_grant_check_until_done#4": [
+   "e"
+  ],
+  "unified:first_grant_check_until_done#5": [
+   "e"
+  ],
+  "unified:heater_fan_two_steps_recurring#0": [
+   "m",
+   "s",
+   "v"
+  ],
+  "unified:heater_fan_two_steps_recurring#1": [
+   "m",
+   "s",
+   "v"
+  ]
+ }
+}

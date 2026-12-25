@@ -1,0 +1,5 @@
+    27811 formula answers, 11201 distinct per item, 660 invalid uses; 37818 prediction/gold pairs, 17676 repeat-run pairs
+    prediction equivalence: 12954/55494
+    prediction equivalence: 22535/55494
+    prediction equivalence: 39360/55494
+[classify] 3 cases: {'PASS': 3}

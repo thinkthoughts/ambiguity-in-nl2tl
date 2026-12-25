@@ -1,0 +1,85 @@
+[finish] 3 cases: {'PASS': 2, 'NOT_RUN': 1}
+    NOT_RUN A08-second-host "independent VPS replay; see VPS_ACCEPTANCE.md"
+{
+ "by_check": {
+  "A01": {
+   "BLOCKED": 1,
+   "PASS": 178
+  },
+  "A02": {
+   "PASS": 987
+  },
+  "A03": {
+   "PASS": 1176
+  },
+  "A04": {
+   "PASS": 421
+  },
+  "A05": {
+   "PASS": 3496
+  },
+  "A06": {
+   "BLOCKED": 160,
+   "FAIL": 2,
+   "PASS": 457
+  },
+  "A07": {
+   "PASS": 56
+  },
+  "A08": {
+   "NOT_RUN": 1,
+   "PASS": 2
+  },
+  "ADD": {
+   "FAIL": 4,
+   "PASS": 13
+  }
+ },
+ "by_status": {
+  "BLOCKED": 161,
+  "FAIL": 6,
+  "NOT_RUN": 1,
+  "PASS": 6786
+ },
+ "not_pass": [
+  {
+   "case": "A01-paper-tables",
+   "status": "BLOCKED"
+  },
+  {
+   "case": "A06-T4-r15c1",
+   "status": "BLOCKED"
+  },
+  {
+   "case": "A06-T4-r15c4",
+   "status": "FAIL"
+  },
+  {
+   "case": "A06-H29",
+   "status": "FAIL"
+  },
+  {
+   "case": "ADD-07-ft-precision",
+   "status": "FAIL"
+  },
+  {
+   "case": "ADD-08-ft-checkpoint",
+   "status": "FAIL"
+  },
+  {
+   "case": "ADD-13-models",
+   "status": "FAIL"
+  },
+  {
+   "case": "ADD-14-usage",
+   "status": "FAIL"
+  },
+  {
+   "case": "A08-second-host",
+   "status": "NOT_RUN"
+  }
+ ],
+ "status_digest": "7b60cb68b2682b81da4f204d363e5cd353822dad0758335cc63a525105a6593f",
+ "total": 6954
+}
+

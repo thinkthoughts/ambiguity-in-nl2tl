@@ -1,0 +1,5567 @@
+[
+ {
+  "case": "A06-T1-r01c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 72,
+    "num": 60,
+    "pct": "83.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 72,
+    "num": 60,
+    "pct": "83.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r01c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 53,
+    "num": 46,
+    "pct": "86.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 53,
+    "num": 46,
+    "pct": "86.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r01c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 19,
+    "num": 14,
+    "pct": "73.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 19,
+    "num": 14,
+    "pct": "73.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r01c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 65,
+    "num": 52,
+    "pct": "80.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 65,
+    "num": 52,
+    "pct": "80.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r01c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 45,
+    "num": 39,
+    "pct": "86.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 45,
+    "num": 39,
+    "pct": "86.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r01c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 20,
+    "num": 13,
+    "pct": "65.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 20,
+    "num": 13,
+    "pct": "65.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 207,
+    "num": 204,
+    "pct": "98.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 207,
+    "num": 204,
+    "pct": "98.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 132,
+    "num": 130,
+    "pct": "98.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 132,
+    "num": 130,
+    "pct": "98.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 75,
+    "num": 74,
+    "pct": "98.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 75,
+    "num": 74,
+    "pct": "98.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 185,
+    "num": 180,
+    "pct": "97.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 185,
+    "num": 180,
+    "pct": "97.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 110,
+    "num": 109,
+    "pct": "99.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 110,
+    "num": 109,
+    "pct": "99.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r02c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 75,
+    "num": 71,
+    "pct": "94.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 75,
+    "num": 71,
+    "pct": "94.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 72,
+    "num": 58,
+    "pct": "80.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 72,
+    "num": 58,
+    "pct": "80.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 53,
+    "num": 44,
+    "pct": "83.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 53,
+    "num": 44,
+    "pct": "83.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 19,
+    "num": 14,
+    "pct": "73.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 19,
+    "num": 14,
+    "pct": "73.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 65,
+    "num": 51,
+    "pct": "78.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 65,
+    "num": 51,
+    "pct": "78.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 45,
+    "num": 39,
+    "pct": "86.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 45,
+    "num": 39,
+    "pct": "86.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r03c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 20,
+    "num": 12,
+    "pct": "60.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 20,
+    "num": 12,
+    "pct": "60.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 72,
+    "num": 17,
+    "pct": "23.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 72,
+    "num": 17,
+    "pct": "23.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 53,
+    "num": 17,
+    "pct": "32.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 53,
+    "num": 17,
+    "pct": "32.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 19,
+    "num": 0,
+    "pct": "0.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 19,
+    "num": 0,
+    "pct": "0.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 65,
+    "num": 20,
+    "pct": "30.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 65,
+    "num": 20,
+    "pct": "30.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 45,
+    "num": 17,
+    "pct": "37.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 45,
+    "num": 17,
+    "pct": "37.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r04c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 20,
+    "num": 3,
+    "pct": "15.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 20,
+    "num": 3,
+    "pct": "15.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 72,
+    "num": 41,
+    "pct": "56.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 72,
+    "num": 41,
+    "pct": "56.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 53,
+    "num": 34,
+    "pct": "64.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 53,
+    "num": 34,
+    "pct": "64.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 19,
+    "num": 7,
+    "pct": "36.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 19,
+    "num": 7,
+    "pct": "36.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 65,
+    "num": 27,
+    "pct": "41.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 65,
+    "num": 27,
+    "pct": "41.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 45,
+    "num": 23,
+    "pct": "51.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 45,
+    "num": 23,
+    "pct": "51.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r05c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 20,
+    "num": 4,
+    "pct": "20.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 20,
+    "num": 4,
+    "pct": "20.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "76.3"
+   },
+   {
+    "pct": "69.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "76.3"
+   },
+   {
+    "pct": "69.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "79.9"
+   },
+   {
+    "pct": "74.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "79.9"
+   },
+   {
+    "pct": "74.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "66.2"
+   },
+   {
+    "pct": "53.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "66.2"
+   },
+   {
+    "pct": "53.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "64.4"
+   },
+   {
+    "pct": "76.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "64.4"
+   },
+   {
+    "pct": "76.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "70.9"
+   },
+   {
+    "pct": "80.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "70.9"
+   },
+   {
+    "pct": "80.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r06c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "49.9"
+   },
+   {
+    "pct": "67.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "49.9"
+   },
+   {
+    "pct": "67.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "94.4"
+   },
+   {
+    "pct": "98.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "94.4"
+   },
+   {
+    "pct": "98.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "96.2"
+   },
+   {
+    "pct": "98.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "96.2"
+   },
+   {
+    "pct": "98.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "89.5"
+   },
+   {
+    "pct": "100.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "89.5"
+   },
+   {
+    "pct": "100.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "95.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "95.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "93.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "93.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r07c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "100.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "100.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "87.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "87.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "82.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "82.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "93.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "93.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "51.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "51.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "47.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "47.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r08c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "93.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "93.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "92.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "92.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "94.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "94.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "82.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "82.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "80.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "80.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r09c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "85.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "85.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "92.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "92.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "91.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "91.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "94.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "94.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "75.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "75.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "all",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "76.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "76.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "old",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T1-r10c6",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "74.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "74.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T1",
+  "subset": "new",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T2-r01c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 8,
+    "pct": "66.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 8,
+    "pct": "66.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r01c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r01c4",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 5,
+    "pct": "41.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 5,
+    "pct": "41.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r01c5",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "90.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "90.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r02c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 7,
+    "pct": "58.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 7,
+    "pct": "58.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r02c3",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r02c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 1,
+    "pct": "8.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 1,
+    "pct": "8.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r02c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:until_end",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r03c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 8,
+    "pct": "72.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 8,
+    "pct": "72.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r03c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 0
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 0
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r03c4",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 1,
+    "pct": "9.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 1,
+    "pct": "9.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r03c5",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "96.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "96.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r04c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 7,
+    "pct": "58.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 7,
+    "pct": "58.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r04c3",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r04c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 3,
+    "pct": "25.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 3,
+    "pct": "25.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r04c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "67.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "67.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:followed_by",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r05c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 8,
+    "pct": "72.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 8,
+    "pct": "72.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r05c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 0
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 0
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r05c4",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 11,
+    "num": 6,
+    "pct": "54.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 11,
+    "num": 6,
+    "pct": "54.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r05c5",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "96.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "96.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r06c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 9,
+    "pct": "75.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 9,
+    "pct": "75.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r06c3",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r06c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r06c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "50.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "50.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:scope",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r07c2",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 10,
+    "pct": "83.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 10,
+    "pct": "83.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r07c3",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 0
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r07c4",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 12,
+    "num": 4,
+    "pct": "33.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 4,
+    "pct": "33.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r07c5",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "91.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "91.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T2-r08c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 8,
+    "pct": "66.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 8,
+    "pct": "66.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T2-r08c3",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 2,
+    "pct": "16.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T2-r08c4",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 12,
+    "num": 3,
+    "pct": "25.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 12,
+    "num": 3,
+    "pct": "25.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T2-r08c5",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "58.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "58.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T2",
+  "subset": "type:first_occurrence",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T3-r01c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "86.1",
+    "mean": "84.7",
+    "min": "83.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "86.1",
+    "mean": "84.7",
+    "min": "83.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T3-r01c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "81.5",
+    "mean": "80.5",
+    "min": "80.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "81.5",
+    "mean": "80.5",
+    "min": "80.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T3-r02c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "98.6",
+    "mean": "98.6",
+    "min": "98.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "98.6",
+    "mean": "98.6",
+    "min": "98.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T3-r02c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "97.3",
+    "mean": "97.3",
+    "min": "97.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "97.3",
+    "mean": "97.3",
+    "min": "97.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T3-r03c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "83.3",
+    "mean": "81.9",
+    "min": "80.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "83.3",
+    "mean": "81.9",
+    "min": "80.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T3-r03c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "78.5",
+    "mean": "78.0",
+    "min": "76.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "78.5",
+    "mean": "78.0",
+    "min": "76.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T3-r04c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "29.2",
+    "mean": "25.9",
+    "min": "23.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "29.2",
+    "mean": "25.9",
+    "min": "23.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T3-r04c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "32.3",
+    "mean": "30.3",
+    "min": "27.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "32.3",
+    "mean": "30.3",
+    "min": "27.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T3-r05c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "56.9",
+    "mean": "52.8",
+    "min": "48.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "56.9",
+    "mean": "52.8",
+    "min": "48.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T3-r05c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "41.5",
+    "mean": "39.5",
+    "min": "35.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "41.5",
+    "mean": "39.5",
+    "min": "35.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T3-r06c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "mean": "74.0"
+   },
+   {
+    "mean": "71.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "74.0"
+   },
+   {
+    "mean": "71.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T3-r06c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "mean": "64.1"
+   },
+   {
+    "mean": "75.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "64.1"
+   },
+   {
+    "mean": "75.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T3-r07c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "87.0",
+    "mean": "85.5",
+    "min": "84.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "87.0",
+    "mean": "85.5",
+    "min": "84.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T3-r07c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "55.7",
+    "mean": "53.3",
+    "min": "51.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "55.7",
+    "mean": "53.3",
+    "min": "51.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T3-r08c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "max": "93.8",
+    "mean": "93.5",
+    "min": "93.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "93.8",
+    "mean": "93.5",
+    "min": "93.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T3-r08c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "max": "84.2",
+    "mean": "83.0",
+    "min": "82.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "84.2",
+    "mean": "83.0",
+    "min": "82.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T3",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T3-r09c1",
+  "match": true,
+  "model": "Astra",
+  "published": {
+   "den": 279,
+   "num": 262,
+   "pct": "93.9"
+  },
+  "recomputed": {
+   "den": 279,
+   "num": 262,
+   "pct": "93.9"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T3-r09c2",
+  "match": true,
+  "model": "Fable",
+  "published": {
+   "den": 250,
+   "num": 224,
+   "pct": "89.6"
+  },
+  "recomputed": {
+   "den": 250,
+   "num": 224,
+   "pct": "89.6"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T3-r10c1",
+  "match": true,
+  "model": "Astra",
+  "published": {
+   "den": 72,
+   "num": 44,
+   "pct": "61.1"
+  },
+  "recomputed": {
+   "den": 72,
+   "num": 44,
+   "pct": "61.1"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T3-r10c2",
+  "match": true,
+  "model": "Fable",
+  "published": {
+   "den": 65,
+   "num": 31,
+   "pct": "47.7"
+  },
+  "recomputed": {
+   "den": 65,
+   "num": 31,
+   "pct": "47.7"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T3-r11c1",
+  "match": true,
+  "model": "Astra",
+  "published": {
+   "den": 275,
+   "num": 266,
+   "pct": "96.7"
+  },
+  "recomputed": {
+   "den": 275,
+   "num": 266,
+   "pct": "96.7"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T3-r11c2",
+  "match": true,
+  "model": "Fable",
+  "published": {
+   "den": 252,
+   "num": 228,
+   "pct": "90.5"
+  },
+  "recomputed": {
+   "den": 252,
+   "num": 228,
+   "pct": "90.5"
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T3-r12c1",
+  "match": true,
+  "model": "Astra",
+  "published": {
+   "new": 20,
+   "old": 40,
+   "total": 60
+  },
+  "recomputed": {
+   "new": 20,
+   "old": 40,
+   "total": 60
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T3-r12c2",
+  "match": true,
+  "model": "Fable",
+  "published": {
+   "new": 34,
+   "old": 38,
+   "total": 72
+  },
+  "recomputed": {
+   "new": 34,
+   "old": 38,
+   "total": 72
+  },
+  "source": "hard_benchmark/results.md T3",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T4-r01c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "84.5",
+    "mean": "80.5",
+    "min": "75.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "84.5",
+    "mean": "80.5",
+    "min": "75.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T4-r01c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "85.6",
+    "mean": "79.2",
+    "min": "74.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "85.6",
+    "mean": "79.2",
+    "min": "74.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T4-r01c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "74.2",
+    "mean": "67.8",
+    "min": "61.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "74.2",
+    "mean": "67.8",
+    "min": "61.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T4-r01c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "74.2",
+    "mean": "69.7",
+    "min": "63.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "74.2",
+    "mean": "69.7",
+    "min": "63.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T4-r02c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "92.2",
+    "mean": "91.0",
+    "min": "89.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "92.2",
+    "mean": "91.0",
+    "min": "89.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T4-r02c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "94.6",
+    "mean": "92.5",
+    "min": "90.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "94.6",
+    "mean": "92.5",
+    "min": "90.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T4-r02c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "89.5",
+    "mean": "85.8",
+    "min": "82.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "89.5",
+    "mean": "85.8",
+    "min": "82.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T4-r02c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "90.8",
+    "mean": "89.5",
+    "min": "87.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "90.8",
+    "mean": "89.5",
+    "min": "87.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T4-r03c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "73.2",
+    "mean": "69.9",
+    "min": "67.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "73.2",
+    "mean": "69.9",
+    "min": "67.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T4-r03c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "75.3",
+    "mean": "69.9",
+    "min": "64.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "75.3",
+    "mean": "69.9",
+    "min": "64.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T4-r03c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "60.8",
+    "mean": "53.0",
+    "min": "46.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "60.8",
+    "mean": "53.0",
+    "min": "46.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T4-r03c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "64.9",
+    "mean": "58.7",
+    "min": "52.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "64.9",
+    "mean": "58.7",
+    "min": "52.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T4-r04c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "16.5",
+    "mean": "12.5",
+    "min": "9.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "16.5",
+    "mean": "12.5",
+    "min": "9.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T4-r04c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "17.5",
+    "mean": "11.9",
+    "min": "7.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "17.5",
+    "mean": "11.9",
+    "min": "7.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T4-r04c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "10.3",
+    "mean": "6.5",
+    "min": "2.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "10.3",
+    "mean": "6.5",
+    "min": "2.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T4-r04c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "22.7",
+    "mean": "18.1",
+    "min": "13.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "22.7",
+    "mean": "18.1",
+    "min": "13.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T4-r05c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "17.5",
+    "mean": "12.8",
+    "min": "9.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "17.5",
+    "mean": "12.8",
+    "min": "9.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T4-r05c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "20.6",
+    "mean": "13.8",
+    "min": "7.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "20.6",
+    "mean": "13.8",
+    "min": "7.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T4-r05c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "11.3",
+    "mean": "7.0",
+    "min": "2.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "11.3",
+    "mean": "7.0",
+    "min": "2.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T4-r05c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "32.0",
+    "mean": "23.6",
+    "min": "17.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "32.0",
+    "mean": "23.6",
+    "min": "17.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T4-r06c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "mean": "41.8"
+   },
+   {
+    "mean": "71.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "41.8"
+   },
+   {
+    "mean": "71.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T4-r06c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "mean": "39.7"
+   },
+   {
+    "mean": "69.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "39.7"
+   },
+   {
+    "mean": "69.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T4-r06c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "mean": "29.1"
+   },
+   {
+    "mean": "55.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "29.1"
+   },
+   {
+    "mean": "55.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T4-r06c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "mean": "48.5"
+   },
+   {
+    "mean": "59.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "48.5"
+   },
+   {
+    "mean": "59.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T4-r07c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "mean": "99.8"
+   },
+   {
+    "mean": "98.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "99.8"
+   },
+   {
+    "mean": "98.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T4-r07c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "mean": "100.0"
+   },
+   {
+    "mean": "99.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "100.0"
+   },
+   {
+    "mean": "99.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T4-r07c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "mean": "98.0"
+   },
+   {
+    "mean": "93.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "98.0"
+   },
+   {
+    "mean": "93.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T4-r07c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "mean": "98.8"
+   },
+   {
+    "mean": "98.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "98.8"
+   },
+   {
+    "mean": "98.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T4-r08c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "31.6",
+    "mean": "23.6",
+    "min": "15.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "31.6",
+    "mean": "23.6",
+    "min": "15.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T4-r08c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "21.9",
+    "mean": "7.6",
+    "min": "1.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "21.9",
+    "mean": "7.6",
+    "min": "1.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T4-r08c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "6.6",
+    "mean": "2.3",
+    "min": "0.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "6.6",
+    "mean": "2.3",
+    "min": "0.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T4-r08c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "47.4",
+    "mean": "33.0",
+    "min": "23.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "47.4",
+    "mean": "33.0",
+    "min": "23.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T4-r09c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "max": "77.2",
+    "mean": "73.9",
+    "min": "71.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "77.2",
+    "mean": "73.9",
+    "min": "71.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T4-r09c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "max": "74.0",
+    "mean": "69.0",
+    "min": "67.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "74.0",
+    "mean": "69.0",
+    "min": "67.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T4-r09c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "max": "66.3",
+    "mean": "64.7",
+    "min": "62.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "66.3",
+    "mean": "64.7",
+    "min": "62.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T4-r09c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "max": "80.8",
+    "mean": "76.7",
+    "min": "72.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "max": "80.8",
+    "mean": "76.7",
+    "min": "72.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T4",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T4-r10c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": {
+   "den": 391,
+   "num": 281,
+   "pct": "71.9"
+  },
+  "recomputed": {
+   "den": 391,
+   "num": 281,
+   "pct": "71.9"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T4-r10c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": {
+   "den": 391,
+   "num": 272,
+   "pct": "69.6"
+  },
+  "recomputed": {
+   "den": 391,
+   "num": 272,
+   "pct": "69.6"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T4-r10c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": {
+   "den": 391,
+   "num": 199,
+   "pct": "50.9"
+  },
+  "recomputed": {
+   "den": 391,
+   "num": 199,
+   "pct": "50.9"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T4-r10c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": {
+   "den": 391,
+   "num": 231,
+   "pct": "59.1"
+  },
+  "recomputed": {
+   "den": 391,
+   "num": 231,
+   "pct": "59.1"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "translate"
+ },
+ {
+  "case": "A06-T4-r11c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": {
+   "den": 97,
+   "num": 19,
+   "pct": "19.6"
+  },
+  "recomputed": {
+   "den": 97,
+   "num": 19,
+   "pct": "19.6"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T4-r11c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": {
+   "den": 97,
+   "num": 6,
+   "pct": "6.2"
+  },
+  "recomputed": {
+   "den": 97,
+   "num": 6,
+   "pct": "6.2"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T4-r11c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": {
+   "den": 97,
+   "num": 11,
+   "pct": "11.3"
+  },
+  "recomputed": {
+   "den": 97,
+   "num": 11,
+   "pct": "11.3"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T4-r11c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": {
+   "den": 97,
+   "num": 3,
+   "pct": "3.1"
+  },
+  "recomputed": {
+   "den": 97,
+   "num": 3,
+   "pct": "3.1"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "enumerate"
+ },
+ {
+  "case": "A06-T4-r12c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": {
+   "den": 390,
+   "num": 268,
+   "pct": "68.7"
+  },
+  "recomputed": {
+   "den": 390,
+   "num": 268,
+   "pct": "68.7"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T4-r12c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": {
+   "den": 390,
+   "num": 271,
+   "pct": "69.5"
+  },
+  "recomputed": {
+   "den": 390,
+   "num": 271,
+   "pct": "69.5"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T4-r12c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": {
+   "den": 390,
+   "num": 267,
+   "pct": "68.5"
+  },
+  "recomputed": {
+   "den": 390,
+   "num": 267,
+   "pct": "68.5"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T4-r12c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": {
+   "den": 390,
+   "num": 215,
+   "pct": "55.1"
+  },
+  "recomputed": {
+   "den": 390,
+   "num": 215,
+   "pct": "55.1"
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "traces"
+ },
+ {
+  "case": "A06-T4-r13c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": {
+   "total": 106
+  },
+  "recomputed": {
+   "total": 106
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T4-r13c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": {
+   "total": 89
+  },
+  "recomputed": {
+   "total": 89
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T4-r13c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": {
+   "total": 107
+  },
+  "recomputed": {
+   "total": 107
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T4-r13c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": {
+   "total": 42
+  },
+  "recomputed": {
+   "total": 42
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "stuck"
+ },
+ {
+  "case": "A06-T4-r14c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": {
+   "total": 0
+  },
+  "recomputed": {
+   "total": 0
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "missing"
+ },
+ {
+  "case": "A06-T4-r14c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": {
+   "run": 4,
+   "run_count": 14,
+   "runs": 1,
+   "total": 14
+  },
+  "recomputed": {
+   "run": 4,
+   "run_count": 14,
+   "runs": 1,
+   "total": 14
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "missing"
+ },
+ {
+  "case": "A06-T4-r14c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": {
+   "run": 1,
+   "run_count": 16,
+   "runs": 6,
+   "total": 21
+  },
+  "recomputed": {
+   "run": 1,
+   "run_count": 16,
+   "runs": 6,
+   "total": 21
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "missing"
+ },
+ {
+  "case": "A06-T4-r14c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": {
+   "run": 10,
+   "run_count": 8,
+   "runs": 7,
+   "total": 16
+  },
+  "recomputed": {
+   "run": 10,
+   "run_count": 8,
+   "runs": 7,
+   "total": 16
+  },
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "missing"
+ },
+ {
+  "case": "A06-T4-r15c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": "2.85",
+  "recomputed": "2.85",
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "cost"
+ },
+ {
+  "case": "A06-T4-r15c4",
+  "match": false,
+  "model": "Qwen 3.8 Flash",
+  "published": "10.27",
+  "recomputed": "10.05",
+  "source": "hard_benchmark/results.md T4",
+  "subset": null,
+  "what": "cost"
+ },
+ {
+  "case": "A06-T5-r01c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   "84.3",
+   "74.9"
+  ],
+  "recomputed": [
+   "84.3",
+   "74.9"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T5-r01c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   "83.3",
+   "73.1"
+  ],
+  "recomputed": [
+   "83.3",
+   "73.1"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T5-r01c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   "65.9",
+   "70.8"
+  ],
+  "recomputed": [
+   "65.9",
+   "70.8"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T5-r01c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   "72.9",
+   "64.9"
+  ],
+  "recomputed": [
+   "72.9",
+   "64.9"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T5-r02c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   "19.0",
+   "3.6"
+  ],
+  "recomputed": [
+   "19.0",
+   "3.6"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T5-r02c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   "19.1",
+   "5.9"
+  ],
+  "recomputed": [
+   "19.1",
+   "5.9"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T5-r02c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   "9.8",
+   "2.8"
+  ],
+  "recomputed": [
+   "9.8",
+   "2.8"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T5-r02c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   "31.0",
+   "12.6"
+  ],
+  "recomputed": [
+   "31.0",
+   "12.6"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T5-r03c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   "19.4",
+   "27.2"
+  ],
+  "recomputed": [
+   "19.4",
+   "27.2"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T5-r03c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   "3.3",
+   "11.3"
+  ],
+  "recomputed": [
+   "3.3",
+   "11.3"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T5-r03c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   "1.0",
+   "3.4"
+  ],
+  "recomputed": [
+   "1.0",
+   "3.4"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T5-r03c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   "18.7",
+   "45.1"
+  ],
+  "recomputed": [
+   "18.7",
+   "45.1"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T5-r04c1",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   "72.6",
+   "74.9"
+  ],
+  "recomputed": [
+   "72.6",
+   "74.9"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T5-r04c2",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   "67.5",
+   "70.5"
+  ],
+  "recomputed": [
+   "67.5",
+   "70.5"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T5-r04c3",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   "62.6",
+   "67.6"
+  ],
+  "recomputed": [
+   "62.6",
+   "67.6"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T5-r04c4",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   "71.5",
+   "81.4"
+  ],
+  "recomputed": [
+   "71.5",
+   "81.4"
+  ],
+  "source": "hard_benchmark/results.md T5",
+  "subset": null,
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T6-r01c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 58,
+    "num": 49,
+    "pct": "84.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 49,
+    "pct": "84.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T6-r01c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 58,
+    "num": 49,
+    "pct": "84.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 49,
+    "pct": "84.5"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T6-r01c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "den": 58,
+    "num": 53,
+    "pct": "91.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 53,
+    "pct": "91.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-T6-r02c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 144,
+    "num": 142,
+    "pct": "98.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 144,
+    "num": 142,
+    "pct": "98.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T6-r02c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 144,
+    "num": 140,
+    "pct": "97.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 144,
+    "num": 140,
+    "pct": "97.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T6-r02c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "den": 144,
+    "num": 141,
+    "pct": "97.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 144,
+    "num": 141,
+    "pct": "97.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_clear"
+  ]
+ },
+ {
+  "case": "A06-T6-r03c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 58,
+    "num": 47,
+    "pct": "81.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 47,
+    "pct": "81.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T6-r03c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 58,
+    "num": 46,
+    "pct": "79.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 46,
+    "pct": "79.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T6-r03c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "den": 58,
+    "num": 50,
+    "pct": "86.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 50,
+    "pct": "86.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "t_item"
+  ]
+ },
+ {
+  "case": "A06-T6-r04c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 58,
+    "num": 16,
+    "pct": "27.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 16,
+    "pct": "27.6"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T6-r04c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 58,
+    "num": 23,
+    "pct": "39.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 23,
+    "pct": "39.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T6-r04c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "den": 58,
+    "num": 22,
+    "pct": "37.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 22,
+    "pct": "37.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-T6-r05c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "den": 58,
+    "num": 35,
+    "pct": "60.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 35,
+    "pct": "60.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T6-r05c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "den": 58,
+    "num": 29,
+    "pct": "50.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 29,
+    "pct": "50.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T6-r05c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "den": 58,
+    "num": 35,
+    "pct": "60.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "den": 58,
+    "num": 35,
+    "pct": "60.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-T6-r06c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "77.6"
+   },
+   {
+    "pct": "71.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "77.6"
+   },
+   {
+    "pct": "71.4"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T6-r06c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "70.5"
+   },
+   {
+    "pct": "77.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "70.5"
+   },
+   {
+    "pct": "77.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T6-r06c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "pct": "78.7"
+   },
+   {
+    "pct": "78.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "78.7"
+   },
+   {
+    "pct": "78.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "e_recall",
+   "e_prec"
+  ]
+ },
+ {
+  "case": "A06-T6-r07c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "96.6"
+   },
+   {
+    "pct": "98.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "96.6"
+   },
+   {
+    "pct": "98.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T6-r07c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "94.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "100.0"
+   },
+   {
+    "pct": "94.8"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T6-r07c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "pct": "98.3"
+   },
+   {
+    "pct": "98.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "98.3"
+   },
+   {
+    "pct": "98.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_yes",
+   "q_no"
+  ]
+ },
+ {
+  "case": "A06-T6-r08c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "81.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "81.1"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T6-r08c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "48.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "48.9"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T6-r08c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "pct": "83.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "83.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-T6-r09c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "92.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "92.0"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T6-r09c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "81.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "81.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T6-r09c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "pct": "93.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "93.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-T6-r10c1",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "90.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "90.3"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T6-r10c2",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "76.2"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "76.2"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-T6-r10c3",
+  "match": true,
+  "model": "Neon",
+  "published": [
+   {
+    "pct": "91.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "91.7"
+   }
+  ],
+  "source": "hard_benchmark/results.md T6",
+  "subset": "all",
+  "what": [
+   "q_acc"
+  ]
+ },
+ {
+  "case": "A06-H01",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "mean": "84.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "84.7"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-H02",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "mean": "52.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "52.8"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H03",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "mean": "85.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "85.5"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H04",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "mean": "93.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "93.5"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-H05",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "mean": "80.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "80.5"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-H06",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "mean": "39.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "39.5"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H07",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "mean": "53.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "53.3"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H08",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "mean": "83.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "83.0"
+   }
+  ],
+  "source": "README.md headline (mean of 3 runs)",
+  "subset": "all",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-H09",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "mean": "23.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "23.6"
+   }
+  ],
+  "source": "README.md headline (mean of 10 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H10",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "mean": "7.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "7.6"
+   }
+  ],
+  "source": "README.md headline (mean of 10 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H11",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "mean": "2.3"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "2.3"
+   }
+  ],
+  "source": "README.md headline (mean of 10 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H12",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "mean": "33.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "33.0"
+   }
+  ],
+  "source": "README.md headline (mean of 10 runs)",
+  "subset": "all",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H13",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "73.7"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "73.7"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-H14",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "36.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "36.8"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H15",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "0.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "0.0"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-H16",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "93.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "93.9"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H17",
+  "match": true,
+  "model": "Astra",
+  "published": [
+   {
+    "pct": "94.5"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "94.5"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-H18",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "65.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "65.0"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "t_amb"
+  ]
+ },
+ {
+  "case": "A06-H19",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "20.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "20.0"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H20",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "15.0"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "15.0"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "e_exact"
+  ]
+ },
+ {
+  "case": "A06-H21",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "56.1"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H22",
+  "match": true,
+  "model": "Fable",
+  "published": [
+   {
+    "pct": "85.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "pct": "85.4"
+   }
+  ],
+  "source": "README.md headline, 39 new items, checked as run 1",
+  "subset": "new",
+  "what": [
+   "q_bal"
+  ]
+ },
+ {
+  "case": "A06-H23",
+  "match": true,
+  "model": "Haiku 5.5",
+  "published": [
+   {
+    "mean": "3.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "3.6"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H24",
+  "match": true,
+  "model": "DeepSeek V4.1 Flash",
+  "published": [
+   {
+    "mean": "5.9"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "5.9"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H25",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "mean": "2.8"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "2.8"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H26",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "mean": "12.6"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "12.6"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "e_all"
+  ]
+ },
+ {
+  "case": "A06-H27",
+  "match": true,
+  "model": "GPT-5.6 Luna",
+  "published": [
+   {
+    "mean": "3.4"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "3.4"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H28",
+  "match": true,
+  "model": "Qwen 3.8 Flash",
+  "published": [
+   {
+    "mean": "45.1"
+   }
+  ],
+  "recomputed": [
+   {
+    "mean": "45.1"
+   }
+  ],
+  "source": "README.md headline, 39 new items",
+  "subset": "new",
+  "what": [
+   "q_depends"
+  ]
+ },
+ {
+  "case": "A06-H29",
+  "match": false,
+  "model": null,
+  "published": {
+   "depends": 8,
+   "items": {
+    "joint_separate_011": 1,
+    "negation_scope_003": 2,
+    "negation_scope_012": 2,
+    "or_scope_003": 1,
+    "same_later_005": 1,
+    "same_later_011": 1,
+    "until_termination_001": 1,
+    "until_termination_002": 1,
+    "until_termination_003": 1,
+    "until_termination_006": 2
+   },
+   "old": 13,
+   "total": 13
+  },
+  "recomputed": {
+   "depends": 7,
+   "items": {
+    "joint_separate_011": 1,
+    "negation_scope_003": 1,
+    "negation_scope_012": 2,
+    "or_scope_003": 1,
+    "same_later_005": 1,
+    "until_termination_001": 1,
+    "until_termination_002": 1,
+    "until_termination_003": 1,
+    "until_termination_006": 2
+   },
+   "old": 11,
+   "total": 11
+  },
+  "source": "results.md prose: 13 questions wrong the same way in all 6 frontier runs, all old, 8 of them depends traces",
+  "subset": null,
+  "what": "stuck_both"
+ },
+ {
+  "case": "A06-H30",
+  "match": true,
+  "model": null,
+  "published": 878,
+  "recomputed": 878,
+  "source": "results.md prose: every Astra and Fable run answered all 878 questions",
+  "subset": null,
+  "what": "complete"
+ },
+ {
+  "case": "A06-H31",
+  "match": true,
+  "model": null,
+  "published": 466,
+  "recomputed": 466,
+  "source": "results.md prose: every formula-first run answered its 466 questions",
+  "subset": null,
+  "what": "complete_ff"
+ },
+ {
+  "case": "A06-H32",
+  "match": true,
+  "model": null,
+  "published": [
+   "85.8",
+   "98.6"
+  ],
+  "recomputed": [
+   "85.8",
+   "98.6"
+  ],
+  "source": "arXiv 2612.36541v1 abstract: clear translation spans 85.8 to 98.6 over six models",
+  "subset": null,
+  "what": "range"
+ },
+ {
+  "case": "A06-H33",
+  "match": true,
+  "model": null,
+  "published": "30.3",
+  "recomputed": "30.3",
+  "source": "arXiv 2612.36541v1 abstract: best exact enumeration is 30.3",
+  "subset": null,
+  "what": "max"
+ },
+ {
+  "case": "A06-H34",
+  "match": true,
+  "model": null,
+  "published": 4,
+  "recomputed": 4,
+  "source": "arXiv 2612.36541v1 abstract: four of six models recognise disagreement under 35 percent of the time",
+  "subset": null,
+  "what": "below"
+ }
+]

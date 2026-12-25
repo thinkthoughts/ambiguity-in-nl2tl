@@ -1,0 +1,1 @@
+[spotcontrols] 12 cases: {'PASS': 12}

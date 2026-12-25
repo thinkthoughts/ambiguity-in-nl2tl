@@ -1,0 +1,11 @@
+step	exit	seconds	command
+tests	0	8	python -I tests/test_rltamb.py
+intake	0	0	python -I run_stage.py stage_intake
+independent	0	1	python -I run_stage.py stage_independent
+spot	0	2	python -I run_stage.py stage_spot
+classify	0	145	python -I run_stage.py stage_classify
+score	0	1	python -I run_stage.py stage_score
+controls	0	1	python -I run_stage.py stage_controls
+spotcontrols	0	2	python -I run_stage.py stage_spotcontrols
+upstream	0	29	python -I run_stage.py stage_upstream
+finish	0	1	python -I run_stage.py stage_finish

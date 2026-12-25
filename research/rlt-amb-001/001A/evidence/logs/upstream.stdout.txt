@@ -1,0 +1,15 @@
+8
+scored gpt-5.6-luna/s09
+scored gpt-5.6-luna/s10
+scored qwen3.8-flash/s01
+scored qwen3.8-flash/s02
+scored qwen3.8-flash/s03
+scored qwen3.8-flash/s04
+scored qwen3.8-flash/s05
+scored qwen3.8-flash/s06
+scored qwen3.8-flash/s07
+scored qwen3.8-flash/s08
+scored qwen3.8-flash/s09
+scored qwen3.8-flash/s10
+ 
+[upstream] 68 cases: {'PASS': 68}

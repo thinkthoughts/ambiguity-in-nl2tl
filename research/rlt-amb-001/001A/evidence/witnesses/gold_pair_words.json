@@ -1,0 +1,1666 @@
+{
+ "created:c01_until_end+followed_by#0-1": [
+  "cycle{!a & d & !g & l & r & !t}",
+  "!a & d & !g & r & t; cycle{!d & !g & !r}"
+ ],
+ "created:c01_until_end+followed_by#0-2": [
+  null,
+  "!a & d & !g & l & r & !t; cycle{!a & !d & !g & l & !r & !t}"
+ ],
+ "created:c01_until_end+followed_by#0-3": [
+  "cycle{!a & d & !g & l & r & !t}",
+  null
+ ],
+ "created:c01_until_end+followed_by#0-4": [
+  "cycle{!a & d & !g & !l & r & t}",
+  "!a & d & !g & l & r & t; cycle{!d & !g & !r}"
+ ],
+ "created:c01_until_end+followed_by#0-5": [
+  "cycle{!a & d & !g & !l & r & t}",
+  "!a & d & !g & l & r & t; cycle{!d & !g & !r}"
+ ],
+ "created:c01_until_end+followed_by#1-2": [
+  null,
+  "cycle{!a & d & !g & l & r & !t}"
+ ],
+ "created:c01_until_end+followed_by#1-3": [
+  "!a & d & !g & r & t; cycle{!d & !g & !r}",
+  null
+ ],
+ "created:c01_until_end+followed_by#1-4": [
+  "cycle{!a & d & !g & !l & r & t}",
+  null
+ ],
+ "created:c01_until_end+followed_by#1-5": [
+  "cycle{!a & d & !g & !l & r & t}",
+  "cycle{!a & d & !g & l & r & !t}"
+ ],
+ "created:c01_until_end+followed_by#2-3": [
+  "cycle{!a & d & !g & l & r & !t}",
+  null
+ ],
+ "created:c01_until_end+followed_by#2-4": [
+  "cycle{!a & d & !g & !l & r & t}",
+  null
+ ],
+ "created:c01_until_end+followed_by#2-5": [
+  "cycle{!a & d & !g & !l & r & t}",
+  null
+ ],
+ "created:c01_until_end+followed_by#3-4": [
+  "cycle{!a & d & !g & !l & r & t}",
+  "!a & d & !g & l & r & t; cycle{!d & !g & !r}"
+ ],
+ "created:c01_until_end+followed_by#3-5": [
+  "cycle{!a & d & !g & !l & r & t}",
+  "cycle{!a & d & !g & l & r & !t}"
+ ],
+ "created:c01_until_end+followed_by#4-5": [
+  null,
+  "cycle{!a & d & !g & l & r & !t}"
+ ],
+ "created:c02_until_end+followed_by#0-1": [
+  "!a & c & !m; cycle{a & c & !m}",
+  "cycle{!a & !b & c & !e & !l & m & !o}"
+ ],
+ "created:c02_until_end+followed_by#0-2": [
+  "!a & c & !m; cycle{a & c & !m}",
+  "a & c & !m; cycle{!a & !b & !c & !e & !l & m & !o}"
+ ],
+ "created:c02_until_end+followed_by#1-2": [
+  "cycle{!a & !b & c & !e & !l & m & !o}",
+  null
+ ],
+ "created:c03_until_end+followed_by#0-1": [
+  null,
+  "!f & h & l & p & !r; cycle{!f & !h & !p & !r}"
+ ],
+ "created:c04_until_end+followed_by#0-1": [
+  null,
+  "e & !r & !s & t; cycle{!e & !r & !s & !t}"
+ ],
+ "created:c04_until_end+followed_by#0-2": [
+  null,
+  "cycle{!e & !r & !s & t}"
+ ],
+ "created:c04_until_end+followed_by#0-3": [
+  "cycle{!c & k & s & !t}",
+  "!c & e & !r & !s & t; cycle{!c & !e & !r & !s & !t}"
+ ],
+ "created:c04_until_end+followed_by#1-2": [
+  null,
+  "cycle{!e & !r & !s & t}"
+ ],
+ "created:c04_until_end+followed_by#1-3": [
+  "cycle{!c & !e & k & !r & s & !t}",
+  null
+ ],
+ "created:c04_until_end+followed_by#2-3": [
+  "cycle{!e & !r & !s & t}",
+  null
+ ],
+ "created:c05_until_end+scope#0-1": [
+  "cycle{!b & !d & !h & !m & o & t}",
+  "cycle{b & c & !d & !h & !m & !t}"
+ ],
+ "created:c05_until_end+scope#0-2": [
+  null,
+  "cycle{b & c & !d & !h & !o & !t}"
+ ],
+ "created:c05_until_end+scope#0-3": [
+  "cycle{!b & !d & !h & !m & o & t}",
+  "!b & !d & !h & m & !o & !s & t; !b & !d & !h & !m & !o & !s & !t; cycle{!b & !d & !h & !m & o & !t; !b & !d & !h & m & !o & !s & t}"
+ ],
+ "created:c05_until_end+scope#1-2": [
+  "!b & !d & !h & m & !o & !s & t; cycle{!b & !d & !h & !m & !o & !s & !t}",
+  "cycle{!b & !d & !h & !m & o & t}"
+ ],
+ "created:c05_until_end+scope#1-3": [
+  "cycle{b & c & !h & !m & !t}",
+  null
+ ],
+ "created:c05_until_end+scope#2-3": [
+  "cycle{!b & !d & !h & !m & o & t}",
+  "!b & !d & !h & m & !o & !s & t; !b & !d & !h & !m & !o & !s & !t; cycle{!b & !d & !h & !m & o & !t; !b & !d & !h & m & !o & !s & t}"
+ ],
+ "created:c06_until_end+scope#0-1": [
+  "cycle{!a & !d & !o & p & s}",
+  null
+ ],
+ "created:c06_until_end+scope#0-2": [
+  "cycle{!a & !d & !o & p & s}",
+  null
+ ],
+ "created:c06_until_end+scope#0-3": [
+  "a & !d & n & o & p & s; cycle{!a & !d & !o & p}",
+  null
+ ],
+ "created:c06_until_end+scope#1-2": [
+  "a & !d & n & o & p & s; cycle{!a & !d & !o & p & s; !a & d}",
+  null
+ ],
+ "created:c06_until_end+scope#1-3": [
+  "a & !d & n & o & p & s; cycle{!a & !d & !o & p & s; !a & d}",
+  "cycle{!a & !d & !o & p & s}"
+ ],
+ "created:c06_until_end+scope#2-3": [
+  null,
+  "cycle{!a & !d & !o & p & s}"
+ ],
+ "created:c07_until_end+scope#0-1": [
+  null,
+  "cycle{!a & b & !d & p & !r & !t}"
+ ],
+ "created:c08_until_end+scope#0-1": [
+  "cycle{!a & d & !g & r & !s & !t}",
+  null
+ ],
+ "created:c08_until_end+scope#0-2": [
+  "cycle{!a & d & !g & r & !s & !t}",
+  "!a & !r & t; cycle{a & l & !o & !r & t}"
+ ],
+ "created:c08_until_end+scope#1-2": [
+  "a & l & !o & !r & t; cycle{!a & !r & !t}",
+  "!a & !r & t; cycle{a & l & !o & !r & t}"
+ ],
+ "created:c09_until_end+first_occurrence#0-1": [
+  null,
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#0-2": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#0-3": [
+  "cycle{!f & h & l & !r & !v}",
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#0-4": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#0-5": [
+  "cycle{!a & f & !h & r}",
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#0-6": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#0-7": [
+  "cycle{!f & h & l & !r & !v}",
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#1-2": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#1-3": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; cycle{!f & !h & !l & p & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#1-4": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#1-5": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#1-6": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#1-7": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; cycle{!f & !h & !l & p & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#2-3": [
+  null,
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#2-4": [
+  "cycle{!a & f & !h & r}",
+  "cycle{!f & h & l & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#2-5": [
+  "cycle{!a & f & !h & r}",
+  "cycle{!f & h & l & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#2-6": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#2-7": [
+  "cycle{!a & f & !h & r}",
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#3-4": [
+  "cycle{!a & f & !h & r}",
+  "cycle{!f & h & l & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#3-5": [
+  "cycle{!a & f & !h & r}",
+  "cycle{!f & h & l & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#3-6": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#3-7": [
+  "cycle{!a & f & !h & r}",
+  null
+ ],
+ "created:c09_until_end+first_occurrence#4-5": [
+  null,
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#4-6": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#4-7": [
+  "cycle{!f & h & l & !r & !v}",
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c09_until_end+first_occurrence#5-6": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & p & !r & !v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c09_until_end+first_occurrence#5-7": [
+  "cycle{!f & h & l & !r & !v}",
+  "!f & h & !l & p & !r & v; cycle{!f & !h & !l & p & !r & !v}"
+ ],
+ "created:c09_until_end+first_occurrence#6-7": [
+  null,
+  "cycle{a & f & !h & !r}"
+ ],
+ "created:c10_until_end+first_occurrence#0-1": [
+  "cycle{!b & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#0-2": [
+  "cycle{!b & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#0-3": [
+  "cycle{!d & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#0-4": [
+  "cycle{b & c & !d & e & !k & s & t; b & c & d & !e & !k & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#0-5": [
+  "cycle{!d & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#0-6": [
+  "cycle{!d & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#1-2": [
+  null,
+  "cycle{c & !d & !k & !r & s & !t}"
+ ],
+ "created:c10_until_end+first_occurrence#1-3": [
+  "cycle{!b & d & e & !r & !s & t; b & !d & r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#1-4": [
+  null,
+  "cycle{!b & !r & !s & t}"
+ ],
+ "created:c10_until_end+first_occurrence#1-5": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#1-6": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  "cycle{c & !d & !k & !r & s & !t}"
+ ],
+ "created:c10_until_end+first_occurrence#2-3": [
+  "cycle{!b & d & e & !r & !s & t; b & !d & r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#2-4": [
+  null,
+  "cycle{!b & !r & !s & t}"
+ ],
+ "created:c10_until_end+first_occurrence#2-5": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#2-6": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#3-4": [
+  null,
+  "cycle{!d & !r & !s & t}"
+ ],
+ "created:c10_until_end+first_occurrence#3-5": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#3-6": [
+  "cycle{!c & !d & k & !r & s & !t}",
+  "cycle{c & !d & !k & !r & s & !t}"
+ ],
+ "created:c10_until_end+first_occurrence#4-5": [
+  "cycle{!d & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#4-6": [
+  "cycle{!d & !r & !s & t}",
+  null
+ ],
+ "created:c10_until_end+first_occurrence#5-6": [
+  null,
+  "cycle{c & !d & !k & !r & s & !t}"
+ ],
+ "created:c11_until_end+first_occurrence#0-1": [
+  null,
+  "cycle{!a & b & !c & !f & l}"
+ ],
+ "created:c12_until_end+first_occurrence#0-1": [
+  "cycle{b & c & !d & !m & !o & s & t}",
+  null
+ ],
+ "created:c14_followed_by+scope#0-1": [
+  null,
+  "a & !o & !r & t; cycle{!a & !o & !r & !t}"
+ ],
+ "created:c14_followed_by+scope#0-2": [
+  "d & l & !o & r & !t; cycle{!d & !g & !o & !r & !t}",
+  "!d & !o & r & !t; cycle{d & !g & l & !o & r & !t}"
+ ],
+ "created:c14_followed_by+scope#0-3": [
+  "d & !g & l & !o & r & !t; cycle{!d & !g & !o & !r & !t}",
+  "a & !o & !r & t; cycle{!a & !o & !r & !t}"
+ ],
+ "created:c14_followed_by+scope#1-2": [
+  "!a & d & !g & l & !o & r & !t; cycle{!a & !d & !g & !o & !r & !t}",
+  "!d & !g & !o & r & !t; cycle{d & !g & l & !o & r & !t}"
+ ],
+ "created:c14_followed_by+scope#1-3": [
+  "!a & d & !g & l & !o & r & !t; cycle{!a & !d & !g & !o & !r & !t}",
+  "!a & !d & !g & !o & r & !t; cycle{!a & d & !g & l & !o & r & !t}"
+ ],
+ "created:c14_followed_by+scope#2-3": [
+  null,
+  "!a & g & !o & r & !t; cycle{!a & !d & !g & !o & !r & !t}"
+ ],
+ "created:c15_followed_by+scope#0-1": [
+  null,
+  "!a & !b & c & !e & !l & m & !o & !s; cycle{!a & !b & !e & l & !m & !s}"
+ ],
+ "created:c15_followed_by+scope#0-2": [
+  "a & !b & c & !e & !l & o & !s; cycle{!c & !o}",
+  "!a & !b & c & !e & !l & m & !o & !s; cycle{!a & !b & !e & l & !m & !s}"
+ ],
+ "created:c15_followed_by+scope#1-2": [
+  "a & !b & c & !e & !l & o & !s; cycle{!c & !o}",
+  null
+ ],
+ "created:c16_followed_by+scope#0-1": [
+  "f & !h & r; cycle{!f & !h & !r}",
+  null
+ ],
+ "created:c17_followed_by+first_occurrence#0-1": [
+  "b & !c & !f & g & w; cycle{!c & !f & !g & !w}",
+  null
+ ],
+ "created:c17_followed_by+first_occurrence#0-2": [
+  null,
+  "cycle{!a & !b & !c & f & r}"
+ ],
+ "created:c17_followed_by+first_occurrence#1-2": [
+  null,
+  "cycle{!a & !b & !c & f & r}"
+ ],
+ "created:c18_followed_by+first_occurrence#0-1": [
+  "b & c & !m & !o & !t; cycle{!b & !c & !m & !o & !t}",
+  null
+ ],
+ "created:c19_followed_by+first_occurrence#0-1": [
+  "cycle{a & !d & !n & !o & !s}",
+  null
+ ],
+ "created:c20_followed_by+first_occurrence#0-1": [
+  "!d & f & n & !p & r & !t; cycle{!d & !f & !p & !r & !t}",
+  null
+ ],
+ "created:c21_scope+first_occurrence#0-1": [
+  null,
+  "cycle{!a & !b & c & !e & m & !o}"
+ ],
+ "created:c22_scope+first_occurrence#0-1": [
+  null,
+  "cycle{a & f & !h & m & !r}"
+ ],
+ "created:c23_scope+first_occurrence#0-1": [
+  "cycle{!c & e & !k & !r & s & t}",
+  "c & !k & !r & s & !t; cycle{!c & !k & !r & !s & !t}"
+ ],
+ "created:c24_scope+first_occurrence#0-1": [
+  "!a & b & !c & !f & l & !r; !a & !b & !c & !f & !l & !r; cycle{a & !b & !c & !f; !a & b & !c & !f & l & !r}",
+  "cycle{a & b & !c & !f & !l}"
+ ],
+ "created:c25_until_end+followed_by+scope#0-1": [
+  "cycle{!d & !o & p & s}",
+  null
+ ],
+ "created:c26_until_end+followed_by+scope#0-1": [
+  "cycle{!a & !b & !f & p & t}",
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}"
+ ],
+ "created:c26_until_end+followed_by+scope#0-2": [
+  "cycle{!a & b & !f & p & !r & !t}",
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}"
+ ],
+ "created:c26_until_end+followed_by+scope#0-3": [
+  null,
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}"
+ ],
+ "created:c26_until_end+followed_by+scope#0-4": [
+  "cycle{!a & b & !f & p & !r & !t}",
+  null
+ ],
+ "created:c26_until_end+followed_by+scope#0-5": [
+  "cycle{!a & !b & !f & p & t}",
+  "!a & b & !d & !f & p & !r & !t; cycle{!a & !b & !d & !f & !p & !r & !t}"
+ ],
+ "created:c26_until_end+followed_by+scope#1-2": [
+  "!a & b & !d & !f & p & !r & !t; !a & !b & !d & !f & !p & !r & !t; cycle{!a & !d & !f & !p & t; !a & b & !d & !f & p & !r & !t}",
+  "cycle{!a & !b & !d & !f & p & t}"
+ ],
+ "created:c26_until_end+followed_by+scope#1-3": [
+  "!a & b & !d & !f & p & !r & !t; !a & !b & !d & !f & !p & !r & !t; cycle{!a & !d & !f & !p & t; !a & b & !d & !f & p & !r & !t}",
+  "cycle{!a & !b & !d & !f & p & t}"
+ ],
+ "created:c26_until_end+followed_by+scope#1-4": [
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}",
+  "cycle{!a & !b & !f & p & t}"
+ ],
+ "created:c26_until_end+followed_by+scope#1-5": [
+  null,
+  "cycle{!a & b & !d & !f & p & !r & !t}"
+ ],
+ "created:c26_until_end+followed_by+scope#2-3": [
+  null,
+  "cycle{!a & b & !d & !f & p & !r & !t}"
+ ],
+ "created:c26_until_end+followed_by+scope#2-4": [
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}",
+  null
+ ],
+ "created:c26_until_end+followed_by+scope#2-5": [
+  "cycle{!a & !b & !d & !f & p & t}",
+  "cycle{!a & b & !d & !f & p & !r & !t}"
+ ],
+ "created:c26_until_end+followed_by+scope#3-4": [
+  "a & d & !f & !p; cycle{!a & !d & !f & !p}",
+  null
+ ],
+ "created:c26_until_end+followed_by+scope#3-5": [
+  "cycle{!a & !b & !d & !f & p & t}",
+  "!a & b & !d & !f & p & !r & !t; cycle{!a & !b & !d & !f & !p & !r & !t}"
+ ],
+ "created:c26_until_end+followed_by+scope#4-5": [
+  "cycle{!a & !b & !f & p & t}",
+  "cycle{!a & b & !d & !f & p & !r & !t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-1": [
+  null,
+  "cycle{a & !o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-2": [
+  null,
+  "cycle{a & !o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-3": [
+  null,
+  "cycle{!d & !g & l & !o & r & s & !t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-4": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-5": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-6": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#0-7": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#1-2": [
+  "cycle{!d & !g & l & !o & r & s & !t}",
+  null
+ ],
+ "created:c27_until_end+followed_by+scope#1-3": [
+  "cycle{a & !o & !r & t}",
+  null
+ ],
+ "created:c27_until_end+followed_by+scope#1-4": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#1-5": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#1-6": [
+  "cycle{!d & !g & l & !o & r & s & !t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#1-7": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#2-3": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!d & !g & l & !o & r & s & !t}"
+ ],
+ "created:c27_until_end+followed_by+scope#2-4": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#2-5": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#2-6": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#2-7": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#3-4": [
+  "cycle{!d & !g & l & !o & r & s & !t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#3-5": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#3-6": [
+  "cycle{!d & !g & l & !o & r & s & !t}",
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#3-7": [
+  null,
+  "cycle{!a & o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#4-5": [
+  null,
+  "cycle{a & !o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#4-6": [
+  null,
+  "cycle{a & !o & !r & t}"
+ ],
+ "created:c27_until_end+followed_by+scope#4-7": [
+  null,
+  "cycle{!d & !g & l & !o & r & s & !t}"
+ ],
+ "created:c27_until_end+followed_by+scope#5-6": [
+  "cycle{!d & !g & l & !o & r & s & !t}",
+  null
+ ],
+ "created:c27_until_end+followed_by+scope#5-7": [
+  "cycle{a & !o & !r & t}",
+  null
+ ],
+ "created:c27_until_end+followed_by+scope#6-7": [
+  "cycle{a & !o & !r & t}",
+  "cycle{!d & !g & l & !o & r & s & !t}"
+ ],
+ "created:c28_until_end+followed_by+scope#0-1": [
+  "cycle{!a & !b & c & e & !m}",
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!c & e & !m; !a & b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#0-2": [
+  "cycle{!a & !b & c & !e & m & !o}",
+  "b & e; cycle{!b & !c & !e}"
+ ],
+ "created:c28_until_end+followed_by+scope#0-3": [
+  null,
+  "b & e; cycle{!b & !c & !e}"
+ ],
+ "created:c28_until_end+followed_by+scope#0-4": [
+  "cycle{!a & !b & c & !e & m & !o}",
+  null
+ ],
+ "created:c28_until_end+followed_by+scope#0-5": [
+  "cycle{!a & !b & c & e & !m}",
+  "!a & !b & c & !e & m & !o; cycle{!a & !b & !c & !e & !m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#0-6": [
+  "cycle{!a & !b & c & e & !m}",
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!b & !c & e & !m; !a & b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#1-2": [
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!c & e & !m; !a & b & c & !e & m & !o}",
+  "cycle{!a & c & e & !m}"
+ ],
+ "created:c28_until_end+followed_by+scope#1-3": [
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!c & e & !m; !a & b & c & !e & m & !o}",
+  "cycle{!a & c & e & !m}"
+ ],
+ "created:c28_until_end+followed_by+scope#1-4": [
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!c & e & !m; !a & b & c & !e & m & !o}",
+  "cycle{!a & !b & c & e & !m}"
+ ],
+ "created:c28_until_end+followed_by+scope#1-5": [
+  null,
+  "cycle{!a & !b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#1-6": [
+  "b & !c & e & !m; cycle{!b & !c & !e & !m}",
+  null
+ ],
+ "created:c28_until_end+followed_by+scope#2-3": [
+  null,
+  "cycle{!a & !b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#2-4": [
+  "b & e; cycle{!b & !c & !e}",
+  null
+ ],
+ "created:c28_until_end+followed_by+scope#2-5": [
+  "cycle{!a & c & e & !m}",
+  "cycle{!a & !b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#2-6": [
+  "cycle{!a & c & e & !m}",
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!b & !c & e & !m; !a & b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#3-4": [
+  "b & e; cycle{!b & !c & !e}",
+  null
+ ],
+ "created:c28_until_end+followed_by+scope#3-5": [
+  "cycle{!a & c & e & !m}",
+  "!a & !b & c & !e & m & !o; cycle{!a & !b & !c & !e & !m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#3-6": [
+  "cycle{!a & c & e & !m}",
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!b & !c & e & !m; !a & b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#4-5": [
+  "cycle{!a & !b & c & e & !m}",
+  "cycle{!a & !b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#4-6": [
+  "cycle{!a & !b & c & e & !m}",
+  "!a & !b & c & !e & m & !o; !a & b & !c & !e & !m & !o; cycle{!b & !c & e & !m; !a & b & c & !e & m & !o}"
+ ],
+ "created:c28_until_end+followed_by+scope#5-6": [
+  "cycle{!a & !b & c & !e & m & !o}",
+  null
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#0-1": [
+  null,
+  "cycle{!b & c & !d & !k & !r & s & !t}"
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#0-2": [
+  null,
+  "cycle{d & e & !r & !s & t; b & !d & r & !s}"
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#0-3": [
+  null,
+  "cycle{d & e & !r & !s & t; b & !d & r & !s}"
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#1-2": [
+  "cycle{!b & c & !d & !k & !r & s & !t}",
+  "cycle{d & e & !r & !s & t; b & !d & r & !s}"
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#1-3": [
+  null,
+  "cycle{d & e & !r & !s & t; b & !d & r & !s}"
+ ],
+ "created:c29_until_end+followed_by+first_occurrence#2-3": [
+  null,
+  "cycle{!b & c & !d & !k & !r & s & !t}"
+ ],
+ "created:c30_until_end+followed_by+first_occurrence#0-1": [
+  "!a & b & !c & !f & l & w; cycle{!a & !b & !c & !f & l & !w}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-1": [
+  "cycle{o & !s & !t; c & s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-2": [
+  "cycle{o & !s & !t; c & s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-3": [
+  "cycle{o & !s & !t; c & s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-4": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-5": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#0-6": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  null
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#1-2": [
+  null,
+  "o & s & !t; !c & !o & !t; cycle{c & o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#1-3": [
+  null,
+  "c & o & s & !t; cycle{!c & !o & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#1-4": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#1-5": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "o & !s & !t; cycle{c & o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#1-6": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#2-3": [
+  "cycle{!b & !d & m & !o & t}",
+  "c & o & s & !t; cycle{!c & !o & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#2-4": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#2-5": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "o & !s & !t; cycle{c & o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#2-6": [
+  "o & s & !t; cycle{c & !o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#3-4": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#3-5": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  "o & !s & !t; cycle{c & o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#3-6": [
+  "c & o & s & !t; cycle{!o & !s & !t}",
+  "cycle{c & o & !s & !t; !o & s & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#4-5": [
+  null,
+  "o & !t; !c & !o & s & !t; cycle{!c & !o & s & !t; c & o & !t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#4-6": [
+  null,
+  "cycle{!b & !d & m & !o & t}"
+ ],
+ "created:c31_until_end+followed_by+first_occurrence#5-6": [
+  "o & !t; !c & !o & s & !t; cycle{!c & !o & s & !t; c & o & !t}",
+  "cycle{!b & !d & m & !o & t}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-1": [
+  "cycle{!a & !b & !d & !n & o & !s; a & !b & !d & n & !s}",
+  null
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-2": [
+  "a & !b & !d & n & o & !s; cycle{!a & !b & !d & !o & !s}",
+  null
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-3": [
+  "a & !b & !d & n & o & !s; cycle{!b & !d & !n & !o & !s}",
+  null
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-4": [
+  "a & !b & !d & n & o & !s; cycle{!a & !b & !d & !o & !s}",
+  null
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-5": [
+  "cycle{!b & !d & !o & p & s}",
+  "!b & !d & !o & !p & s; cycle{!b & d & !o & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#0-6": [
+  "a & !b & !d & n & o & !s; cycle{!b & !d & !n & !o & !s}",
+  null
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#1-2": [
+  "a & !b & !d & o & !s; cycle{!a & !b & !d & n & !o & !s}",
+  "cycle{!b & !d & !o & p & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#1-3": [
+  null,
+  "cycle{!a & !b & !d & n & o & !s; a & !b & !d & !s; !a & !b & !d & !n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#1-4": [
+  "a & !b & !d & o & !s; cycle{!a & !b & !d & n & !o & !s}",
+  "cycle{!a & !b & !d & !n & o & !s; a & !b & !d & n & o & !s; a & !b & !d & !n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#1-5": [
+  "!b & d & !o & s; cycle{!b & !d & !o & p & !s}",
+  "cycle{!a & !b & !n & o & !s; a & !b & n & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#1-6": [
+  null,
+  "cycle{!a & !b & !d & n & o & !s; a & !b & !d & !s; !a & !b & !d & !n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#2-3": [
+  "cycle{!b & !d & !o & p & s}",
+  "a & !b & !d & o & !s; cycle{!a & !b & !d & n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#2-4": [
+  "cycle{!b & !d & !o & p & s}",
+  "!b & !d & o & !s; a & !b & !d & !n & !o & !s; cycle{a & !b & !d & !n & !o & !s; !b & !d & n & o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#2-5": [
+  "cycle{!b & !d & !o & p & s}",
+  "!a & !b & !d & !o & !p & s; cycle{!a & !b & d & !o & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#2-6": [
+  null,
+  "a & !b & !d & o & !s; cycle{!a & !b & !d & n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#3-4": [
+  "a & !b & !d & o & !s; cycle{!a & !b & !d & n & !o & !s}",
+  "!a & !b & !d & o & !s; a & !b & !d & n & !o & !s; cycle{!b & !d & !n & !o & !s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#3-5": [
+  "!b & d & !o & s; cycle{!b & !d & !o & p & !s}",
+  "!b & !d & !o & !p & s; cycle{!b & d & !o & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#3-6": [
+  null,
+  "cycle{!b & !d & !o & p & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#4-5": [
+  "!b & d & !o & s; cycle{!b & !d & !o & p & !s}",
+  "!b & !d & !o & !p & s; cycle{!b & d & !o & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#4-6": [
+  "!a & !b & !d & o & !s; a & !b & !d & n & !o & !s; cycle{!b & !d & !n & !o & !s}",
+  "cycle{!b & !d & !o & p & s}"
+ ],
+ "created:c32_until_end+followed_by+first_occurrence#5-6": [
+  "a & !b & n & o & !s; cycle{!b & !n & !o & !s}",
+  "cycle{!b & !d & !o & p & s}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#0-1": [
+  "cycle{!d & !g & l & r & !t}",
+  "cycle{!a & !l & o & r & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#0-2": [
+  "cycle{!d & !g & l & r & !t}",
+  null
+ ],
+ "created:c33_until_end+scope+first_occurrence#0-3": [
+  "!d & !g & l & r & !t; cycle{!d & !g & !l & !r & !t}",
+  "cycle{!a & !l & o & r & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#0-4": [
+  "a & !o & !r & t; cycle{!a & !o & !r & !t}",
+  "cycle{a & !l & !o & r & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#1-2": [
+  "cycle{a & !l & !o & r & t}",
+  "!d & !g & l & r & !t; !d & !g & !l & !r & !t; cycle{a & !o & !r & t; !d & !g & l & r & !t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#1-3": [
+  null,
+  "cycle{!d & !g & l & r & !t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#1-4": [
+  "!a & o & t; cycle{!a & !o & !r & !t}",
+  "!a & !o & t; cycle{!a & o & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#2-3": [
+  "!d & !g & l & r & !t; !d & !g & !l & !r & !t; cycle{a & !o & !r & t; !d & !g & l & r & !t}",
+  "cycle{a & !l & !o & r & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#2-4": [
+  "!a & o & !r & t; cycle{!a & !o & !r & !t}",
+  "cycle{!a & !l & o & r & t}"
+ ],
+ "created:c33_until_end+scope+first_occurrence#3-4": [
+  "!a & o & t; cycle{!a & !o & !r & !t}",
+  "!a & !o & t; cycle{!a & o & t}"
+ ],
+ "created:c34_until_end+scope+first_occurrence#0-1": [
+  "cycle{!a & !b & c & !e & !l & m & !o & !s}",
+  null
+ ],
+ "created:c34_until_end+scope+first_occurrence#0-2": [
+  "a & c & !m; cycle{!a & !b & !c & !e & !l & m & !o & !s}",
+  "!a & c & !m; cycle{a & c & !m}"
+ ],
+ "created:c34_until_end+scope+first_occurrence#1-2": [
+  "a & c & !m; cycle{!a & !b & !c & !e & !l & m & !o & !s}",
+  "!a & c & !m; cycle{a & c & !m}"
+ ],
+ "created:c35_until_end+scope+first_occurrence#0-1": [
+  "cycle{f & !h & !p & !r}",
+  "cycle{!f & h & l & !p & !r}"
+ ],
+ "created:c35_until_end+scope+first_occurrence#0-2": [
+  "!f & h & !l & p & !r & v; cycle{!f & !h & !l & !p & !r & v}",
+  "cycle{!f & h & l & !p & !r}"
+ ],
+ "created:c35_until_end+scope+first_occurrence#0-3": [
+  "cycle{f & !h & !p & !r}",
+  null
+ ],
+ "created:c35_until_end+scope+first_occurrence#1-2": [
+  null,
+  "cycle{f & !h & !p & !r}"
+ ],
+ "created:c35_until_end+scope+first_occurrence#1-3": [
+  "cycle{!f & h & l & !p & !r}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & !p & !r & v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c35_until_end+scope+first_occurrence#2-3": [
+  "cycle{!f & h & l & !p & !r}",
+  "!f & h & !l & p & !r & v; !f & !h & !l & !p & !r & v; cycle{!f & !h & l & !r; !f & h & !l & p & !r & v}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#0-1": [
+  "!b & c & !e & !k & !r & s & !t; !b & !c & !e & !k & !r & !s & !t; cycle{!b & !c & k & !r & !s & !t; !b & c & !e & !k & !r & s & !t}",
+  "cycle{!b & !c & k & !r & s & !t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#0-2": [
+  "!b & c & !e & !k & !r & s & !t; !b & !c & !e & !k & !r & !s & !t; cycle{!b & !c & k & !r & !s & !t; !b & c & !e & !k & !r & s & !t}",
+  "cycle{!b & !c & k & !r & s & !t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#0-3": [
+  "!b & c & !e & !k & !r & s & !t; !b & !c & !e & !k & !r & !s & !t; cycle{!b & !c & k & !r & !s & !t; !b & c & !e & !k & !r & s & !t}",
+  "!b & !r & !s & t; cycle{!b & r & !s & t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#0-4": [
+  "!b & c & !e & !k & !r & s & !t; !b & !c & !e & !k & !r & !s & !t; cycle{!b & !c & k & !r & !s & !t; !b & c & !e & !k & !r & s & !t}",
+  "cycle{!b & !c & k & s & !t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#1-2": [
+  null,
+  "cycle{!b & c & !e & !k & !r & s & !t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#1-3": [
+  "!b & r & !s & t; cycle{!b & !r & !s & !t}",
+  "!b & !r & !s & t; cycle{!b & r & !s & t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#1-4": [
+  "!b & r & !s & t; cycle{!b & !r & !s & !t}",
+  "!b & !r & !s & t; cycle{!b & r & !s & t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#2-3": [
+  "!b & r & !s & t; cycle{!b & !r & !s & !t}",
+  "!b & !r & !s & t; cycle{!b & r & !s & t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#2-4": [
+  "!b & r & !s & t; cycle{!b & !r & !s & !t}",
+  "!b & !r & !s & t; cycle{!b & r & !s & t}"
+ ],
+ "created:c36_until_end+scope+first_occurrence#3-4": [
+  "!b & !c & !k & s & !t; cycle{!b & k & s & !t}",
+  "cycle{!b & c & !e & !k & s & !t}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#0-1": [
+  "cycle{!b & !m & o & !s & !t}",
+  null
+ ],
+ "created:c37_followed_by+scope+first_occurrence#0-2": [
+  "cycle{c & !m & !o & t; b & !c & m & o & s}",
+  null
+ ],
+ "created:c37_followed_by+scope+first_occurrence#0-3": [
+  "cycle{!b & !m & o & !s & !t}",
+  null
+ ],
+ "created:c37_followed_by+scope+first_occurrence#0-4": [
+  "cycle{!b & !m & o & !s & !t}",
+  null
+ ],
+ "created:c37_followed_by+scope+first_occurrence#1-2": [
+  null,
+  "cycle{!b & !m & o & !s & !t}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#1-3": [
+  null,
+  "cycle{!c & !m & !o & t; !c & m & !o}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#1-4": [
+  "!c & m & !o & t; cycle{!c & !m & !o & !t}",
+  "!c & !m & !o & t; cycle{!c & m & !o & t}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#2-3": [
+  "cycle{!b & !m & o & !s & !t}",
+  "cycle{!c & !m & !o & !s & t; !c & m & !o & !s}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#2-4": [
+  "cycle{!b & !m & o & !s & !t}",
+  "!c & !m & !o & t; cycle{!c & m & !o & t}"
+ ],
+ "created:c37_followed_by+scope+first_occurrence#3-4": [
+  "!c & m & !o & t; cycle{!c & !m & !o & !t}",
+  null
+ ],
+ "created:c38_followed_by+scope+first_occurrence#0-1": [
+  "!a & !d & !l & !o & s; cycle{!a & !d & l & !o & p}",
+  "!a & !d & l & !o & p & s; cycle{!a & !d & !o & !p & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#0-2": [
+  "!a & !d & o & s; cycle{a & !d & l & n & p}",
+  "!a & !d & l & !o & p & s; cycle{!a & !d & !o & !p & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#0-3": [
+  "!d & !l & !o & s; cycle{!d & l & !o & p}",
+  "cycle{l & !o & !p & s; !d & !l & !o & p & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#0-4": [
+  "a & !d & n & o & !s; cycle{!a & !d & !o & !s}",
+  null
+ ],
+ "created:c38_followed_by+scope+first_occurrence#0-5": [
+  "!d & !o & !p & s; cycle{!d & l & !o & p}",
+  "!d & l & !o & p & s; cycle{!d & !o & !p & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#1-2": [
+  "cycle{!a & !d & o & p & !s; a & l & n & !p & s}",
+  null
+ ],
+ "created:c38_followed_by+scope+first_occurrence#1-3": [
+  "cycle{!a & !d & o & !s; a & !d & n & !s}",
+  null
+ ],
+ "created:c38_followed_by+scope+first_occurrence#1-4": [
+  "!d & l & !o & p & s; cycle{!d & !o & !p & !s}",
+  "!d & !l & !o & s; cycle{!d & l & !o & p & s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#1-5": [
+  "cycle{!a & l & !o & !p & s; !a & !d & !o & p & !s}",
+  null
+ ],
+ "created:c38_followed_by+scope+first_occurrence#2-3": [
+  "a & !d & n & o & !s; cycle{!d & !n & !o & !s}",
+  "a & l & o & !p & s; cycle{a & !d & l & n & o & p & s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#2-4": [
+  "!d & l & !o & p & s; cycle{!d & !o & !p & !s}",
+  "!d & !o & !p & s; cycle{!d & l & !o & p & s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#2-5": [
+  null,
+  "cycle{!a & !d & o & !s; a & !d & n & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#3-4": [
+  "a & !d & o & !s; cycle{!a & !d & n & !o & !s}",
+  "!a & !d & o & !s; cycle{a & !d & n & o & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#3-5": [
+  "l & !o & !p & s; cycle{!d & l & !o & p & s}",
+  "cycle{!a & !d & o & !s; a & !d & n & !s}"
+ ],
+ "created:c38_followed_by+scope+first_occurrence#4-5": [
+  "!d & !o & !p & s; cycle{!d & l & !o & p & s}",
+  "a & !d & n & o & !s; cycle{!a & !d & !o & !s}"
+ ],
+ "created:c39_followed_by+scope+first_occurrence#0-1": [
+  "cycle{a & !d & !f & n & !p & !r & t; d & f & !n & !p & r}",
+  null
+ ],
+ "created:c39_followed_by+scope+first_occurrence#0-2": [
+  "cycle{a & !d & !f & n & !p & !r & t; d & f & !n & !p & r}",
+  null
+ ],
+ "created:c39_followed_by+scope+first_occurrence#0-3": [
+  "a & d & !f & !p & !r & t; cycle{!a & !d & !f & !p & !r}",
+  null
+ ],
+ "created:c39_followed_by+scope+first_occurrence#1-2": [
+  "!a & b & !d & !f & p & !r; cycle{!a & !b & !d & !f & !p & !r}",
+  "!a & !b & !d & !f & p & !r; cycle{!a & b & !d & !f & p & !r}"
+ ],
+ "created:c39_followed_by+scope+first_occurrence#1-3": [
+  "a & d & !f & !p & !r & t; cycle{!a & !d & !f & !p & !r}",
+  "a & !d & !f & !p & t; cycle{a & d & !f & !p & t}"
+ ],
+ "created:c39_followed_by+scope+first_occurrence#2-3": [
+  "a & d & !f & !p & !r & t; cycle{!a & !d & !f & !p & !r}",
+  "a & !d & !f & !p & t; cycle{a & d & !f & !p & t}"
+ ],
+ "created:c40_followed_by+scope+first_occurrence#0-1": [
+  "!a & d & !g & r & !t; cycle{!a & !d & !g & !r & !t}",
+  null
+ ],
+ "retained:joint_separate_003#0-1": [
+  null,
+  "cycle{!a & b & c; a & !b & c}"
+ ],
+ "retained:joint_separate_003#0-2": [
+  "a & b & c; cycle{!a & !c}",
+  "cycle{a & !b & c; !a & b & c}"
+ ],
+ "retained:joint_separate_003#0-3": [
+  "a & b & c; cycle{!a & !c}",
+  null
+ ],
+ "retained:joint_separate_003#1-2": [
+  "a & b & c; cycle{!a & !c}",
+  null
+ ],
+ "retained:joint_separate_003#1-3": [
+  "a & b & c; cycle{!a & !c}",
+  null
+ ],
+ "retained:joint_separate_003#2-3": [
+  "cycle{a & !b & c; !a & b & c}",
+  null
+ ],
+ "retained:joint_separate_004#0-1": [
+  "cycle{a & b & c}",
+  "cycle{!a & !c}"
+ ],
+ "retained:joint_separate_004#0-2": [
+  "cycle{a & b & c}",
+  null
+ ],
+ "retained:joint_separate_004#0-3": [
+  null,
+  "cycle{!a & !c}"
+ ],
+ "retained:joint_separate_004#1-2": [
+  "cycle{!a & !c}",
+  null
+ ],
+ "retained:joint_separate_004#1-3": [
+  null,
+  "cycle{a & b & c}"
+ ],
+ "retained:joint_separate_004#2-3": [
+  null,
+  "cycle{a & b & c}"
+ ],
+ "retained:joint_separate_005#0-1": [
+  "cycle{!a & c & !d}",
+  null
+ ],
+ "retained:joint_separate_005#0-2": [
+  "a & b & c & !d; cycle{!c & d}",
+  null
+ ],
+ "retained:joint_separate_005#0-3": [
+  "a & b & c & !d; cycle{!c & d}",
+  "c & d; cycle{!a & !b & !c & !d}"
+ ],
+ "retained:joint_separate_005#1-2": [
+  "a & b & c & !d; cycle{!c & d}",
+  null
+ ],
+ "retained:joint_separate_005#1-3": [
+  "a & b & c & !d; cycle{!c & d}",
+  "c & d; cycle{!a & !b & !c & !d}"
+ ],
+ "retained:joint_separate_005#2-3": [
+  null,
+  "c & d; cycle{!a & !b & !c & !d}"
+ ],
+ "retained:joint_separate_006#0-1": [
+  "!a & b; a & b; cycle{a & !b}",
+  null
+ ],
+ "retained:joint_separate_007#0-1": [
+  null,
+  "!a & b; cycle{a & !b}"
+ ],
+ "retained:joint_separate_008#0-1": [
+  "cycle{a & b & !c}",
+  null
+ ],
+ "retained:joint_separate_010#0-1": [
+  "cycle{a & b & c & d}",
+  "cycle{!a & c & !d}"
+ ],
+ "retained:joint_separate_011#0-1": [
+  null,
+  "a & !c; cycle{!a & b & c & d}"
+ ],
+ "retained:joint_separate_012#0-1": [
+  null,
+  "!a; cycle{a & b}"
+ ],
+ "retained:negation_scope_001#0-1": [
+  null,
+  "cycle{!a & b}"
+ ],
+ "retained:negation_scope_003#0-1": [
+  null,
+  "!a & b; cycle{a & !b}"
+ ],
+ "retained:negation_scope_004#0-1": [
+  "cycle{!a & b}",
+  null
+ ],
+ "retained:negation_scope_012#0-1": [
+  "!a & !b & !c; cycle{!a & !b & c}",
+  "cycle{!a & b}"
+ ],
+ "retained:next_later_001#0-1": [
+  null,
+  "a & b; cycle{!a & !b}"
+ ],
+ "retained:next_later_002#0-1": [
+  null,
+  "a & b; cycle{!b}"
+ ],
+ "retained:next_later_002#0-2": [
+  "!a; cycle{a & !b}",
+  null
+ ],
+ "retained:next_later_002#1-2": [
+  "a & b; cycle{!b}",
+  null
+ ],
+ "retained:next_later_003#0-1": [
+  "a & b; cycle{!b}",
+  null
+ ],
+ "retained:next_later_004#0-1": [
+  "a & !b; cycle{b}",
+  null
+ ],
+ "retained:next_later_006#0-1": [
+  null,
+  "a & b; cycle{!a & !b & c}"
+ ],
+ "retained:next_later_007#0-1": [
+  "a & b; cycle{!b}",
+  null
+ ],
+ "retained:next_later_009#0-1": [
+  null,
+  "a; a; a & !b; cycle{a & b}"
+ ],
+ "retained:next_later_009#0-2": [
+  null,
+  "a; a & b; cycle{!a & !b}"
+ ],
+ "retained:next_later_009#1-2": [
+  null,
+  "a; a & b; cycle{!a & !b; a & !b}"
+ ],
+ "retained:next_later_010#0-1": [
+  null,
+  "cycle{!a & b; a; !b}"
+ ],
+ "retained:next_later_011#0-1": [
+  "!a & b; cycle{!a & b; a & !b; !a & !b}",
+  null
+ ],
+ "retained:or_scope_003#0-1": [
+  "a & b & !c; cycle{!a & !b & !c}",
+  "a & !b & !c; cycle{a & b & !c}"
+ ],
+ "retained:or_scope_005#0-1": [
+  null,
+  "a & b & !c & !d; cycle{a & !b & c & !d; d}"
+ ],
+ "retained:or_scope_006#0-1": [
+  "a & b & !c & !d; cycle{!b & c & !d}",
+  null
+ ],
+ "retained:same_later_001#0-1": [
+  null,
+  "cycle{a & !b; b}"
+ ],
+ "retained:same_later_002#0-1": [
+  "a & !b; cycle{b}",
+  null
+ ],
+ "retained:same_later_005#0-1": [
+  "cycle{b; a & !b}",
+  null
+ ],
+ "retained:same_later_009#0-1": [
+  null,
+  "a & !b; cycle{b}"
+ ],
+ "retained:same_later_009#0-2": [
+  null,
+  "a & !b; cycle{b}"
+ ],
+ "retained:same_later_009#1-2": [
+  null,
+  "a; !b; cycle{b}"
+ ],
+ "retained:same_later_011#0-1": [
+  "1; !a; cycle{a & !b}",
+  null
+ ],
+ "retained:same_later_011#0-2": [
+  "1; !a; cycle{a & !b}",
+  "cycle{b; a & !b}"
+ ],
+ "retained:same_later_011#1-2": [
+  null,
+  "cycle{b; a & !b}"
+ ],
+ "retained:same_later_012#0-1": [
+  null,
+  "cycle{a & !b & c; b}"
+ ],
+ "retained:same_later_012#0-2": [
+  "a & b & c; cycle{!b & !c}",
+  "a & !b & c; cycle{a & b & c}"
+ ],
+ "retained:same_later_012#1-2": [
+  "a & b & c; cycle{!b & !c}",
+  null
+ ],
+ "retained:until_termination_001#0-1": [
+  null,
+  "cycle{a & !b}"
+ ],
+ "retained:until_termination_001#0-2": [
+  "cycle{!a & b}",
+  null
+ ],
+ "retained:until_termination_001#0-3": [
+  "cycle{!a & b}",
+  "cycle{a & !b}"
+ ],
+ "retained:until_termination_001#1-2": [
+  "cycle{a & !b}",
+  null
+ ],
+ "retained:until_termination_001#1-3": [
+  "cycle{!a & b}",
+  null
+ ],
+ "retained:until_termination_001#2-3": [
+  null,
+  "cycle{a & !b}"
+ ],
+ "retained:until_termination_002#0-1": [
+  null,
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_002#0-2": [
+  "cycle{!a & b & c}",
+  null
+ ],
+ "retained:until_termination_002#0-3": [
+  "cycle{!a & b & c}",
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_002#1-2": [
+  "cycle{!a & b & c}",
+  null
+ ],
+ "retained:until_termination_002#1-3": [
+  "cycle{!a & b & c}",
+  null
+ ],
+ "retained:until_termination_002#2-3": [
+  null,
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_003#0-1": [
+  null,
+  "cycle{a & !b}"
+ ],
+ "retained:until_termination_004#0-1": [
+  "cycle{a & !b}",
+  null
+ ],
+ "retained:until_termination_005#0-1": [
+  null,
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_005#0-2": [
+  "cycle{b & !c}",
+  null
+ ],
+ "retained:until_termination_005#0-3": [
+  "cycle{b & !c}",
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_005#1-2": [
+  "cycle{a & !b & c}",
+  null
+ ],
+ "retained:until_termination_005#1-3": [
+  "cycle{b & !c}",
+  null
+ ],
+ "retained:until_termination_005#2-3": [
+  null,
+  "cycle{a & !b & c}"
+ ],
+ "retained:until_termination_006#0-1": [
+  "cycle{a & !b & !c}",
+  null
+ ],
+ "retained:until_termination_006#0-2": [
+  "cycle{!a & b & !c}",
+  null
+ ],
+ "retained:until_termination_006#1-2": [
+  "cycle{!a & b & !c}",
+  "cycle{a & !b & !c}"
+ ],
+ "retained:until_termination_007#0-1": [
+  "cycle{a & !c}",
+  null
+ ],
+ "retained:until_termination_008#0-1": [
+  null,
+  "cycle{a & !b}"
+ ],
+ "retained:until_termination_009#0-1": [
+  "cycle{a & !b & c}",
+  null
+ ],
+ "unified:business_hours_checkins_reservations#0-1": [
+  "a & !c & !d; !a & !c & !d; !a & b & c & !d; cycle{!a & !c & !d}",
+  "cycle{a & b & c & !d}"
+ ],
+ "unified:continuing_channel_service#0-1": [
+  null,
+  "a & !e; c & !e; cycle{e & g & !h & !p & q}"
+ ],
+ "unified:fan_after_two_high_readings#0-1": [
+  "cycle{f & !h}",
+  null
+ ],
+ "unified:fan_after_two_high_readings#0-2": [
+  "h; f & h; cycle{!f & !h}",
+  "h; !f & h; cycle{f & h}"
+ ],
+ "unified:fan_after_two_high_readings#0-3": [
+  "cycle{f & !h}",
+  "!f & h; !f & h; cycle{f & h}"
+ ],
+ "unified:fan_after_two_high_readings#1-2": [
+  "!f & h; f & h; cycle{!f & !h; !f & h}",
+  "cycle{f & !h}"
+ ],
+ "unified:fan_after_two_high_readings#1-3": [
+  "!f & h; cycle{f & h}",
+  "cycle{!f & h; !f & h; f & !h}"
+ ],
+ "unified:fan_after_two_high_readings#2-3": [
+  "cycle{f & !h}",
+  null
+ ],
+ "unified:first_grant_check_until_done#0-1": [
+  null,
+  "cycle{c & !d & g & r}"
+ ],
+ "unified:first_grant_check_until_done#0-2": [
+  "!c & !d & g & r; cycle{!g & !r}",
+  "d & g & r; cycle{!c & !d & g & !r}"
+ ],
+ "unified:first_grant_check_until_done#0-3": [
+  "!c & !d & g & r; cycle{!g & !r}",
+  "cycle{c & !d & g & r}"
+ ],
+ "unified:first_grant_check_until_done#0-4": [
+  "r; cycle{!c & d & g & !r}",
+  null
+ ],
+ "unified:first_grant_check_until_done#0-5": [
+  "r; cycle{!c & d & g & !r}",
+  "cycle{c & !d & g & r}"
+ ],
+ "unified:first_grant_check_until_done#1-2": [
+  "!g & r; cycle{c & !d & g}",
+  "d & g & r; cycle{!c & !d & g & !r}"
+ ],
+ "unified:first_grant_check_until_done#1-3": [
+  "!c & !d & g & r; cycle{!g & !r}",
+  "d & g & r; cycle{!c & !d & g & !r}"
+ ],
+ "unified:first_grant_check_until_done#1-4": [
+  "r; cycle{!c & d & g & !r}",
+  null
+ ],
+ "unified:first_grant_check_until_done#1-5": [
+  "r; cycle{!c & d & g & !r}",
+  null
+ ],
+ "unified:first_grant_check_until_done#2-3": [
+  null,
+  "cycle{c & !d & g & r}"
+ ],
+ "unified:first_grant_check_until_done#2-4": [
+  "c & !d & g & r; cycle{!c & d & g}",
+  "!c & !d & g & r; cycle{!g}"
+ ],
+ "unified:first_grant_check_until_done#2-5": [
+  "!g & r; cycle{!c & d & g}",
+  "!g & r; cycle{c & !d & g}"
+ ],
+ "unified:first_grant_check_until_done#3-4": [
+  "c & !d & g & r; cycle{!c & d & g}",
+  "!c & !d & g & r; cycle{!g}"
+ ],
+ "unified:first_grant_check_until_done#3-5": [
+  "!g & r; cycle{!c & d & g}",
+  "!c & !d & g & r; cycle{!g}"
+ ],
+ "unified:first_grant_check_until_done#4-5": [
+  null,
+  "cycle{c & !d & g & r}"
+ ],
+ "unified:first_job_marker_scope#0-1": [
+  null,
+  "a & !b & !l; b & !c & !h & !k & !l & !p & q; cycle{!b & c & !h & !k & l & !p & q}"
+ ],
+ "unified:heater_fan_two_steps_recurring#0-1": [
+  "cycle{f & !h; f & !h; !f & h; !f & h}",
+  null
+ ],
+ "unified:high_before_low#0-1": [
+  null,
+  "h & l; !a & b & !l & !x; cycle{!a & h & !l & x}"
+ ],
+ "unified:hold_paused_deadline#0-1": [
+  "!a & !h & !p & r; !a & !h & !r & !x; cycle{!a & !r & x}",
+  "a & !p & r; cycle{!a & h & !r & !x}"
+ ],
+ "unified:job_workers_overload#0-1": [
+  null,
+  "cycle{!c & !f & j & l & !o & !p & q}"
+ ],
+ "unified:meeting_interruptions_bounded_existence#0-1": [
+  null,
+  "cycle{!d & !g & p & q & !r}"
+ ],
+ "unified:nested_endpoint_waiver#0-1": [
+  "a & w; cycle{c & !d & !p & !w}",
+  "a & !w; cycle{c & !d & !p & w}"
+ ],
+ "unified:overlap_escalation#0-1": [
+  "r & w; k & !p & r & w; cycle{k & !s & !w}",
+  null
+ ],
+ "unified:reset_lockout_modes#0-1": [
+  "cycle{a & p & q & r & s}",
+  null
+ ],
+ "unified:single_extension_deadline#0-1": [
+  "r; !a & e & !n & !r & u; !a & !n; !a & !n; cycle{!a & n & !r}",
+  null
+ ],
+ "unified:spike_alarm_ack#0-1": [
+  "!a & !c & !k & !s; cycle{!a & c & k & !s}",
+  null
+ ],
+ "unified:spike_alarm_ack#0-2": [
+  "a & !b & !c & !k & !l & s & !t; cycle{!a & c & k & !s}",
+  null
+ ],
+ "unified:spike_alarm_ack#0-3": [
+  "!a & !c & !k & !s; cycle{!a & c & k & !s}",
+  null
+ ],
+ "unified:spike_alarm_ack#1-2": [
+  "a & !b & !c & !k & !l & s & !t; !a & c & !k & !s; cycle{!a & c & k & !s}",
+  "!a & !c & !k & !s; cycle{!a & c & k & !s}"
+ ],
+ "unified:spike_alarm_ack#1-3": [
+  "a & !b & !c & !k & !l & s & !t; !a & c & !k & !s; cycle{!a & c & k & !s}",
+  null
+ ],
+ "unified:spike_alarm_ack#2-3": [
+  "!a & !c & !k & !s; cycle{!a & c & k & !s}",
+  null
+ ],
+ "unified:third_pulse_overflow_in_window#0-1": [
+  "!n & p & s; !n & p & !t; cycle{!f & !n & p & t}",
+  null
+ ],
+ "unified:valve_request_answer#0-1": [
+  "a & e & !m & r & !v; cycle{!d & g & v}",
+  null
+ ],
+ "unified:waiver_and_response_scope#0-1": [
+  null,
+  "!a & r & !s & w; cycle{a & c & !p & !r}"
+ ],
+ "unified:waiver_and_response_scope#0-2": [
+  null,
+  "!a & r & !s & w; c & r & w; !a & !c & !r & !s & !w; cycle{!a & c & p & r & s & w}"
+ ],
+ "unified:waiver_and_response_scope#0-3": [
+  null,
+  "!a & r & !s & w; cycle{a & c & !p & !r}"
+ ],
+ "unified:waiver_and_response_scope#1-2": [
+  "!a & r & !s & w; cycle{a & c & !p & !r}",
+  "!a & r & !s & w; c & !r; !a & !r & !s; cycle{!a & r & !s & w; !a & c & p & !r & s}"
+ ],
+ "unified:waiver_and_response_scope#1-3": [
+  null,
+  "!a & r & !s & w; c & r & w; !a & !c & !r & !s & !w; cycle{!a & c & p & r & s & w}"
+ ],
+ "unified:waiver_and_response_scope#2-3": [
+  null,
+  "cycle{!a & r & !s & w; a & c & !p & !r}"
+ ]
+}

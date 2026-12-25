@@ -1,0 +1,152 @@
+{
+ "claude-haiku-5.5/s06:translate": {
+  "other_lines": 2
+ },
+ "deepseek-v4.1-flash/s04:enumerate": {
+  "missing": [
+   "e0046",
+   "e0047",
+   "e0048",
+   "e0049",
+   "e0050",
+   "e0051",
+   "e0052",
+   "e0053",
+   "e0054",
+   "e0055",
+   "e0056",
+   "e0057",
+   "e0059",
+   "e0060"
+  ]
+ },
+ "gpt-5.6-luna/s01:enumerate": {
+  "malformed": [
+   "enumerate_01.txt:8"
+  ],
+  "missing": [
+   "e0008",
+   "e0031",
+   "e0032",
+   "e0033",
+   "e0034",
+   "e0035",
+   "e0036",
+   "e0037",
+   "e0038",
+   "e0039",
+   "e0040",
+   "e0041",
+   "e0042",
+   "e0043",
+   "e0044",
+   "e0045"
+  ],
+  "other_lines": 1
+ },
+ "gpt-5.6-luna/s02:enumerate": {
+  "malformed": [
+   "enumerate_05.txt:15"
+  ],
+  "missing": [
+   "e0075"
+  ]
+ },
+ "gpt-5.6-luna/s03:enumerate": {
+  "malformed": [
+   "enumerate_01.txt:8"
+  ],
+  "missing": [
+   "e0008"
+  ]
+ },
+ "gpt-5.6-luna/s04:enumerate": {
+  "malformed": [
+   "enumerate_02.txt:12"
+  ],
+  "missing": [
+   "e0027"
+  ]
+ },
+ "gpt-5.6-luna/s08:enumerate": {
+  "malformed": [
+   "enumerate_05.txt:15"
+  ],
+  "missing": [
+   "e0075"
+  ]
+ },
+ "gpt-5.6-luna/s09:enumerate": {
+  "malformed": [
+   "enumerate_04.txt:8"
+  ],
+  "missing": [
+   "e0053"
+  ]
+ },
+ "qwen3.8-flash/s01:enumerate": {
+  "missing": [
+   "e0015"
+  ]
+ },
+ "qwen3.8-flash/s02:enumerate": {
+  "malformed": [
+   "enumerate_02.txt:4"
+  ],
+  "missing": [
+   "e0019"
+  ]
+ },
+ "qwen3.8-flash/s04:enumerate": {
+  "missing": [
+   "e0045"
+  ]
+ },
+ "qwen3.8-flash/s07:enumerate": {
+  "malformed": [
+   "enumerate_02.txt:5",
+   "enumerate_02.txt:8",
+   "enumerate_02.txt:12"
+  ],
+  "missing": [
+   "e0020",
+   "e0023",
+   "e0027"
+  ]
+ },
+ "qwen3.8-flash/s08:enumerate": {
+  "malformed": [
+   "enumerate_07.txt:2"
+  ],
+  "missing": [
+   "e0092"
+  ]
+ },
+ "qwen3.8-flash/s09:enumerate": {
+  "missing": [
+   "e0045"
+  ]
+ },
+ "qwen3.8-flash/s10:enumerate": {
+  "malformed": [
+   "enumerate_04.txt:3",
+   "enumerate_04.txt:4",
+   "enumerate_04.txt:5",
+   "enumerate_04.txt:6",
+   "enumerate_04.txt:10",
+   "enumerate_04.txt:12",
+   "enumerate_04.txt:14",
+   "enumerate_04.txt:15"
+  ],
+  "missing": [
+   "e0048",
+   "e0049",
+   "e0050",
+   "e0051",
+   "e0055",
+   "e0057",
+   "e0059",
+   "e0060"
+  ]
+ }
+}

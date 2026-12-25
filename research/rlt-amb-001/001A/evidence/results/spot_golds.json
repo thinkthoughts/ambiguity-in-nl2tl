@@ -1,0 +1,1606 @@
+{
+ "relations": {
+  "created:c01_until_end+followed_by#0-1": "incomparable",
+  "created:c01_until_end+followed_by#0-2": "stronger",
+  "created:c01_until_end+followed_by#0-3": "weaker",
+  "created:c01_until_end+followed_by#0-4": "incomparable",
+  "created:c01_until_end+followed_by#0-5": "incomparable",
+  "created:c01_until_end+followed_by#1-2": "stronger",
+  "created:c01_until_end+followed_by#1-3": "weaker",
+  "created:c01_until_end+followed_by#1-4": "weaker",
+  "created:c01_until_end+followed_by#1-5": "incomparable",
+  "created:c01_until_end+followed_by#2-3": "weaker",
+  "created:c01_until_end+followed_by#2-4": "weaker",
+  "created:c01_until_end+followed_by#2-5": "weaker",
+  "created:c01_until_end+followed_by#3-4": "incomparable",
+  "created:c01_until_end+followed_by#3-5": "incomparable",
+  "created:c01_until_end+followed_by#4-5": "stronger",
+  "created:c02_until_end+followed_by#0-1": "incomparable",
+  "created:c02_until_end+followed_by#0-2": "incomparable",
+  "created:c02_until_end+followed_by#1-2": "weaker",
+  "created:c03_until_end+followed_by#0-1": "stronger",
+  "created:c04_until_end+followed_by#0-1": "stronger",
+  "created:c04_until_end+followed_by#0-2": "stronger",
+  "created:c04_until_end+followed_by#0-3": "incomparable",
+  "created:c04_until_end+followed_by#1-2": "stronger",
+  "created:c04_until_end+followed_by#1-3": "weaker",
+  "created:c04_until_end+followed_by#2-3": "weaker",
+  "created:c05_until_end+scope#0-1": "incomparable",
+  "created:c05_until_end+scope#0-2": "stronger",
+  "created:c05_until_end+scope#0-3": "incomparable",
+  "created:c05_until_end+scope#1-2": "incomparable",
+  "created:c05_until_end+scope#1-3": "weaker",
+  "created:c05_until_end+scope#2-3": "incomparable",
+  "created:c06_until_end+scope#0-1": "weaker",
+  "created:c06_until_end+scope#0-2": "weaker",
+  "created:c06_until_end+scope#0-3": "weaker",
+  "created:c06_until_end+scope#1-2": "weaker",
+  "created:c06_until_end+scope#1-3": "incomparable",
+  "created:c06_until_end+scope#2-3": "stronger",
+  "created:c07_until_end+scope#0-1": "stronger",
+  "created:c08_until_end+scope#0-1": "weaker",
+  "created:c08_until_end+scope#0-2": "incomparable",
+  "created:c08_until_end+scope#1-2": "incomparable",
+  "created:c09_until_end+first_occurrence#0-1": "stronger",
+  "created:c09_until_end+first_occurrence#0-2": "incomparable",
+  "created:c09_until_end+first_occurrence#0-3": "incomparable",
+  "created:c09_until_end+first_occurrence#0-4": "weaker",
+  "created:c09_until_end+first_occurrence#0-5": "incomparable",
+  "created:c09_until_end+first_occurrence#0-6": "incomparable",
+  "created:c09_until_end+first_occurrence#0-7": "incomparable",
+  "created:c09_until_end+first_occurrence#1-2": "incomparable",
+  "created:c09_until_end+first_occurrence#1-3": "incomparable",
+  "created:c09_until_end+first_occurrence#1-4": "weaker",
+  "created:c09_until_end+first_occurrence#1-5": "weaker",
+  "created:c09_until_end+first_occurrence#1-6": "incomparable",
+  "created:c09_until_end+first_occurrence#1-7": "incomparable",
+  "created:c09_until_end+first_occurrence#2-3": "stronger",
+  "created:c09_until_end+first_occurrence#2-4": "incomparable",
+  "created:c09_until_end+first_occurrence#2-5": "incomparable",
+  "created:c09_until_end+first_occurrence#2-6": "weaker",
+  "created:c09_until_end+first_occurrence#2-7": "incomparable",
+  "created:c09_until_end+first_occurrence#3-4": "incomparable",
+  "created:c09_until_end+first_occurrence#3-5": "incomparable",
+  "created:c09_until_end+first_occurrence#3-6": "weaker",
+  "created:c09_until_end+first_occurrence#3-7": "weaker",
+  "created:c09_until_end+first_occurrence#4-5": "stronger",
+  "created:c09_until_end+first_occurrence#4-6": "incomparable",
+  "created:c09_until_end+first_occurrence#4-7": "incomparable",
+  "created:c09_until_end+first_occurrence#5-6": "incomparable",
+  "created:c09_until_end+first_occurrence#5-7": "incomparable",
+  "created:c09_until_end+first_occurrence#6-7": "stronger",
+  "created:c10_until_end+first_occurrence#0-1": "weaker",
+  "created:c10_until_end+first_occurrence#0-2": "weaker",
+  "created:c10_until_end+first_occurrence#0-3": "weaker",
+  "created:c10_until_end+first_occurrence#0-4": "weaker",
+  "created:c10_until_end+first_occurrence#0-5": "weaker",
+  "created:c10_until_end+first_occurrence#0-6": "weaker",
+  "created:c10_until_end+first_occurrence#1-2": "stronger",
+  "created:c10_until_end+first_occurrence#1-3": "weaker",
+  "created:c10_until_end+first_occurrence#1-4": "stronger",
+  "created:c10_until_end+first_occurrence#1-5": "weaker",
+  "created:c10_until_end+first_occurrence#1-6": "incomparable",
+  "created:c10_until_end+first_occurrence#2-3": "weaker",
+  "created:c10_until_end+first_occurrence#2-4": "stronger",
+  "created:c10_until_end+first_occurrence#2-5": "weaker",
+  "created:c10_until_end+first_occurrence#2-6": "weaker",
+  "created:c10_until_end+first_occurrence#3-4": "stronger",
+  "created:c10_until_end+first_occurrence#3-5": "weaker",
+  "created:c10_until_end+first_occurrence#3-6": "incomparable",
+  "created:c10_until_end+first_occurrence#4-5": "weaker",
+  "created:c10_until_end+first_occurrence#4-6": "weaker",
+  "created:c10_until_end+first_occurrence#5-6": "stronger",
+  "created:c11_until_end+first_occurrence#0-1": "stronger",
+  "created:c12_until_end+first_occurrence#0-1": "weaker",
+  "created:c14_followed_by+scope#0-1": "stronger",
+  "created:c14_followed_by+scope#0-2": "incomparable",
+  "created:c14_followed_by+scope#0-3": "incomparable",
+  "created:c14_followed_by+scope#1-2": "incomparable",
+  "created:c14_followed_by+scope#1-3": "incomparable",
+  "created:c14_followed_by+scope#2-3": "stronger",
+  "created:c15_followed_by+scope#0-1": "stronger",
+  "created:c15_followed_by+scope#0-2": "incomparable",
+  "created:c15_followed_by+scope#1-2": "weaker",
+  "created:c16_followed_by+scope#0-1": "weaker",
+  "created:c17_followed_by+first_occurrence#0-1": "weaker",
+  "created:c17_followed_by+first_occurrence#0-2": "stronger",
+  "created:c17_followed_by+first_occurrence#1-2": "stronger",
+  "created:c18_followed_by+first_occurrence#0-1": "weaker",
+  "created:c19_followed_by+first_occurrence#0-1": "weaker",
+  "created:c20_followed_by+first_occurrence#0-1": "weaker",
+  "created:c21_scope+first_occurrence#0-1": "stronger",
+  "created:c22_scope+first_occurrence#0-1": "stronger",
+  "created:c23_scope+first_occurrence#0-1": "incomparable",
+  "created:c24_scope+first_occurrence#0-1": "incomparable",
+  "created:c25_until_end+followed_by+scope#0-1": "weaker",
+  "created:c26_until_end+followed_by+scope#0-1": "incomparable",
+  "created:c26_until_end+followed_by+scope#0-2": "incomparable",
+  "created:c26_until_end+followed_by+scope#0-3": "stronger",
+  "created:c26_until_end+followed_by+scope#0-4": "weaker",
+  "created:c26_until_end+followed_by+scope#0-5": "incomparable",
+  "created:c26_until_end+followed_by+scope#1-2": "incomparable",
+  "created:c26_until_end+followed_by+scope#1-3": "incomparable",
+  "created:c26_until_end+followed_by+scope#1-4": "incomparable",
+  "created:c26_until_end+followed_by+scope#1-5": "stronger",
+  "created:c26_until_end+followed_by+scope#2-3": "stronger",
+  "created:c26_until_end+followed_by+scope#2-4": "weaker",
+  "created:c26_until_end+followed_by+scope#2-5": "incomparable",
+  "created:c26_until_end+followed_by+scope#3-4": "weaker",
+  "created:c26_until_end+followed_by+scope#3-5": "incomparable",
+  "created:c26_until_end+followed_by+scope#4-5": "incomparable",
+  "created:c27_until_end+followed_by+scope#0-1": "stronger",
+  "created:c27_until_end+followed_by+scope#0-2": "stronger",
+  "created:c27_until_end+followed_by+scope#0-3": "stronger",
+  "created:c27_until_end+followed_by+scope#0-4": "stronger",
+  "created:c27_until_end+followed_by+scope#0-5": "stronger",
+  "created:c27_until_end+followed_by+scope#0-6": "stronger",
+  "created:c27_until_end+followed_by+scope#0-7": "stronger",
+  "created:c27_until_end+followed_by+scope#1-2": "weaker",
+  "created:c27_until_end+followed_by+scope#1-3": "weaker",
+  "created:c27_until_end+followed_by+scope#1-4": "incomparable",
+  "created:c27_until_end+followed_by+scope#1-5": "stronger",
+  "created:c27_until_end+followed_by+scope#1-6": "incomparable",
+  "created:c27_until_end+followed_by+scope#1-7": "incomparable",
+  "created:c27_until_end+followed_by+scope#2-3": "incomparable",
+  "created:c27_until_end+followed_by+scope#2-4": "incomparable",
+  "created:c27_until_end+followed_by+scope#2-5": "stronger",
+  "created:c27_until_end+followed_by+scope#2-6": "stronger",
+  "created:c27_until_end+followed_by+scope#2-7": "incomparable",
+  "created:c27_until_end+followed_by+scope#3-4": "incomparable",
+  "created:c27_until_end+followed_by+scope#3-5": "stronger",
+  "created:c27_until_end+followed_by+scope#3-6": "incomparable",
+  "created:c27_until_end+followed_by+scope#3-7": "stronger",
+  "created:c27_until_end+followed_by+scope#4-5": "stronger",
+  "created:c27_until_end+followed_by+scope#4-6": "stronger",
+  "created:c27_until_end+followed_by+scope#4-7": "stronger",
+  "created:c27_until_end+followed_by+scope#5-6": "weaker",
+  "created:c27_until_end+followed_by+scope#5-7": "weaker",
+  "created:c27_until_end+followed_by+scope#6-7": "incomparable",
+  "created:c28_until_end+followed_by+scope#0-1": "incomparable",
+  "created:c28_until_end+followed_by+scope#0-2": "incomparable",
+  "created:c28_until_end+followed_by+scope#0-3": "stronger",
+  "created:c28_until_end+followed_by+scope#0-4": "weaker",
+  "created:c28_until_end+followed_by+scope#0-5": "incomparable",
+  "created:c28_until_end+followed_by+scope#0-6": "incomparable",
+  "created:c28_until_end+followed_by+scope#1-2": "incomparable",
+  "created:c28_until_end+followed_by+scope#1-3": "incomparable",
+  "created:c28_until_end+followed_by+scope#1-4": "incomparable",
+  "created:c28_until_end+followed_by+scope#1-5": "stronger",
+  "created:c28_until_end+followed_by+scope#1-6": "weaker",
+  "created:c28_until_end+followed_by+scope#2-3": "stronger",
+  "created:c28_until_end+followed_by+scope#2-4": "weaker",
+  "created:c28_until_end+followed_by+scope#2-5": "incomparable",
+  "created:c28_until_end+followed_by+scope#2-6": "incomparable",
+  "created:c28_until_end+followed_by+scope#3-4": "weaker",
+  "created:c28_until_end+followed_by+scope#3-5": "incomparable",
+  "created:c28_until_end+followed_by+scope#3-6": "incomparable",
+  "created:c28_until_end+followed_by+scope#4-5": "incomparable",
+  "created:c28_until_end+followed_by+scope#4-6": "incomparable",
+  "created:c28_until_end+followed_by+scope#5-6": "weaker",
+  "created:c29_until_end+followed_by+first_occurrence#0-1": "stronger",
+  "created:c29_until_end+followed_by+first_occurrence#0-2": "stronger",
+  "created:c29_until_end+followed_by+first_occurrence#0-3": "stronger",
+  "created:c29_until_end+followed_by+first_occurrence#1-2": "incomparable",
+  "created:c29_until_end+followed_by+first_occurrence#1-3": "stronger",
+  "created:c29_until_end+followed_by+first_occurrence#2-3": "stronger",
+  "created:c30_until_end+followed_by+first_occurrence#0-1": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-1": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-2": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-3": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-4": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-5": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#0-6": "weaker",
+  "created:c31_until_end+followed_by+first_occurrence#1-2": "stronger",
+  "created:c31_until_end+followed_by+first_occurrence#1-3": "stronger",
+  "created:c31_until_end+followed_by+first_occurrence#1-4": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#1-5": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#1-6": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#2-3": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#2-4": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#2-5": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#2-6": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#3-4": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#3-5": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#3-6": "incomparable",
+  "created:c31_until_end+followed_by+first_occurrence#4-5": "stronger",
+  "created:c31_until_end+followed_by+first_occurrence#4-6": "stronger",
+  "created:c31_until_end+followed_by+first_occurrence#5-6": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#0-1": "weaker",
+  "created:c32_until_end+followed_by+first_occurrence#0-2": "weaker",
+  "created:c32_until_end+followed_by+first_occurrence#0-3": "weaker",
+  "created:c32_until_end+followed_by+first_occurrence#0-4": "weaker",
+  "created:c32_until_end+followed_by+first_occurrence#0-5": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#0-6": "weaker",
+  "created:c32_until_end+followed_by+first_occurrence#1-2": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#1-3": "stronger",
+  "created:c32_until_end+followed_by+first_occurrence#1-4": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#1-5": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#1-6": "stronger",
+  "created:c32_until_end+followed_by+first_occurrence#2-3": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#2-4": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#2-5": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#2-6": "stronger",
+  "created:c32_until_end+followed_by+first_occurrence#3-4": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#3-5": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#3-6": "stronger",
+  "created:c32_until_end+followed_by+first_occurrence#4-5": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#4-6": "incomparable",
+  "created:c32_until_end+followed_by+first_occurrence#5-6": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#0-1": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#0-2": "weaker",
+  "created:c33_until_end+scope+first_occurrence#0-3": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#0-4": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#1-2": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#1-3": "stronger",
+  "created:c33_until_end+scope+first_occurrence#1-4": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#2-3": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#2-4": "incomparable",
+  "created:c33_until_end+scope+first_occurrence#3-4": "incomparable",
+  "created:c34_until_end+scope+first_occurrence#0-1": "weaker",
+  "created:c34_until_end+scope+first_occurrence#0-2": "incomparable",
+  "created:c34_until_end+scope+first_occurrence#1-2": "incomparable",
+  "created:c35_until_end+scope+first_occurrence#0-1": "incomparable",
+  "created:c35_until_end+scope+first_occurrence#0-2": "incomparable",
+  "created:c35_until_end+scope+first_occurrence#0-3": "weaker",
+  "created:c35_until_end+scope+first_occurrence#1-2": "stronger",
+  "created:c35_until_end+scope+first_occurrence#1-3": "incomparable",
+  "created:c35_until_end+scope+first_occurrence#2-3": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#0-1": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#0-2": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#0-3": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#0-4": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#1-2": "stronger",
+  "created:c36_until_end+scope+first_occurrence#1-3": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#1-4": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#2-3": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#2-4": "incomparable",
+  "created:c36_until_end+scope+first_occurrence#3-4": "incomparable",
+  "created:c37_followed_by+scope+first_occurrence#0-1": "weaker",
+  "created:c37_followed_by+scope+first_occurrence#0-2": "weaker",
+  "created:c37_followed_by+scope+first_occurrence#0-3": "weaker",
+  "created:c37_followed_by+scope+first_occurrence#0-4": "weaker",
+  "created:c37_followed_by+scope+first_occurrence#1-2": "stronger",
+  "created:c37_followed_by+scope+first_occurrence#1-3": "stronger",
+  "created:c37_followed_by+scope+first_occurrence#1-4": "incomparable",
+  "created:c37_followed_by+scope+first_occurrence#2-3": "incomparable",
+  "created:c37_followed_by+scope+first_occurrence#2-4": "incomparable",
+  "created:c37_followed_by+scope+first_occurrence#3-4": "weaker",
+  "created:c38_followed_by+scope+first_occurrence#0-1": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#0-2": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#0-3": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#0-4": "weaker",
+  "created:c38_followed_by+scope+first_occurrence#0-5": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#1-2": "weaker",
+  "created:c38_followed_by+scope+first_occurrence#1-3": "weaker",
+  "created:c38_followed_by+scope+first_occurrence#1-4": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#1-5": "weaker",
+  "created:c38_followed_by+scope+first_occurrence#2-3": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#2-4": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#2-5": "stronger",
+  "created:c38_followed_by+scope+first_occurrence#3-4": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#3-5": "incomparable",
+  "created:c38_followed_by+scope+first_occurrence#4-5": "incomparable",
+  "created:c39_followed_by+scope+first_occurrence#0-1": "weaker",
+  "created:c39_followed_by+scope+first_occurrence#0-2": "weaker",
+  "created:c39_followed_by+scope+first_occurrence#0-3": "weaker",
+  "created:c39_followed_by+scope+first_occurrence#1-2": "incomparable",
+  "created:c39_followed_by+scope+first_occurrence#1-3": "incomparable",
+  "created:c39_followed_by+scope+first_occurrence#2-3": "incomparable",
+  "created:c40_followed_by+scope+first_occurrence#0-1": "weaker",
+  "retained:joint_separate_003#0-1": "stronger",
+  "retained:joint_separate_003#0-2": "incomparable",
+  "retained:joint_separate_003#0-3": "weaker",
+  "retained:joint_separate_003#1-2": "weaker",
+  "retained:joint_separate_003#1-3": "weaker",
+  "retained:joint_separate_003#2-3": "weaker",
+  "retained:joint_separate_004#0-1": "incomparable",
+  "retained:joint_separate_004#0-2": "weaker",
+  "retained:joint_separate_004#0-3": "stronger",
+  "retained:joint_separate_004#1-2": "weaker",
+  "retained:joint_separate_004#1-3": "stronger",
+  "retained:joint_separate_004#2-3": "stronger",
+  "retained:joint_separate_005#0-1": "weaker",
+  "retained:joint_separate_005#0-2": "weaker",
+  "retained:joint_separate_005#0-3": "incomparable",
+  "retained:joint_separate_005#1-2": "weaker",
+  "retained:joint_separate_005#1-3": "incomparable",
+  "retained:joint_separate_005#2-3": "stronger",
+  "retained:joint_separate_006#0-1": "weaker",
+  "retained:joint_separate_007#0-1": "stronger",
+  "retained:joint_separate_008#0-1": "weaker",
+  "retained:joint_separate_010#0-1": "incomparable",
+  "retained:joint_separate_011#0-1": "stronger",
+  "retained:joint_separate_012#0-1": "stronger",
+  "retained:negation_scope_001#0-1": "stronger",
+  "retained:negation_scope_003#0-1": "stronger",
+  "retained:negation_scope_004#0-1": "weaker",
+  "retained:negation_scope_012#0-1": "incomparable",
+  "retained:next_later_001#0-1": "stronger",
+  "retained:next_later_002#0-1": "stronger",
+  "retained:next_later_002#0-2": "weaker",
+  "retained:next_later_002#1-2": "weaker",
+  "retained:next_later_003#0-1": "weaker",
+  "retained:next_later_004#0-1": "weaker",
+  "retained:next_later_006#0-1": "stronger",
+  "retained:next_later_007#0-1": "weaker",
+  "retained:next_later_009#0-1": "stronger",
+  "retained:next_later_009#0-2": "stronger",
+  "retained:next_later_009#1-2": "stronger",
+  "retained:next_later_010#0-1": "stronger",
+  "retained:next_later_011#0-1": "weaker",
+  "retained:or_scope_003#0-1": "incomparable",
+  "retained:or_scope_005#0-1": "stronger",
+  "retained:or_scope_006#0-1": "weaker",
+  "retained:same_later_001#0-1": "stronger",
+  "retained:same_later_002#0-1": "weaker",
+  "retained:same_later_005#0-1": "weaker",
+  "retained:same_later_009#0-1": "stronger",
+  "retained:same_later_009#0-2": "stronger",
+  "retained:same_later_009#1-2": "stronger",
+  "retained:same_later_011#0-1": "weaker",
+  "retained:same_later_011#0-2": "incomparable",
+  "retained:same_later_011#1-2": "stronger",
+  "retained:same_later_012#0-1": "stronger",
+  "retained:same_later_012#0-2": "incomparable",
+  "retained:same_later_012#1-2": "weaker",
+  "retained:until_termination_001#0-1": "stronger",
+  "retained:until_termination_001#0-2": "weaker",
+  "retained:until_termination_001#0-3": "incomparable",
+  "retained:until_termination_001#1-2": "weaker",
+  "retained:until_termination_001#1-3": "weaker",
+  "retained:until_termination_001#2-3": "stronger",
+  "retained:until_termination_002#0-1": "stronger",
+  "retained:until_termination_002#0-2": "weaker",
+  "retained:until_termination_002#0-3": "incomparable",
+  "retained:until_termination_002#1-2": "weaker",
+  "retained:until_termination_002#1-3": "weaker",
+  "retained:until_termination_002#2-3": "stronger",
+  "retained:until_termination_003#0-1": "stronger",
+  "retained:until_termination_004#0-1": "weaker",
+  "retained:until_termination_005#0-1": "stronger",
+  "retained:until_termination_005#0-2": "weaker",
+  "retained:until_termination_005#0-3": "incomparable",
+  "retained:until_termination_005#1-2": "weaker",
+  "retained:until_termination_005#1-3": "weaker",
+  "retained:until_termination_005#2-3": "stronger",
+  "retained:until_termination_006#0-1": "weaker",
+  "retained:until_termination_006#0-2": "weaker",
+  "retained:until_termination_006#1-2": "incomparable",
+  "retained:until_termination_007#0-1": "weaker",
+  "retained:until_termination_008#0-1": "stronger",
+  "retained:until_termination_009#0-1": "weaker",
+  "unified:business_hours_checkins_reservations#0-1": "incomparable",
+  "unified:continuing_channel_service#0-1": "stronger",
+  "unified:fan_after_two_high_readings#0-1": "weaker",
+  "unified:fan_after_two_high_readings#0-2": "incomparable",
+  "unified:fan_after_two_high_readings#0-3": "incomparable",
+  "unified:fan_after_two_high_readings#1-2": "incomparable",
+  "unified:fan_after_two_high_readings#1-3": "incomparable",
+  "unified:fan_after_two_high_readings#2-3": "weaker",
+  "unified:first_grant_check_until_done#0-1": "stronger",
+  "unified:first_grant_check_until_done#0-2": "incomparable",
+  "unified:first_grant_check_until_done#0-3": "incomparable",
+  "unified:first_grant_check_until_done#0-4": "weaker",
+  "unified:first_grant_check_until_done#0-5": "incomparable",
+  "unified:first_grant_check_until_done#1-2": "incomparable",
+  "unified:first_grant_check_until_done#1-3": "incomparable",
+  "unified:first_grant_check_until_done#1-4": "weaker",
+  "unified:first_grant_check_until_done#1-5": "weaker",
+  "unified:first_grant_check_until_done#2-3": "stronger",
+  "unified:first_grant_check_until_done#2-4": "incomparable",
+  "unified:first_grant_check_until_done#2-5": "incomparable",
+  "unified:first_grant_check_until_done#3-4": "incomparable",
+  "unified:first_grant_check_until_done#3-5": "incomparable",
+  "unified:first_grant_check_until_done#4-5": "stronger",
+  "unified:first_job_marker_scope#0-1": "stronger",
+  "unified:heater_fan_two_steps_recurring#0-1": "weaker",
+  "unified:high_before_low#0-1": "stronger",
+  "unified:hold_paused_deadline#0-1": "incomparable",
+  "unified:job_workers_overload#0-1": "stronger",
+  "unified:meeting_interruptions_bounded_existence#0-1": "stronger",
+  "unified:nested_endpoint_waiver#0-1": "incomparable",
+  "unified:overlap_escalation#0-1": "weaker",
+  "unified:reset_lockout_modes#0-1": "weaker",
+  "unified:single_extension_deadline#0-1": "weaker",
+  "unified:spike_alarm_ack#0-1": "weaker",
+  "unified:spike_alarm_ack#0-2": "weaker",
+  "unified:spike_alarm_ack#0-3": "weaker",
+  "unified:spike_alarm_ack#1-2": "incomparable",
+  "unified:spike_alarm_ack#1-3": "weaker",
+  "unified:spike_alarm_ack#2-3": "weaker",
+  "unified:third_pulse_overflow_in_window#0-1": "weaker",
+  "unified:valve_request_answer#0-1": "weaker",
+  "unified:waiver_and_response_scope#0-1": "stronger",
+  "unified:waiver_and_response_scope#0-2": "stronger",
+  "unified:waiver_and_response_scope#0-3": "stronger",
+  "unified:waiver_and_response_scope#1-2": "incomparable",
+  "unified:waiver_and_response_scope#1-3": "stronger",
+  "unified:waiver_and_response_scope#2-3": "stronger"
+ },
+ "satvalid": {
+  "created:c01_until_end+followed_by#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c01_until_end+followed_by#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c01_until_end+followed_by#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c01_until_end+followed_by#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c01_until_end+followed_by#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c01_until_end+followed_by#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c02_until_end+followed_by#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c02_until_end+followed_by#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c02_until_end+followed_by#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c03_until_end+followed_by#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c03_until_end+followed_by#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c04_until_end+followed_by#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c04_until_end+followed_by#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c04_until_end+followed_by#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c04_until_end+followed_by#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c05_until_end+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c05_until_end+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c05_until_end+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c05_until_end+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c06_until_end+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c06_until_end+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c06_until_end+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c06_until_end+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c07_until_end+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c07_until_end+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c08_until_end+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c08_until_end+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c08_until_end+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c09_until_end+first_occurrence#7": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c10_until_end+first_occurrence#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c11_until_end+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c11_until_end+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c12_until_end+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c12_until_end+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c14_followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c14_followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c14_followed_by+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c14_followed_by+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c15_followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c15_followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c15_followed_by+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c16_followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c16_followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c17_followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c17_followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c17_followed_by+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c18_followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c18_followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c19_followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c19_followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c20_followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c20_followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c21_scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c21_scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c22_scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c22_scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c23_scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c23_scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c24_scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c24_scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c25_until_end+followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c25_until_end+followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c26_until_end+followed_by+scope#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c27_until_end+followed_by+scope#7": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c28_until_end+followed_by+scope#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c29_until_end+followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c29_until_end+followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c29_until_end+followed_by+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c29_until_end+followed_by+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c30_until_end+followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c30_until_end+followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c31_until_end+followed_by+first_occurrence#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c32_until_end+followed_by+first_occurrence#6": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c33_until_end+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c33_until_end+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c33_until_end+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c33_until_end+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c33_until_end+scope+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c34_until_end+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c34_until_end+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c34_until_end+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c35_until_end+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c35_until_end+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c35_until_end+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c35_until_end+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c36_until_end+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c36_until_end+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c36_until_end+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c36_until_end+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c36_until_end+scope+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c37_followed_by+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c37_followed_by+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c37_followed_by+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c37_followed_by+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c37_followed_by+scope+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c38_followed_by+scope+first_occurrence#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c39_followed_by+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c39_followed_by+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c39_followed_by+scope+first_occurrence#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c39_followed_by+scope+first_occurrence#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c40_followed_by+scope+first_occurrence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "created:c40_followed_by+scope+first_occurrence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_003#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_003#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_003#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_003#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_004#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_004#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_004#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_004#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_005#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_005#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_005#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_005#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_006#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_006#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_007#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_007#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_008#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_008#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_010#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_010#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_011#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_011#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_012#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:joint_separate_012#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_001#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_001#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_003#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_003#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_004#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_004#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_012#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:negation_scope_012#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_001#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_001#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_002#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_002#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_002#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_003#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_003#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_004#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_004#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_006#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_006#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_007#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_007#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_009#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_009#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_009#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_010#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_010#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_011#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:next_later_011#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_003#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_003#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_005#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_005#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_006#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:or_scope_006#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_001#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_001#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_002#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_002#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_005#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_005#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_009#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_009#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_009#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_011#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_011#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_011#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_012#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_012#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:same_later_012#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_001#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_001#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_001#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_001#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_002#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_002#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_002#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_002#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_003#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_003#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_004#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_004#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_005#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_005#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_005#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_005#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_006#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_006#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_006#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_007#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_007#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_008#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_008#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_009#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "retained:until_termination_009#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:business_hours_checkins_reservations#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:business_hours_checkins_reservations#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:continuing_channel_service#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:continuing_channel_service#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:fan_after_two_high_readings#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:fan_after_two_high_readings#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:fan_after_two_high_readings#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:fan_after_two_high_readings#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#4": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_grant_check_until_done#5": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_job_marker_scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:first_job_marker_scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:heater_fan_two_steps_recurring#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:heater_fan_two_steps_recurring#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:high_before_low#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:high_before_low#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:hold_paused_deadline#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:hold_paused_deadline#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:job_workers_overload#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:job_workers_overload#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:meeting_interruptions_bounded_existence#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:meeting_interruptions_bounded_existence#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:nested_endpoint_waiver#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:nested_endpoint_waiver#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:overlap_escalation#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:overlap_escalation#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:reset_lockout_modes#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:reset_lockout_modes#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:single_extension_deadline#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:single_extension_deadline#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:spike_alarm_ack#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:spike_alarm_ack#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:spike_alarm_ack#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:spike_alarm_ack#3": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:third_pulse_overflow_in_window#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:third_pulse_overflow_in_window#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:valve_request_answer#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:valve_request_answer#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:waiver_and_response_scope#0": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:waiver_and_response_scope#1": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:waiver_and_response_scope#2": {
+   "satisfiable": true,
+   "valid": false
+  },
+  "unified:waiver_and_response_scope#3": {
+   "satisfiable": true,
+   "valid": false
+  }
+ },
+ "shapes": {
+  "antichain": 8,
+  "bounded_mixed": 11,
+  "branching_mixed": 15,
+  "chain": 53,
+  "strongest_only_mixed": 2,
+  "weakest_only_mixed": 8
+ }
+}

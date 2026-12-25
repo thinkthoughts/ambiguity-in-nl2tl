@@ -1,0 +1,27 @@
+test_case_gate (__main__.GateTests.test_case_gate) ... ok
+test_manifest_is_well_formed (__main__.GateTests.test_manifest_is_well_formed) ... ok
+test_strict_json (__main__.GateTests.test_strict_json) ... ok
+test_guard_blocks (__main__.IsolationTests.test_guard_blocks) ... ok
+test_no_forbidden_imports_in_source (__main__.IsolationTests.test_no_forbidden_imports_in_source) ... ok
+test_dualities_and_unfolding (__main__.LassoTests.test_dualities_and_unfolding) ... ok
+test_hand_values (__main__.LassoTests.test_hand_values) ... ok
+test_labels (__main__.LassoTests.test_labels) ... ok
+test_unrolling_does_not_change_values (__main__.LassoTests.test_unrolling_does_not_change_values) ... ok
+test_vacuity (__main__.LassoTests.test_vacuity) ... ok
+test_rejects (__main__.ParserTests.test_rejects) ... ok
+test_show_round_trip (__main__.ParserTests.test_show_round_trip) ... ok
+test_trees (__main__.ParserTests.test_trees) ... ok
+test_clear_needs_its_own_reading (__main__.ScoringTests.test_clear_needs_its_own_reading) ... ok
+test_enumerate (__main__.ScoringTests.test_enumerate) ... ok
+test_extract (__main__.ScoringTests.test_extract) ... ok
+test_rounding (__main__.ScoringTests.test_rounding) ... ok
+test_traces (__main__.ScoringTests.test_traces) ... ok
+test_pool_answers_every_job_and_reports_timeouts_and_errors (__main__.SpotTests.test_pool_answers_every_job_and_reports_timeouts_and_errors) ... ok
+test_malformed (__main__.TraceTests.test_malformed) ... ok
+test_two_spellings (__main__.TraceTests.test_two_spellings) ... ok
+test_witness (__main__.TraceTests.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 8.298s
+
+OK
