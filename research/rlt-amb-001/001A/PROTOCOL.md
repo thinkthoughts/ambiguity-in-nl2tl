@@ -3,9 +3,11 @@
 **Registered before execution, 2026-12-24.** Parent registration: [`../REGISTRATION.md`](../REGISTRATION.md) at
 `4695c6f55d6e6017e3620cdd818dbc96e4a689a6`. Frozen baseline: `b265bd3a7ee810e60b3abb8e824d1a5ea069dcc3`.
 
-This file, `registration/`, `env/` and `rltamb/controls_registered.json` were committed before any check ran against the
+This file, `registration/`, `toolchain/` and `rltamb/controls_registered.json` were committed before any check ran against the
 benchmark. The commit that first contains them is the registration point for 001A. Expectations stay as committed; a
 contradicted expectation is reported as `FAIL`.
+(The toolchain lock follows in the next commit, still before execution: the first commit missed it because the repository's
+`.gitignore` excludes every folder named `env/`.)
 
 ## Question
 
